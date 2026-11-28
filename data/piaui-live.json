@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:15:17.114Z",
+  "generatedAt": "2026-11-28T19:48:11.806Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,13 +49,13 @@
         }
       },
       "quotes": {
-        "wti": {
-          "symbol": "CL=F",
-          "price": 83.08,
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 90.84,
           "unit": "USD/barril",
-          "changePct": 3.63,
+          "changePct": 1.64,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:59.000Z"
+          "marketTime": "2026-11-27T19:44:58.000Z"
         },
         "ouro": {
           "symbol": "GC=F",
@@ -81,13 +81,13 @@
           "currency": "USD",
           "marketTime": "2026-11-27T19:44:59.000Z"
         },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 90.84,
+        "wti": {
+          "symbol": "CL=F",
+          "price": 83.08,
           "unit": "USD/barril",
-          "changePct": 1.64,
+          "changePct": 3.63,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:58.000Z"
+          "marketTime": "2026-11-27T19:44:59.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
@@ -105,34 +105,186 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 26.6,
-        "humidity": 74,
-        "uv": 0,
-        "windKmh": 6.9,
-        "time": "2026-11-28T04:15",
+        "tempC": 37.3,
+        "humidity": 31,
+        "uv": 0.2,
+        "windKmh": 5.5,
+        "time": "2026-11-28T16:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 26.9,
-        "uv": 0
+        "tempC": 29,
+        "uv": 1.05
       },
       "picos": {
-        "tempC": 28.1,
-        "uv": 0
+        "tempC": 36.1,
+        "uv": 0.15
       },
       "bomJesus": {
-        "tempC": 22.5,
-        "uv": 0
+        "tempC": 35.4,
+        "uv": 1.05
       }
     }
   },
   "news": [
     {
       "date": "2026-11-28",
-      "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/mpox-piaui-casos-suspeitos-confirmados.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Floriano registra dois assassinatos em intervalo de seis horas; adolescente ficou ferido",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/mortos-floriano.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Mulher morre após passar mal depois de harmonização glútea no litoral do PI; polícia investiga",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/mulher-morre-parnaiba.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Jovem morre após acidente na zona rural de Santana do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/acidente-na-zona-rural-de-santana-do-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Filha se despede de cabo da PM que morreu após 23 dias internado com infecção bacteriana em Teresina: 'Lutei e orei pela recuperação'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/morte-cabo-da-pm.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Homem é indiciado por injúria racial contra jornalista Ângela Bispo no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/indiciado-por-injuria-racial-angela-bispo.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Homem foragido por estelionato em Goiás é preso no Centro de Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/foragido-por-estelionato-preso-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Menina de 3 anos é diagnosticada com síndrome genética ultrarrara no PI e busca tratamento nos EUA",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/menina-sindrome-rara-tratamento-eua.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/11/28/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "PM inicia Operação Boas Festas com reforço de mais de 150 policiais por dia no Centro de Teresina",
+      "url": "https://www.pi.gov.br/pm-inicia-operacao-boas-festas-com-reforco-de-mais-de-150-policiais-por-dia-no-centro-de-teresina/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Seduc LEM: Olimpíada Piauiense de Língua Estrangeira premia estudantes e reconhece destaques da rede pública estadual",
+      "url": "https://www.pi.gov.br/seduc-lem-olimpiada-piauiense-de-lingua-estrangeira-premia-estudantes-e-reconhece-destaques-da-rede-publica-estadual/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Primeira habilitação e serviços da CNH: saiba como acessar pelo Gov.pi Cidadão",
+      "url": "https://www.pi.gov.br/primeira-habilitacao-e-servicos-da-cnh-saiba-como-acessar-pelo-gov-pi-cidadao/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Governo do Estado destina R$ 1,18 milhão para obras de abastecimento de água em Dom Inocêncio e Caridade do Piauí",
+      "url": "https://www.pi.gov.br/governo-do-estado-destina-r-118-milhao-para-obras-de-abastecimento-de-agua-em-dom-inocencio-e-caridade-do-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "De antiga cadeia pública a espaço cultural, Casa Hermes Vieira valoriza a produção artística em Elesbão Veloso",
+      "url": "https://www.pi.gov.br/de-antiga-cadeia-publica-a-espaco-cultural-casa-hermes-vieira-valoriza-a-producao-artistica-em-elesbao-veloso/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Governo do Piauí estabelece revezamento de servidores públicos durante as festas de fim de ano",
+      "url": "https://www.pi.gov.br/governo-do-piaui-estabelece-revezamento-de-servidores-publicos-durante-as-festas-de-fim-de-ano/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Piauí forma mais de 190 brigadistas mirins e ensina estudantes a prevenir queimadas e proteger o meio ambiente",
+      "url": "https://www.pi.gov.br/piaui-forma-mais-de-190-brigadistas-mirins-e-ensina-estudantes-a-prevenir-queimadas-e-proteger-o-meio-ambiente/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Hospital Estadual de Parnaíba realiza terceira captação de múltiplos órgãos em 2026",
+      "url": "https://www.pi.gov.br/hospital-estadual-de-parnaiba-realiza-terceira-captacao-de-multiplos-orgaos-em-2026/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "FestLuso encerra neste fim de semana com os espetáculos em Teresina e Floriano",
+      "url": "https://www.pi.gov.br/festluso-encerra-neste-fim-de-semana-com-os-espetaculos-em-teresina-e-floriano/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Piauí zera feminicídios entre mulheres acompanhadas pela Patrulha Maria da Penha em 2026",
+      "url": "https://www.pi.gov.br/piaui-zera-feminicidios-entre-mulheres-acompanhadas-pela-patrulha-maria-da-penha-em-2026/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-27",
+      "title": "SSP-PI recupera veículo com mandado de busca e apreensão em Teresina",
+      "url": "https://www.ssp.pi.gov.br/ssp-pi-recupera-veiculo-com-mandado-de-busca-e-apreensao-em-teresina/",
+      "source": "SSP-PI",
+      "category": "Segurança",
       "feed": true
     },
     {
@@ -280,150 +432,6 @@
       "feed": true
     },
     {
-      "date": "2026-11-27",
-      "title": "Vídeo: Incêndio destrói casa de família após queima de plantação de cana-de-açúcar se espalhar no Piauí",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/video-incendio-casa-queima-plantacao-cana-de-acucar-uniao.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "POF do IBGE: Piauí lidera gastos com alimentação no Nordeste; veja raio-X do orçamento das famílias no estado",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/piaui-gasto-alimentacao-nordeste-ibge.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Morre Ronaldo Teixeira, referência do artesanato piauiense e filho de Raimundinha, presidente da Cooperart Poty",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/artesao-morre-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "UBS de Teresina recebe ação gratuita para rastreamento de câncer de próstata, colo do útero e pele neste sábado (28)",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/ubs-rastreamento-de-cancer.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Cotado para o Ministério da Fazenda, Rafael Fonteles elogia escolha de Lula por Trabuco",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/ministerio-da-fazenda-rafael-fonteles-trabuco.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Mutirão de laqueaduras acontece neste sábado (28), em Teresina; veja local",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/mutirao-de-laqueaduras-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Dentista é preso em operação que mira esquema de compras fraudulentas com cartões de crédito clonados no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/operacao-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Resultado Mega-Sena 3091: aposta do PI ganha R$ 25 mil na quina; outras 36 acertam a quadra",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/resultado-mega-sena-3091.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Ouro para o Piauí: estudante da rede estadual é tricampeã brasileira de karatê",
-      "url": "https://www.pi.gov.br/ouro-para-o-piaui-estudante-da-rede-estadual-e-tricampea-brasileira-de-karate/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Do Piauí para o Mundo: estudantes da Uespi concluem intercâmbio na China e recebem certificados",
-      "url": "https://www.pi.gov.br/do-piaui-para-o-mundo-estudantes-da-uespi-concluem-intercambio-na-china-e-recebem-certificados/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Exposição Fotográfica e apresentações culturais marcam os 48 anos da Vila do Ancião em Teresina",
-      "url": "https://www.pi.gov.br/exposicao-fotografica-e-apresentacoes-culturais-marcam-os-48-anos-da-vila-do-anciao-em-teresina/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Aluna da rede estadual conquista medalha de ouro na Olimpíada Nacional de Ciências",
-      "url": "https://www.pi.gov.br/aluna-da-rede-estadual-conquista-medalha-de-ouro-na-olimpiada-nacional-de-ciencias/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Lideranças de Parnaíba participam de curso sobre comunicação assertiva promovido pela Seres",
-      "url": "https://www.pi.gov.br/liderancas-de-parnaiba-participam-de-curso-sobre-comunicacao-assertiva-promovido-pela-seres/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Pesquisadores da Uespi apresentam estudos sobre leitura e formação científica em simpósio no Uruguai",
-      "url": "https://www.pi.gov.br/pesquisadores-da-uespi-apresentam-estudos-sobre-leitura-e-formacao-cientifica-em-simposio-no-uruguai/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Dia D de combate à dengue: ação educativa orienta estudantes sobre prevenção ao Aedes aegypti",
-      "url": "https://www.pi.gov.br/dia-d-de-combate-a-dengue-acao-educativa-orienta-estudantes-sobre-prevencao-ao-aedes-aegypti/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Polícia Militar instala posto de comando no residencial Leonel Brizola, na zona norte de Teresina",
-      "url": "https://www.pi.gov.br/policia-militar-instala-posto-de-comando-no-residencial-leonel-brizola-na-zona-norte-de-teresina/",
-      "source": "Governo do Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Sesapi participa de simpósio sobre mortalidade materna no Piauí",
-      "url": "https://www.pi.gov.br/sesapi-participa-de-simposio-sobre-mortalidade-materna-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Do Piauí para o Mundo leva 30 estudantes e três professores para experiência educacional nos Estados Unidos",
-      "url": "https://www.pi.gov.br/do-piaui-para-o-mundo-leva-30-estudantes-e-tres-professores-para-experiencia-educacional-nos-estados-unidos/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
       "date": "2026-11-26",
       "title": "SSP-PI prende homem condenado por estupro de vulnerável no Centro de Teresina",
       "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-homem-condenado-por-estupro-de-vulneravel-no-centro-de-teresina/",
@@ -475,14 +483,6 @@
       "date": "2026-11-19",
       "title": "SSP-PI participa de fiscalização que interdita duas unidades comerciais no Centro de Teresina",
       "url": "https://www.ssp.pi.gov.br/ssp-pi-participa-de-fiscalizacao-que-interdita-duas-unidades-comerciais-no-centro-de-teresina/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-11-19",
-      "title": "SSP-PI recupera dois veículos procurados no Maranhão e Ceará e prende suspeito com auxílio do SPiA",
-      "url": "https://www.ssp.pi.gov.br/ssp-pi-recupera-dois-veiculos-procurados-no-maranhao-e-ceara-e-prende-suspeito-com-auxilio-do-spia/",
       "source": "SSP-PI",
       "category": "Segurança",
       "feed": true

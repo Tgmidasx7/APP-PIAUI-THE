@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:49:19.156Z",
+  "generatedAt": "2026-11-29T20:15:38.868Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,13 +49,13 @@
         }
       },
       "quotes": {
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 90.84,
-          "unit": "USD/barril",
-          "changePct": 1.64,
-          "currency": "USD",
-          "marketTime": "2026-11-27T19:44:58.000Z"
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1266.25,
+          "unit": "USc/bushel",
+          "changePct": 3.05,
+          "currency": "USX",
+          "marketTime": "2026-11-27T18:04:59.000Z"
         },
         "wti": {
           "symbol": "CL=F",
@@ -65,13 +65,13 @@
           "currency": "USD",
           "marketTime": "2026-11-27T19:44:59.000Z"
         },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1266.25,
-          "unit": "USc/bushel",
-          "changePct": 3.05,
-          "currency": "USX",
-          "marketTime": "2026-11-27T18:04:59.000Z"
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.49,
+          "unit": "USD/MMBtu",
+          "changePct": 9.64,
+          "currency": "USD",
+          "marketTime": "2026-11-27T19:44:59.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
@@ -81,13 +81,13 @@
           "currency": "USX",
           "marketTime": "2026-11-27T18:04:58.000Z"
         },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.49,
-          "unit": "USD/MMBtu",
-          "changePct": 9.64,
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 90.84,
+          "unit": "USD/barril",
+          "changePct": 1.64,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:59.000Z"
+          "marketTime": "2026-11-27T19:44:58.000Z"
         },
         "ouro": {
           "symbol": "GC=F",
@@ -105,33 +105,185 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 26.9,
-        "humidity": 74,
-        "uv": 0,
+        "tempC": 36.5,
+        "humidity": 30,
+        "uv": 0.55,
         "windKmh": 7.9,
-        "time": "2026-11-29T03:45",
+        "time": "2026-11-29T17:15",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 26.2,
-        "uv": 0
+        "tempC": 28.5,
+        "uv": 0.45
       },
       "picos": {
-        "tempC": 27.6,
-        "uv": 0
+        "tempC": 36.3,
+        "uv": 0.4
       },
       "bomJesus": {
-        "tempC": 23.9,
-        "uv": 0
+        "tempC": 34.5,
+        "uv": 0.5
       }
     }
   },
   "news": [
     {
       "date": "2026-11-29",
-      "title": "Previsão do tempo hoje para Teresina (PI): sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade",
+      "title": "Professor de 56 anos morre eletrocutado horas após enterro da mãe no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/professor-morre-eletrocutado.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Criança de 8 anos é resgatada na rua e relata ter sido expulsa de casa pela mãe após sofrer abusos do pai em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/crianca-resgatada-rua-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Sobrinho que assumiu banca de milho após tio perder parte da visão no PI também pode ter problemas de vista sem óculos de proteção: 'tá quebrado'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/sobrinho-banca-de-milho-tio-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Mega-Sena 3092: bolão feito em Teresina acerta quina e ganha R$ 121 mil; veja cidades premiadas no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/mega-sena-3092.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Concurso da Guarda Municipal de Parnaíba oferece 100 vagas e salário de R$ 5,4 mil; edital sai segunda (30)",
+      "url": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/concursos/noticia/2026/11/29/concurso-guarda-civil-municipal-parnaiba.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Visto no Recife e consulta em San Diego: a preparação de menina do PI com síndrome rara para viagem aos EUA",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/menina-piaui-sindrome-rara-prepara-viagem-eua.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Empresário alvo de revista em avião: quais são as suspeitas investigadas pela PF",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/empresario-revista-aviao-suspeitas-pf.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Acidente na BR-222 deixa mulher morta e três feridos no Norte do Piauí; criança está entre as vítimas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/acidente-br-222-mulher-morta-tres-feridos-crianca-vitimas.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Morre aos 73 anos Antônio Quaresma, fotógrafo e professor aposentado da UFPI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/morre-antonio-quaresma-fotografo-professor-ufpi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Guirlanda de brownie: aprenda receita destaque no Clube Rural",
+      "url": "https://g1.globo.com/pi/piaui/cluberural/noticia/2026/11/29/guirlanda-de-brownie-clube-rural.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Após tio perder parte da visão, sobrinho assume banca de milho que é tradição há 40 anos em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/banca-de-milho-em-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/11/29/previsao-do-tempo-hoje-para-teresina-pi-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml",
       "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Governo do Estado investe R$ 31,8 milhões para melhorar infraestrutura, mobilidade e lazer nos municípios piauienses",
+      "url": "https://www.pi.gov.br/governo-do-estado-investe-r-318-milhoes-para-melhorar-infraestrutura-mobilidade-e-lazer-nos-municipios-piauienses/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Pesquisa da Uespi sobre o potencial do óleo de pequi no combate a bactérias é publicada em revista internacional",
+      "url": "https://www.pi.gov.br/pesquisa-da-uespi-sobre-o-potencial-do-oleo-de-pequi-no-combate-a-bacterias-e-publicada-em-revista-internacional/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Piauí tem 35 doadores de sangue raro identificados pelo Hemopi; histórias revelam a importância da doação para salvar vidas",
+      "url": "https://www.pi.gov.br/piaui-tem-35-doadores-de-sangue-raro-identificados-pelo-hemopi-historias-revelam-a-importancia-da-doacao-para-salvar-vidas/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "HGV realiza 50ª captação de órgãos em 2026 e viabiliza dois novos transplantes",
+      "url": "https://www.pi.gov.br/hgv-realiza-50a-captacao-de-orgaos-em-2026-e-viabiliza-dois-novos-transplantes/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Piauí vai formar 25 mil agentes comunitários para ampliar acesso da população aos serviços públicos digitais",
+      "url": "https://www.pi.gov.br/piaui-vai-formar-25-mil-agentes-comunitarios-para-ampliar-acesso-da-populacao-aos-servicos-publicos-digitais/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Com apoio do Governo do Piauí, filme “Babaçu Love” estreia nos cinemas do Norte e Nordeste em dezembro",
+      "url": "https://www.pi.gov.br/com-apoio-do-governo-do-piaui-filme-babacu-love-estreia-nos-cinemas-do-norte-e-nordeste-em-dezembro/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Após reforma, Museu do Mar amplia programação cultural e valoriza a identidade do litoral piauiense",
+      "url": "https://www.pi.gov.br/apos-reforma-museu-do-mar-amplia-programacao-cultural-e-valoriza-a-identidade-do-litoral-piauiense/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Fundo Caatinga amplia financiamento de projetos ambientais e combate à desertificação no Piauí",
+      "url": "https://www.pi.gov.br/fundo-caatinga-amplia-financiamento-de-projetos-ambientais-e-combate-a-desertificacao-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -248,70 +400,6 @@
       "feed": true
     },
     {
-      "date": "2026-11-28",
-      "title": "Primeira habilitação e serviços da CNH: saiba como acessar pelo Gov.pi Cidadão",
-      "url": "https://www.pi.gov.br/primeira-habilitacao-e-servicos-da-cnh-saiba-como-acessar-pelo-gov-pi-cidadao/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Governo do Estado destina R$ 1,18 milhão para obras de abastecimento de água em Dom Inocêncio e Caridade do Piauí",
-      "url": "https://www.pi.gov.br/governo-do-estado-destina-r-118-milhao-para-obras-de-abastecimento-de-agua-em-dom-inocencio-e-caridade-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "De antiga cadeia pública a espaço cultural, Casa Hermes Vieira valoriza a produção artística em Elesbão Veloso",
-      "url": "https://www.pi.gov.br/de-antiga-cadeia-publica-a-espaco-cultural-casa-hermes-vieira-valoriza-a-producao-artistica-em-elesbao-veloso/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Governo do Piauí estabelece revezamento de servidores públicos durante as festas de fim de ano",
-      "url": "https://www.pi.gov.br/governo-do-piaui-estabelece-revezamento-de-servidores-publicos-durante-as-festas-de-fim-de-ano/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Piauí forma mais de 190 brigadistas mirins e ensina estudantes a prevenir queimadas e proteger o meio ambiente",
-      "url": "https://www.pi.gov.br/piaui-forma-mais-de-190-brigadistas-mirins-e-ensina-estudantes-a-prevenir-queimadas-e-proteger-o-meio-ambiente/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Hospital Estadual de Parnaíba realiza terceira captação de múltiplos órgãos em 2026",
-      "url": "https://www.pi.gov.br/hospital-estadual-de-parnaiba-realiza-terceira-captacao-de-multiplos-orgaos-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "FestLuso encerra neste fim de semana com os espetáculos em Teresina e Floriano",
-      "url": "https://www.pi.gov.br/festluso-encerra-neste-fim-de-semana-com-os-espetaculos-em-teresina-e-floriano/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Piauí zera feminicídios entre mulheres acompanhadas pela Patrulha Maria da Penha em 2026",
-      "url": "https://www.pi.gov.br/piaui-zera-feminicidios-entre-mulheres-acompanhadas-pela-patrulha-maria-da-penha-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
       "date": "2026-11-27",
       "title": "SSP-PI recupera veículo com mandado de busca e apreensão em Teresina",
       "url": "https://www.ssp.pi.gov.br/ssp-pi-recupera-veiculo-com-mandado-de-busca-e-apreensao-em-teresina/",
@@ -339,94 +427,6 @@
       "date": "2026-11-27",
       "title": "'Quero justiça', diz sobrinha de passageiro que morreu 21 dias após acidente com ônibus em Teresina",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/passageiro-acidente-onibus-em-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Homem fica ferido ao tentar conter incêndio em apartamento em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/homem-ferido-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Motorista é condenado a mais de oito anos de prisão após acidente que matou motociclista no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/motorista-condenado-acidente.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Black Friday: Consumidora sai de casa às 4h30 e viaja mais de 40 km para comprar bicicleta em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/black-friday-em-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Polícia indicia quatro suspeitos por morte de blogueira e aponta adolescente como autora do crime",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/suspeitos-morte-blogueira.ghtml",
-      "source": "g1 Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Suspeito de agredir e ameaçar ex-companheira é preso após descumprir medida protetiva em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/suspeito-companheira-preso-medida-protetiva-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Água de riacho passa por nova análise após acidente com caminhão de agrotóxicos em balneário no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/analise-agrotoxicos-balneario.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Após romper lacre de fiscalização, loja alvo de denúncias por atraso na entrega de mercadorias é interditada novamente em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/loja-denuncias-interditada.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Empresário alvo de revista da PF em avião diz que investigação sobre R$ 850 mil apreendidos deve ser arquivada",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/empresario-revista-pf-aviao.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Suspeitos de matar idoso de 74 anos com tábua de cortar carne durante assalto são presos no litoral do Piauí",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/suspeitos-latrocinio-idoso.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Investigados em esquema de compras fraudulentas com cartões clonados no PI usavam chips em nome de terceiros; dentista preso",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/esquema-fraudes-terceiros.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Vinte bois são furtados de uma só vez de fazenda de vice-prefeito de cidade no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/bois-furtados.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true

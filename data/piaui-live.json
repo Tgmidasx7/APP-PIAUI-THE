@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:48:11.806Z",
+  "generatedAt": "2026-11-29T06:49:19.156Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -57,13 +57,21 @@
           "currency": "USD",
           "marketTime": "2026-11-27T19:44:58.000Z"
         },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3668.5,
-          "unit": "USD/oz",
-          "changePct": 0.47,
+        "wti": {
+          "symbol": "CL=F",
+          "price": 83.08,
+          "unit": "USD/barril",
+          "changePct": 3.63,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:58.000Z"
+          "marketTime": "2026-11-27T19:44:59.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1266.25,
+          "unit": "USc/bushel",
+          "changePct": 3.05,
+          "currency": "USX",
+          "marketTime": "2026-11-27T18:04:59.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
@@ -81,21 +89,13 @@
           "currency": "USD",
           "marketTime": "2026-11-27T19:44:59.000Z"
         },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 83.08,
-          "unit": "USD/barril",
-          "changePct": 3.63,
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3668.5,
+          "unit": "USD/oz",
+          "changePct": 0.47,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:59.000Z"
-        },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1266.25,
-          "unit": "USc/bushel",
-          "changePct": 3.05,
-          "currency": "USX",
-          "marketTime": "2026-11-27T18:04:59.000Z"
+          "marketTime": "2026-11-27T19:44:58.000Z"
         }
       }
     },
@@ -105,28 +105,60 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 37.3,
-        "humidity": 31,
-        "uv": 0.2,
-        "windKmh": 5.5,
-        "time": "2026-11-28T16:45",
+        "tempC": 26.9,
+        "humidity": 74,
+        "uv": 0,
+        "windKmh": 7.9,
+        "time": "2026-11-29T03:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 29,
-        "uv": 1.05
+        "tempC": 26.2,
+        "uv": 0
       },
       "picos": {
-        "tempC": 36.1,
-        "uv": 0.15
+        "tempC": 27.6,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 35.4,
-        "uv": 1.05
+        "tempC": 23.9,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-11-29",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/11/29/previsao-do-tempo-hoje-para-teresina-pi-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Motociclista morre em acidente próximo a ponte que liga cidades do Piauí e Maranhão",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/motociclista-morre-acidente.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Menina de 3 anos com síndrome genética ultrarrara no PI apresentou série de mudanças no desenvolvimento antes do diagnóstico, segundo família",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/menina-sindrome-genetica-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Cabo da PM passou por duas cirurgias após ser diagnosticado com Síndrome de Fournier; morreu após infarto",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/pm-morreu-infarto.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-11-28",
       "title": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas",
@@ -395,38 +427,6 @@
       "date": "2026-11-27",
       "title": "Vinte bois são furtados de uma só vez de fazenda de vice-prefeito de cidade no PI",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/bois-furtados.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Piauí regulamenta passe livre intermunicipal para pessoas com deficiência; veja regras",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/piaui-passe-livre.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Homem é morto com tiro no peito dentro de bar na Zona Norte de Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/homem-morto-bar-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Rafael Fonteles anuncia mais três nomes para o próximo mandato; veja",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/rafael-fonteles-mais-nomes.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Teresina lança licitação para comprar 100 ônibus por R$ 131 milhões; disputa será em dezembro",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/teresina-licitacao-onibus.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true

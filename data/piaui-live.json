@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:15:38.868Z",
+  "generatedAt": "2026-11-30T07:31:44.671Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1266.25,
-          "unit": "USc/bushel",
-          "changePct": 3.05,
-          "currency": "USX",
-          "marketTime": "2026-11-27T18:04:59.000Z"
-        },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 83.08,
-          "unit": "USD/barril",
-          "changePct": 3.63,
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3692.6,
+          "unit": "USD/oz",
+          "changePct": 3.67,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:59.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.49,
-          "unit": "USD/MMBtu",
-          "changePct": 9.64,
-          "currency": "USD",
-          "marketTime": "2026-11-27T19:44:59.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 463,
-          "unit": "USc/bushel",
-          "changePct": 6.62,
-          "currency": "USX",
-          "marketTime": "2026-11-27T18:04:58.000Z"
+          "marketTime": "2026-11-30T07:21:56.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
-          "price": 90.84,
+          "price": 91.89,
           "unit": "USD/barril",
-          "changePct": 1.64,
+          "changePct": 0.54,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:58.000Z"
+          "marketTime": "2026-11-30T07:20:43.000Z"
         },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3668.5,
-          "unit": "USD/oz",
-          "changePct": 0.47,
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1269.5,
+          "unit": "USc/bushel",
+          "changePct": 2.88,
+          "currency": "USX",
+          "marketTime": "2026-11-30T07:21:49.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.43,
+          "unit": "USD/MMBtu",
+          "changePct": 3.22,
           "currency": "USD",
-          "marketTime": "2026-11-27T19:44:58.000Z"
+          "marketTime": "2026-11-30T07:21:55.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 462.75,
+          "unit": "USc/bushel",
+          "changePct": 6.62,
+          "currency": "USX",
+          "marketTime": "2026-11-30T07:21:56.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 84.01,
+          "unit": "USD/barril",
+          "changePct": 2.39,
+          "currency": "USD",
+          "marketTime": "2026-11-30T07:21:53.000Z"
         }
       }
     },
@@ -110,7 +110,7 @@
         "uv": 0.55,
         "windKmh": 7.9,
         "time": "2026-11-29T17:15",
-        "status": "ok"
+        "status": "fallback (fetch failed)"
       },
       "parnaiba": {
         "tempC": 28.5,
@@ -127,6 +127,38 @@
     }
   },
   "news": [
+    {
+      "date": "2026-11-30",
+      "title": "Previsão do tempo hoje para Teresina (PI): muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/11/30/previsao-do-tempo-hoje-para-teresina-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Jovem é morto a tiros por dupla em moto em Teresina; vítima não tinha passagens pela polícia",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/jovem-morto-tiros.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Servidores terão revezamento no trabalho durante Natal e Ano Novo no PI; veja datas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/servidores-revezamento-datas.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Mulher morre após colisão entre moto e cavalo no PI; outras duas pessoas ficam feridas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/mulher-morre-moto-cavalo.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-11-29",
       "title": "Professor de 56 anos morre eletrocutado horas após enterro da mãe no PI",
@@ -361,30 +393,6 @@
     },
     {
       "date": "2026-11-28",
-      "title": "Homem foragido por estelionato em Goiás é preso no Centro de Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/foragido-por-estelionato-preso-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Menina de 3 anos é diagnosticada com síndrome genética ultrarrara no PI e busca tratamento nos EUA",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/menina-sindrome-rara-tratamento-eua.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/11/28/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-28",
       "title": "PM inicia Operação Boas Festas com reforço de mais de 150 policiais por dia no Centro de Teresina",
       "url": "https://www.pi.gov.br/pm-inicia-operacao-boas-festas-com-reforco-de-mais-de-150-policiais-por-dia-no-centro-de-teresina/",
       "source": "Governo do Piauí",
@@ -421,14 +429,6 @@
       "url": "https://www.ssp.pi.gov.br/ssp-pi-deflagra-operacao-cartao-fantasma-contra-esquema-de-compras-com-cartoes-clonados/",
       "source": "SSP-PI",
       "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-11-27",
-      "title": "'Quero justiça', diz sobrinha de passageiro que morreu 21 dias após acidente com ônibus em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/27/passageiro-acidente-onibus-em-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {

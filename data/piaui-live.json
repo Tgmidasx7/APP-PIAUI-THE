@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:37:13.334Z",
+  "generatedAt": "2026-12-02T01:51:33.736Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -17,8 +17,8 @@
         "valor": "0.14"
       },
       "usdBrl": {
-        "data": "30/11/2026",
-        "valor": "5.5501"
+        "data": "01/12/2026",
+        "valor": "5.5686"
       },
       "status": "ok"
     },
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "wti": {
-          "symbol": "CL=F",
-          "price": 82.5,
-          "unit": "USD/barril",
-          "changePct": 0.55,
-          "currency": "USD",
-          "marketTime": "2026-12-01T01:27:02.000Z"
-        },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1262,
+          "price": 1275.75,
           "unit": "USc/bushel",
-          "changePct": 2.27,
+          "changePct": 2.55,
           "currency": "USX",
-          "marketTime": "2026-12-01T01:26:58.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.39,
-          "unit": "USD/MMBtu",
-          "changePct": 2.14,
-          "currency": "USD",
-          "marketTime": "2026-12-01T01:26:25.000Z"
+          "marketTime": "2026-12-02T01:41:44.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
-          "price": 88.06,
+          "price": 92.36,
           "unit": "USD/barril",
-          "changePct": -3.65,
+          "changePct": -2.38,
           "currency": "USD",
-          "marketTime": "2026-12-01T01:24:05.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 458,
-          "unit": "USc/bushel",
-          "changePct": 5.53,
-          "currency": "USX",
-          "marketTime": "2026-12-01T01:26:58.000Z"
+          "marketTime": "2026-12-02T01:38:07.000Z"
         },
         "ouro": {
           "symbol": "GC=F",
-          "price": 3627.9,
+          "price": 3607.5,
           "unit": "USD/oz",
-          "changePct": 1.85,
+          "changePct": 2.03,
           "currency": "USD",
-          "marketTime": "2026-12-01T01:27:12.000Z"
+          "marketTime": "2026-12-02T01:41:45.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 461.5,
+          "unit": "USc/bushel",
+          "changePct": 4.95,
+          "currency": "USX",
+          "marketTime": "2026-12-02T01:41:44.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.53,
+          "unit": "USD/MMBtu",
+          "changePct": 7.95,
+          "currency": "USD",
+          "marketTime": "2026-12-02T01:41:46.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 86.54,
+          "unit": "USD/barril",
+          "changePct": 3.42,
+          "currency": "USD",
+          "marketTime": "2026-12-02T01:41:40.000Z"
         }
       }
     },
@@ -110,7 +110,7 @@
         "uv": 0,
         "windKmh": 11.9,
         "time": "2026-11-30T22:30",
-        "status": "ok"
+        "status": "fallback (fetch failed)"
       },
       "parnaiba": {
         "tempC": 27.7,
@@ -127,6 +127,254 @@
     }
   },
   "news": [
+    {
+      "date": "2026-12-02",
+      "title": "Sejus implanta Sistema de Procedimentos Policiais Eletrônicos na Polícia Penal do Piauí",
+      "url": "https://www.pi.gov.br/sejus-implanta-sistema-de-procedimentos-policiais-eletronicos-na-policia-penal-do-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Adapi suspende temporariamente exigência de cadastro prévio de produtores rurais no Piauí",
+      "url": "https://www.pi.gov.br/adapi-suspende-temporariamente-exigencia-de-cadastro-previo-de-produtores-rurais-no-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "SSP-PI prende suspeito de tráfico de drogas e homicídio na zona Sul de Teresina",
+      "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-suspeito-de-trafico-de-drogas-e-homicidio-na-zona-sul-de-teresina/",
+      "source": "SSP-PI",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Prato Cheio: Aposentada transforma aniversário em ação solidária e arrecada 1 tonelada de alimentos",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/prato-cheio-aposentada-aniversario.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Influenciador percorre litoral do PI após recomendações e se encanta: 'O povo foi o principal'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/influenciador-visita-litoral.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Prefeitura prevê R$ 342 milhões para ações nas zonas urbana e rural de Teresina em 2027",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/prefeitura-acoes-teresina-2027.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Vídeo registra assassinato de empresário no PI; três suspeitos são presos",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/suspeitos-morte-empresario-video.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Governo amplia 14º salário para professores e servidores de todas as escolas estaduais do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/governo-salario-profissionais-educacao-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Pai de menina de 8 anos recebe liberdade provisória; laudo confirma maus-tratos, diz delegado",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/pai-menina-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Vídeo: Jovem desce em poço de 30 metros para resgatar cachorro da avó no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/video-resgate-cachorro-poco.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Mais de 350 litros de agrotóxicos são interditados e empresa com registro vencido é autuada em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/agrotoxicos-interditados.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Cirurgia bariátrica pelo SUS agora pode ser realizada em hospital privado de Teresina; saiba como ter acesso",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/cirurgia-sus-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Sílvio Mendes anuncia que vai exonerar Eliane Nogueira de secretaria: “Pedido dela”",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/exoneracao-secretaria-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "IFPI abre inscrições para 615 vagas em cursos profissionalizantes para jovens e adultos; veja como se inscrever",
+      "url": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/noticia/2026/12/01/ifpi-inscricoes.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Oeiras e Teresina ficam entre as cidades mais quentes do Brasil e registram temperaturas acima de 40°C",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/cidades-quentes-brasil.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Empresário investigado por homicídio é morto a tiros no interior do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/empresario-morto.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Grupo suspeito de tráfico é alvo de operação com 16 mandados no litoral do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/grupo-suspeito-de-trafico.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Idoso morre após bater carro contra carreta em rodovia no Piauí; caminhoneiro não ficou ferido",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/idoso-morre-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Vizinhos ouvem tiros e encontram homem morto e outro ferido dentro de kitnet em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/homem-morto-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Motociclista morre após bater de frente em viatura da PM em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/motociclista-morre-acidente.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Homem dado como desaparecido vai à delegacia e acaba preso por dívida de pensão alimentícia no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/homem-desaparecido-preso.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Óleo de pequi pode ajudar no combate à bactéria associadas a infecções, aponta estudo publicado em revista internacional",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/estudo-oleo-de-pequi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/01/previsao-do-tempo-hoje-para-teresina-pi-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Governador anuncia pagamento de até quatro salários adicionais para profissionais de escolas que atingiram metas do Ideb",
+      "url": "https://www.pi.gov.br/governador-anuncia-pagamento-de-ate-quatro-salarios-adicionais-para-profissionais-de-escolas-que-atingiram-metas-do-ideb/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Polícia Militar lança Operação Hexágono para reforçar policiamento em três zonas de Teresina",
+      "url": "https://www.pi.gov.br/policia-militar-lanca-operacao-hexagono-para-reforcar-policiamento-em-tres-zonas-de-teresina/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Estudantes da rede estadual do Piauí participam de encontro nacional do Pé-de-Meia em Brasília",
+      "url": "https://www.pi.gov.br/estudantes-da-rede-estadual-do-piaui-participam-de-encontro-nacional-do-pe-de-meia-em-brasilia/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Rafael Fonteles anuncia 14º salário para profissionais de todas as 585 escolas estaduais do Piauí",
+      "url": "https://www.pi.gov.br/rafael-fonteles-anuncia-14o-salario-para-profissionais-de-todas-as-585-escolas-estaduais-do-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Passagens molhadas e cisternas transformam rotina de mais de 1.200 famílias em São João do Piauí",
+      "url": "https://www.pi.gov.br/passagens-molhadas-e-cisternas-transformam-rotina-de-mais-de-1-200-familias-em-sao-joao-do-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Piauí avança na alfabetização na idade certa e reúne municípios em seminário estadual",
+      "url": "https://www.pi.gov.br/seminario-do-ppaic-discute-caminhos-do-piaui-para-universalizar-a-alfabetizacao-na-idade-certa/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Adapi interdita 351 litros de agrotóxicos comercializados irregularmente em Teresina",
+      "url": "https://www.pi.gov.br/adapi-interdita-351-litros-de-agrotoxicos-comercializados-irregularmente-em-teresina/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Piauí integra reunião nacional de gestores financeiros em Fortaleza",
+      "url": "https://www.pi.gov.br/piaui-integra-reuniao-nacional-de-gestores-financeiros-em-fortaleza/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-11-30",
       "title": "'Estou salvando uma vida': Piauí tem 35 doadores de sangue raro; conheça histórias",
@@ -165,246 +413,6 @@
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/mpox-no-piaui-em-2026.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Suspeitos de participar de dois homicídios registrados em menos de seis horas em Floriano são presos",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/suspeitos-homicidios-presos.ghtml",
-      "source": "g1 Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Morador encontra corpo de homem boiando em rio e aciona bombeiros no litoral do PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/morador-corpo-boiando-rio.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Mulher denuncia abandono de cães e gatos após prisão de tutor em Teresina: 'Estão com sarna e carrapatos'",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/caes-e-gatos-prisao-de-tutor-em-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Iluminação de Natal será acesa nesta terça (1º) em Teresina; veja programação",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/iluminacao-natalina-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Inscrições para seletivo com 118 vagas e salários de R$ 5,1 mil em prefeitura do PI vão até sexta (4); veja cargos",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/inscricoes-seletivo-prefeitura-lagoa-do-barro-do-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Minha Casa, Minha Vida: contratos para construir 1.434 moradias no Piauí são assinados; veja cidades",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/minha-casa-minha-vida-teresina-floriano-parnaiba.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Indiciados por esquema de corrupção na Prefeitura de Teresina tinham funções definidas e atuavam de forma organizada, diz delegado",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/indiciados-inquerito-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "ICMS sobre energia solar: TJPI afasta imposto no excedente para geradores de mesma titularidade",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/icms-sobre-energia-solar-tjpi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Vídeo mostra recuperação de cão que teve patas amputadas após ser atropelado por trem em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/video-recuperacao-cao-atropelado-trem-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Homem é baleado várias vezes e fica ferido em ataque de dupla em moto no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/homem-baleado-dupla-moto.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Jovem de 20 anos é morto a tiros na frente da namorada em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/jovem-morto-tiros-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Sine oferta 450 vagas de emprego em Teresina e outras cidades do PI nesta segunda-feira (30); veja oportunidades",
-      "url": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/noticia/2026/11/30/sine-oferta-vagas-de-emprego-teresina-e-outras-cidades-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Jovem morre e outro fica gravemente ferido após acidente na BR-316 no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/jovem-morre-acidente.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Operação Gabinete de Ouro: inquérito sobre esquema de corrupção na Prefeitura de Teresina é concluído com seis indiciados",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/operacao-gabinete-de-ouro.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Horticultores denunciam furtos em horta comunitária de Teresina; número de trabalhadores cai mais da metade",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/horticultores-denunciam-furtos.ghtml",
-      "source": "g1 Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Criança de 8 anos descreveu tortura com pimenta nos olhos e boca, além de abusos sexuais em Teresina, diz conselheiro",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/crianca-encontrada-sozinha-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Incêndio de grandes proporções atinge terreno ao lado do TJ-PI em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/incendio-atinge-terreno.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Seleção da UESPI com bolsa de R$ 2,5 mil abre inscrições para cadastro reserva em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/selecao-bolsa-abre-inscricoes.ghtml",
-      "source": "g1 Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Previsão do tempo hoje para Teresina (PI): sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/11/30/previsao-do-tempo-hoje-para-teresina-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Piauí integra projeto-piloto para ampliar acesso a medicamentos contra o câncer no SUS",
-      "url": "https://www.pi.gov.br/piaui-integra-projeto-piloto-para-ampliar-acesso-a-medicamentos-contra-o-cancer-no-sus/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Professor e estudante da Escola do Mar representam o Piauí em seminário nacional sobre pesca artesanal e igualdade racial",
-      "url": "https://www.pi.gov.br/professor-e-estudante-da-escola-do-mar-representam-o-piaui-em-seminario-nacional-sobre-pesca-artesanal-e-igualdade-racial/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Mais de 550 professores da rede estadual participam de formação do Programa Seduc + English",
-      "url": "https://www.pi.gov.br/mais-de-550-professores-da-rede-estadual-participam-de-formacao-do-programa-seduc-english/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Governo do Estado entrega passagem molhada e cisternas nesta terça-feira (1º) em São João do Piauí",
-      "url": "https://www.pi.gov.br/governo-do-estado-entrega-passagem-molhada-e-cisternas-nesta-terca-feira-1o-em-sao-joao-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Piauí Saúde Digital facilita acesso a consultas com especialistas para pacientes acamados; saiba como funciona",
-      "url": "https://www.pi.gov.br/piaui-saude-digital-facilita-acesso-a-consultas-com-especialistas-para-pacientes-acamados-saiba-como-funciona/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Congresso Internacional Freemind encerra edição histórica no Piauí com foco em políticas sobre drogas",
-      "url": "https://www.pi.gov.br/congresso-internacional-freemind-encerra-edicao-historica-no-piaui-com-foco-em-politicas-sobre-drogas/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Piauí leva experiência de gestão do SUAS a encontro nacional em Recife",
-      "url": "https://www.pi.gov.br/piaui-leva-experiencia-de-gestao-do-suas-a-encontro-nacional-em-recife/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Sada realiza levantamento de informações para o Programa Bem Viver Semiárido em Juazeiro do Piauí e Sigefredo Pacheco",
-      "url": "https://www.pi.gov.br/sada-realiza-levantamento-de-informacoes-para-o-programa-bem-viver-semiarido-em-juazeiro-do-piaui-e-sigefredo-pacheco/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "OGE-PI divulga vencedores do concurso de fotografia sobre cidades e mudanças climáticas",
-      "url": "https://www.pi.gov.br/oge-pi-divulga-vencedores-do-concurso-de-fotografia-sobre-cidades-e-mudancas-climaticas/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Cendfol destaca avanços das políticas públicas sobre drogas e reinserção social durante congresso nacional no Piauí",
-      "url": "https://www.pi.gov.br/cendfol-destaca-avancos-das-politicas-publicas-sobre-drogas-e-reinsercao-social-durante-congresso-nacional-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Jovem é morto a tiros por dupla em moto em Teresina; vítima não tinha passagens pela polícia",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/jovem-morto-tiros.ghtml",
-      "source": "g1 Piauí",
-      "category": "Segurança",
       "feed": true
     },
     {
@@ -475,14 +483,6 @@
       "date": "2026-11-23",
       "title": "Piauí reduz feminicídios em 50% e registra a 5ª menor taxa de casos do Brasil em 2026",
       "url": "https://www.ssp.pi.gov.br/piaui-reduz-feminicidios-em-50-e-registra-a-5a-menor-taxa-de-casos-do-brasil-em-2026/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Operação integrada recupera 308 veículos no Piauí durante ação de combate a fraudes veiculares",
-      "url": "https://www.ssp.pi.gov.br/operacao-integrada-recupera-308-veiculos-no-piaui-durante-acao-de-combate-a-fraudes-veiculares/",
       "source": "SSP-PI",
       "category": "Segurança",
       "feed": true

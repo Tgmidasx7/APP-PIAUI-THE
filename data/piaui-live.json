@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:36:12.370Z",
+  "generatedAt": "2026-12-05T07:03:49.441Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -17,10 +17,10 @@
         "valor": "0.14"
       },
       "usdBrl": {
-        "data": "03/12/2026",
-        "valor": "5.6065"
+        "data": "04/12/2026",
+        "valor": "5.6934"
       },
-      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json)"
+      "status": "ok"
     },
     "siconfi": {
       "status": "ok",
@@ -51,49 +51,49 @@
       "quotes": {
         "wti": {
           "symbol": "CL=F",
-          "price": 82.99,
+          "price": 83.15,
           "unit": "USD/barril",
-          "changePct": 0.72,
+          "changePct": 0.91,
           "currency": "USD",
-          "marketTime": "2026-12-04T20:26:08.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3808.4,
-          "unit": "USD/oz",
-          "changePct": 3.89,
-          "currency": "USD",
-          "marketTime": "2026-12-04T20:26:09.000Z"
-        },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 91.39,
-          "unit": "USD/barril",
-          "changePct": -4.46,
-          "currency": "USD",
-          "marketTime": "2026-12-04T20:23:17.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.56,
-          "unit": "USD/MMBtu",
-          "changePct": 5.2,
-          "currency": "USD",
-          "marketTime": "2026-12-04T20:26:10.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 460,
-          "unit": "USc/bushel",
-          "changePct": 4.43,
-          "currency": "USX",
-          "marketTime": "2026-12-04T19:19:59.000Z"
+          "marketTime": "2026-12-04T21:59:58.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
           "price": 1258,
           "unit": "USc/bushel",
           "changePct": -0.24,
+          "currency": "USX",
+          "marketTime": "2026-12-04T19:19:59.000Z"
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 91.63,
+          "unit": "USD/barril",
+          "changePct": -4.21,
+          "currency": "USD",
+          "marketTime": "2026-12-04T21:59:30.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3783.3,
+          "unit": "USD/oz",
+          "changePct": 3.21,
+          "currency": "USD",
+          "marketTime": "2026-12-04T21:59:58.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.58,
+          "unit": "USD/MMBtu",
+          "changePct": 5.94,
+          "currency": "USD",
+          "marketTime": "2026-12-04T21:59:57.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 460.25,
+          "unit": "USc/bushel",
+          "changePct": 4.48,
           "currency": "USX",
           "marketTime": "2026-12-04T19:19:59.000Z"
         }
@@ -105,28 +105,52 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 36.4,
-        "humidity": 30,
-        "uv": 0.25,
-        "windKmh": 7.5,
-        "time": "2026-12-04T17:30",
+        "tempC": 26.3,
+        "humidity": 81,
+        "uv": 0,
+        "windKmh": 9.8,
+        "time": "2026-12-05T04:00",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 28.5,
-        "uv": 0.2
+        "tempC": 26.8,
+        "uv": 0
       },
       "picos": {
-        "tempC": 26.9,
+        "tempC": 25.1,
         "uv": 0
       },
       "bomJesus": {
-        "tempC": 29.3,
-        "uv": 0.55
+        "tempC": 22.8,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-05",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-teresina-pi-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Suspeito de dopar e estuprar mulheres em Teresina é indiciado por quatro crimes",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/suspeito-dopar-e-estuprar-mulheres-indiciado.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-05",
+      "title": "VI Encontro Estadual de Gestoras fortalece articulação entre municípios para ampliar políticas públicas para mulheres",
+      "url": "https://www.pi.gov.br/vi-encontro-estadual-de-gestoras-fortalece-articulacao-entre-municipios-para-ampliar-politicas-publicas-para-mulheres/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-04",
       "title": "Piauí registra menor número de vítimas de latrocínio desde 2015",
@@ -161,7 +185,39 @@
     },
     {
       "date": "2026-12-04",
-      "title": "VIDEO: Temporal com granizo registra rajadas de vento de quase 80 km/h no PI",
+      "title": "'Tem criança que a alimentação é quando vai para o projeto': instituições celebram doações do Prato Cheio",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/instituicoes-celebram-doacoes-prato-cheio.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Temporal com granizo danifica seis leitos de abrigo de idosos beneficiado pelo Prato Cheio no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/abrigo-de-idosos-beneficiado-pelo-prato-cheio.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Mãe diz que pai 'disciplinava' menina de 8 anos que denunciou abusos sexuais e tortura com pimenta nos olhos e boca no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/mae-menina-que-denunciou-abusos-pai.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Rafael Fonteles confirma permanência de gestores de quatro órgãos estaduais no próximo mandato",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/rafael-fonteles-gestores-orgaos-estaduais.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-04",
+      "title": "VÍDEO: Temporal com granizo registra rajadas de vento de quase 80 km/h no PI",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/temporal-granizo-vento-picos.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -313,49 +369,41 @@
     },
     {
       "date": "2026-12-04",
-      "title": "Árvores frutíferas são furtadas dias após serem plantadas no litoral do PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/arvores-frutiferas-furtadas.ghtml",
-      "source": "g1 Piauí",
+      "title": "Sempi oferta 35 bolsas integrais de pós-graduação para mulheres gestoras e técnicas da rede de proteção do Piauí",
+      "url": "https://www.pi.gov.br/sempi-oferta-35-bolsas-integrais-de-pos-graduacao-para-mulheres-gestoras-e-tecnicas-da-rede-de-protecao-do-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-04",
-      "title": "Temporal com ventos intensos causa destruição de comércios e embarcação em Picos",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/temporal-destruicao-picos.ghtml",
-      "source": "g1 Piauí",
+      "title": "Cofiex aprova financiamento de R$ 1 bilhão junto ao Banco dos Brics para ampliar estrutura do Porto Piauí",
+      "url": "https://www.pi.gov.br/cofiex-aprova-financiamento-de-r-1-bilhao-junto-ao-banco-dos-brics-para-ampliar-estrutura-do-porto-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-04",
-      "title": "Resultado Mega-Sena 3094: 35 apostas do PI acertam a quadra; veja cidades",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/resultado-mega-sena-3094.ghtml",
-      "source": "g1 Piauí",
+      "title": "Governo debate com conselheiros ações para os 12 territórios de desenvolvimento do Piauí",
+      "url": "https://www.pi.gov.br/governo-debate-com-conselheiros-acoes-para-os-12-territorios-de-desenvolvimento-do-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-04",
-      "title": "Pintor de 64 anos que viralizou ao cantar Elton John em Teresina aprendeu inglês sozinho: 'Vida me ensinou'",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/pintor-viralizou-cantar-elton-john.ghtml",
-      "source": "g1 Piauí",
+      "title": "Sesapi integra planejamento da Operação Rodovida, que busca reduzir índices de acidentes graves no trânsito",
+      "url": "https://www.pi.gov.br/sesapi-integra-planejamento-da-operacao-rodovida-que-busca-reduzir-indices-de-acidentes-graves-no-transito/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-04",
-      "title": "Jovem se torna fenômeno na internet e muda de vida com vídeos que misturam memes e música; conheça o criador da Pacify",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/jovem-internet-videos-memes-musica.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Previsão do tempo hoje para Teresina (PI): sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/04/previsao-do-tempo-hoje-para-teresina-pi-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí conquista Selo Prata por boas práticas no combate à Hepatite B",
+      "url": "https://www.pi.gov.br/piaui-conquista-selo-prata-por-boas-praticas-no-combate-a-hepatite-b/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -389,54 +437,6 @@
       "url": "https://www.pi.gov.br/em-parnaiba-representantes-de-escolas-de-21-municipios-discutem-plano-estadual-de-educacao-2026-2036/",
       "source": "Governo do Piauí",
       "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Em parceria com centro internacional de pesquisa, Seplan encerra curso sobre análise de custo-benefício de políticas públicas",
-      "url": "https://www.pi.gov.br/em-parceria-com-centro-internacional-de-pesquisa-seplan-encerra-curso-sobre-analise-de-custo-beneficio-de-politicas-publicas/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Semarh seleciona especialista em Gestão Técnica e Salvaguardas para o Pilares II",
-      "url": "https://www.pi.gov.br/semarh-seleciona-especialista-em-gestao-tecnica-e-salvaguardas-para-o-pilares-ii/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Badespi apresenta linhas de crédito para empreendedores e produtores rurais de Campo Largo do Piauí",
-      "url": "https://www.pi.gov.br/badespi-apresenta-linhas-de-credito-para-empreendedores-e-produtores-rurais-de-campo-largo-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Etipi reúne diretorias para alinhar estratégias e definir prioridades para 2027",
-      "url": "https://www.pi.gov.br/etipi-reune-diretorias-para-alinhar-estrategias-e-definir-prioridades-para-2027/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Com investimento de mais de R$ 5,8 milhões, SAF entrega 291 equipamentos agrícolas e 19 escrituras rurais",
-      "url": "https://www.pi.gov.br/com-investimento-de-mais-de-r-58-milhoes-saf-entrega-291-equipamentos-agricolas-e-19-escrituras-rurais/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Brega raiz piauiense é tema de edição especial da Feira na Praça neste domingo (6)",
-      "url": "https://www.pi.gov.br/feira-na-praca-abre-dezembro-com-programacao-especial-dedicada-ao-brega-raiz-piauiense/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {

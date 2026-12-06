@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:11:57.377Z",
+  "generatedAt": "2026-12-06T06:53:36.182Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -20,7 +20,7 @@
         "data": "04/12/2026",
         "valor": "5.6934"
       },
-      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json)"
+      "status": "ok"
     },
     "siconfi": {
       "status": "ok",
@@ -49,11 +49,27 @@
         }
       },
       "quotes": {
-        "wti": {
-          "symbol": "CL=F",
-          "price": 83.15,
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 91.63,
           "unit": "USD/barril",
-          "changePct": 0.91,
+          "changePct": -3.33,
+          "currency": "USD",
+          "marketTime": "2026-12-04T21:59:30.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.58,
+          "unit": "USD/MMBtu",
+          "changePct": 2.84,
+          "currency": "USD",
+          "marketTime": "2026-12-04T21:59:57.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3783.3,
+          "unit": "USD/oz",
+          "changePct": 4.29,
           "currency": "USD",
           "marketTime": "2026-12-04T21:59:58.000Z"
         },
@@ -61,23 +77,15 @@
           "symbol": "ZS=F",
           "price": 1258,
           "unit": "USc/bushel",
-          "changePct": -0.24,
+          "changePct": -1.02,
           "currency": "USX",
           "marketTime": "2026-12-04T19:19:59.000Z"
         },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 91.63,
+        "wti": {
+          "symbol": "CL=F",
+          "price": 83.15,
           "unit": "USD/barril",
-          "changePct": -4.21,
-          "currency": "USD",
-          "marketTime": "2026-12-04T21:59:30.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3783.3,
-          "unit": "USD/oz",
-          "changePct": 3.21,
+          "changePct": -3.77,
           "currency": "USD",
           "marketTime": "2026-12-04T21:59:58.000Z"
         },
@@ -85,17 +93,9 @@
           "symbol": "ZC=F",
           "price": 460.25,
           "unit": "USc/bushel",
-          "changePct": 4.48,
+          "changePct": 3.2,
           "currency": "USX",
           "marketTime": "2026-12-04T19:19:59.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.58,
-          "unit": "USD/MMBtu",
-          "changePct": 5.94,
-          "currency": "USD",
-          "marketTime": "2026-12-04T21:59:57.000Z"
         }
       }
     },
@@ -105,28 +105,44 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 37.7,
-        "humidity": 25,
-        "uv": 0.4,
-        "windKmh": 8.1,
-        "time": "2026-12-05T17:00",
+        "tempC": 26.9,
+        "humidity": 71,
+        "uv": 0,
+        "windKmh": 8.7,
+        "time": "2026-12-06T03:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 29.1,
-        "uv": 0.75
+        "tempC": 26.1,
+        "uv": 0
       },
       "picos": {
-        "tempC": 33.3,
-        "uv": 0.15
+        "tempC": 25.2,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 32.7,
-        "uv": 0.2
+        "tempC": 21.6,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-06",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Jovem é encontrado morto ao lado de motocicleta em rodovia no Piauí; polícia suspeita de acidente",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/jovem-morto-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
     {
       "date": "2026-12-05",
       "title": "Morre Elias Araújo, fundador do restaurante 'Camarão do Elias', em Teresina",
@@ -257,6 +273,22 @@
     },
     {
       "date": "2026-12-05",
+      "title": "Piauí recebe primeiro Centro de Operações de Segurança (SOC) da RNP no Nordeste",
+      "url": "https://www.pi.gov.br/piaui-recebe-primeiro-centro-de-operacoes-de-seguranca-soc-da-rnp-no-nordeste/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Porto Piauí conclui embarque de minério de ferro e inaugura rota de exportação direta para a China",
+      "url": "https://www.pi.gov.br/porto-piaui-conclui-embarque-de-minerio-de-ferro-e-inaugura-rota-de-exportacao-direta-para-a-china/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-05",
       "title": "Metrô de Teresina terá circulação limitada e suspensão de viagens durante serviços na via férrea",
       "url": "https://www.pi.gov.br/metro-de-teresina-tera-circulacao-limitada-e-suspensao-de-viagens-durante-servicos-na-via-ferrea/",
       "source": "Governo do Piauí",
@@ -317,22 +349,6 @@
       "url": "https://www.pi.gov.br/piaui-amplia-acesso-a-doacao-de-sangue-com-unidades-na-capital-e-no-interior-veja-onde-doar-e-como-agendar/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Hospital de Uruçuí registra mais de 49 mil atendimentos em seis meses e amplia serviços especializados na região do Cerrado",
-      "url": "https://www.pi.gov.br/hospital-de-urucui-registra-mais-de-49-mil-atendimentos-em-seis-meses-e-amplia-servicos-especializados-na-regiao-do-cerrado/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Professor da Uespi de Piripiri desenvolve cartilha sobre direitos da pessoa idosa e fortalecimento de vínculos",
-      "url": "https://www.pi.gov.br/professor-da-uespi-de-piripiri-desenvolve-cartilha-sobre-direitos-da-pessoa-idosa-e-fortalecimento-de-vinculos/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
       "feed": true
     },
     {
@@ -421,22 +437,6 @@
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/homem-prisao-teresina.ghtml",
       "source": "g1 Piauí",
       "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Frank Aguiar brinca sobre busca por namorada piauiense: 'Estou recebendo currículos'",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/frank-aguiar-busca-por-namorada.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Motorista bêbado bate em moto, capota carro, foge a pé e acaba preso com arma em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/motorista-preso-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {

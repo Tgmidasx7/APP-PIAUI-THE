@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:13:02.991Z",
+  "generatedAt": "2026-12-07T07:27:03.258Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -20,7 +20,7 @@
         "data": "04/12/2026",
         "valor": "5.6934"
       },
-      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?formato=json)"
+      "status": "ok"
     },
     "siconfi": {
       "status": "ok",
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3783.3,
-          "unit": "USD/oz",
-          "changePct": 4.29,
-          "currency": "USD",
-          "marketTime": "2026-12-04T21:59:58.000Z"
-        },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 83.15,
-          "unit": "USD/barril",
-          "changePct": -3.77,
-          "currency": "USD",
-          "marketTime": "2026-12-04T21:59:58.000Z"
-        },
         "brent": {
           "symbol": "BZ=F",
-          "price": 91.63,
+          "price": 93.12,
           "unit": "USD/barril",
-          "changePct": -3.33,
+          "changePct": -2.32,
           "currency": "USD",
-          "marketTime": "2026-12-04T21:59:30.000Z"
+          "marketTime": "2026-12-07T07:16:54.000Z"
         },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 460.25,
-          "unit": "USc/bushel",
-          "changePct": 3.2,
-          "currency": "USX",
-          "marketTime": "2026-12-04T19:19:59.000Z"
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3790.7,
+          "unit": "USD/oz",
+          "changePct": 3.02,
+          "currency": "USD",
+          "marketTime": "2026-12-07T07:17:02.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1258,
+          "price": 1257.5,
           "unit": "USc/bushel",
-          "changePct": -1.02,
+          "changePct": -1.24,
           "currency": "USX",
-          "marketTime": "2026-12-04T19:19:59.000Z"
+          "marketTime": "2026-12-07T07:15:56.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 84.53,
+          "unit": "USD/barril",
+          "changePct": -2.83,
+          "currency": "USD",
+          "marketTime": "2026-12-07T07:17:02.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
-          "price": 3.58,
+          "price": 3.5,
           "unit": "USD/MMBtu",
-          "changePct": 2.84,
+          "changePct": -1.52,
           "currency": "USD",
-          "marketTime": "2026-12-04T21:59:57.000Z"
+          "marketTime": "2026-12-07T07:16:42.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 460.5,
+          "unit": "USc/bushel",
+          "changePct": 2.56,
+          "currency": "USX",
+          "marketTime": "2026-12-07T07:17:01.000Z"
         }
       }
     },
@@ -105,28 +105,52 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 38.3,
-        "humidity": 23,
-        "uv": 0.95,
-        "windKmh": 9.2,
-        "time": "2026-12-06T17:00",
+        "tempC": 26.5,
+        "humidity": 79,
+        "uv": 0,
+        "windKmh": 8.3,
+        "time": "2026-12-07T04:15",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 29.5,
-        "uv": 0.8
+        "tempC": 26.5,
+        "uv": 0
       },
       "picos": {
-        "tempC": 34.4,
-        "uv": 0.65
+        "tempC": 25.3,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 34.2,
-        "uv": 1.05
+        "tempC": 22,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-07",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/07/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Temporal com ventos de quase 80 km/h derrubou mais de 10 postes e deixou casas interditadas em Picos",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/temporal-picos.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Promotor acusado de cobrar R$ 3 milhões para arquivar investigação pode perder cargo no MPPI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/promotor-perder-cargo.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-06",
       "title": "Idoso morre após perder controle de moto e bater em mureta no interior do PI",
@@ -371,30 +395,6 @@
       "date": "2026-12-05",
       "title": "Lotomania: Aposta de Teresina ganha R$ 86,9 mil com 19 acertos",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/lotomania-aposta-19-acertos.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Transporte escolar: 95% das cidades do PI usam veículos com mais de 10 anos, aponta TCE",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/transporte-escolar-tce.ghtml",
-      "source": "g1 Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Internada há meses, menina de 5 anos ganha formatura do ABC dentro de hospital em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/internada-menina-formatura-do-abc-hospital-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Previsão do tempo hoje para Teresina (PI): céu nublado com possibilidade de garoa de dia e à noite",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-teresina-pi-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true

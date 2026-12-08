@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T01:41:53.161Z",
+  "generatedAt": "2026-12-08T17:57:56.303Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
       "uf": "PI",
       "municipiosCount": 224,
-      "status": "fallback (This operation was aborted)"
+      "status": "fallback (HTTP 404 for https://servicodados.ibge.gov.br/api/v1/projecoes/populacao/BR)"
     },
     "bcb": {
       "selic": {
@@ -17,8 +17,8 @@
         "valor": "0.14"
       },
       "usdBrl": {
-        "data": "07/12/2026",
-        "valor": "5.6706"
+        "data": "08/12/2026",
+        "valor": "5.7726"
       },
       "status": "ok"
     },
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "wti": {
-          "symbol": "CL=F",
-          "price": 81.05,
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 89.91,
           "unit": "USD/barril",
-          "changePct": -6.83,
+          "changePct": -3.26,
           "currency": "USD",
-          "marketTime": "2026-12-08T01:31:58.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3799.8,
-          "unit": "USD/oz",
-          "changePct": 3.27,
-          "currency": "USD",
-          "marketTime": "2026-12-08T01:32:05.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 458.5,
-          "unit": "USc/bushel",
-          "changePct": 2.12,
-          "currency": "USX",
-          "marketTime": "2026-12-08T01:30:36.000Z"
+          "marketTime": "2026-12-08T17:47:52.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1256.75,
+          "price": 1259.5,
           "unit": "USc/bushel",
-          "changePct": -1.3,
+          "changePct": -0.2,
           "currency": "USX",
-          "marketTime": "2026-12-08T01:31:43.000Z"
+          "marketTime": "2026-12-08T17:47:54.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
-          "price": 3.5,
+          "price": 3.64,
           "unit": "USD/MMBtu",
-          "changePct": -1.35,
+          "changePct": -0.49,
           "currency": "USD",
-          "marketTime": "2026-12-08T01:31:48.000Z"
+          "marketTime": "2026-12-08T17:47:54.000Z"
         },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 89.39,
-          "unit": "USD/barril",
-          "changePct": -6.23,
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3796.6,
+          "unit": "USD/oz",
+          "changePct": 0.68,
           "currency": "USD",
-          "marketTime": "2026-12-08T01:32:03.000Z"
+          "marketTime": "2026-12-08T17:47:54.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 81.74,
+          "unit": "USD/barril",
+          "changePct": -3.11,
+          "currency": "USD",
+          "marketTime": "2026-12-08T17:47:56.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 454.25,
+          "unit": "USc/bushel",
+          "changePct": 0.94,
+          "currency": "USX",
+          "marketTime": "2026-12-08T17:47:51.000Z"
         }
       }
     },
@@ -105,28 +105,164 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 31.3,
-        "humidity": 51,
-        "uv": 0,
-        "windKmh": 11.1,
-        "time": "2026-12-07T22:30",
+        "tempC": 38.7,
+        "humidity": 26,
+        "uv": 0.8,
+        "windKmh": 8.2,
+        "time": "2026-12-08T14:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 27.8,
-        "uv": 0
+        "tempC": 31.5,
+        "uv": 5.2
       },
       "picos": {
-        "tempC": 29.2,
-        "uv": 0
+        "tempC": 37.6,
+        "uv": 1.75
       },
       "bomJesus": {
-        "tempC": 27.7,
-        "uv": 0
+        "tempC": 36.5,
+        "uv": 6
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-08",
+      "title": "Motociclista morre em acidente entre duas motos e carro no Norte do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/acidente-motos-e-carro.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Grupo armado é suspeito de assaltar dois postos em 30 minutos no PI; vídeo mostra funcionário rendido",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/assalto-postos-de-combustiveis-monsenhor-gil.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "'Sou justiceiro': preso por homicídio confessa 2º assassinato e diz que matava por acreditar que eram criminosos",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/preso-por-homicidio-confessa-segundo-assassinato.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Oeiras e Teresina superam 41°C e lideram ranking das cidades mais quentes do Brasil",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/cidades-mais-quentes-do-brasil.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Após primeira exportação, Porto Piauí tem operações com minério de ferro embargadas por órgão ambiental",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/porto-piaui-operacoes-minerio-de-ferro.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Jovem é morto a tiros após suspeitos fingirem ser policiais em Teresina; cerca de 25 disparos",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/jovem-morto-a-tiros-em-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Ataque de abelhas deixa suplente de vereador ferido e mata cadela da família em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/ataque-de-abelhas-suplente-de-vereador-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Adolescente é apreendido e confessa ter atirado contra irmãos gêmeos em Teresina; um morreu e outro segue internado",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/adolescente-apreendido-morte-de-irmaos-gemeos-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Menina de 2 anos que morreu afogada em clube em Teresina brincava com outras crianças, dizem bombeiros",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/menina-que-morreu-afogada-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "VÍDEO: Professores usam IA para mostrar profissões dos sonhos a alunos de comunidade quilombola no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/video-ia-profissoes-dos-sonhos-alunos.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/08/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Rafael Fonteles sanciona lei que cria roteiro estadual de cicloturismo &#8220;Piauí no Pedal”",
+      "url": "https://www.pi.gov.br/rafael-fonteles-sanciona-lei-que-cria-roteiro-estadual-de-cicloturismo-piaui-no-pedal/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Governo do Piauí prevê investimento de mais de R$ 880 mil em obras em Jurema e Manoel Emídio",
+      "url": "https://www.pi.gov.br/governo-do-piaui-preve-investimento-de-mais-de-r-880-mil-em-obras-em-jurema-e-manoel-emidio/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Polo de Artesanato do São Pedro beneficia mais de 80 pessoas com atividades culturais em Teresina",
+      "url": "https://www.pi.gov.br/polo-de-artesanato-do-sao-pedro-beneficia-mais-de-80-pessoas-com-atividades-culturais-em-teresina/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Palácio de Karnak inaugura decoração natalina nesta quinta-feira (10), com atrações interativas e elementos iluminados",
+      "url": "https://www.pi.gov.br/palacio-de-karnak-inaugura-decoracao-natalina-nesta-quinta-feira-10-com-atracoes-interativas-e-elementos-iluminados/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Projeto Inclusão Itinerante alcança 11 municípios e atende mais de 1,6 mil pessoas com deficiência em todo o Piauí",
+      "url": "https://www.pi.gov.br/projeto-inclusao-itinerante-alcanca-11-municipios-e-atende-mais-de-16-mil-pessoas-com-deficiencia-em-todo-o-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Trabalho e qualificação profissional abrem novos caminhos para ressocialização de internos do sistema prisional no Piauí",
+      "url": "https://www.pi.gov.br/trabalho-e-qualificacao-profissional-abrem-novos-caminhos-para-ressocializacao-de-internos-do-sistema-prisional-no-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-07",
       "title": "SSP-PI cumpre seis mandados contra suspeitos de integrar organização criminosa em Teresina",
@@ -249,46 +385,6 @@
     },
     {
       "date": "2026-12-07",
-      "title": "Duas pessoas são presas durante operação contra o tráfico de drogas e o crime organizado em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/operacao-piaui-draco.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "MC Gui e noiva piauiense anunciam espera do primeiro filho e visitam Piauí para comer carne de carneiro",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/mc-gui-noiva-primeiro-filho-visitam-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Irmãos gêmeos são baleados na calçada de casa em Teresina; um deles morre e outro fica ferido",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/gemeos-baleados.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Acidente deixa carro atravessado na Ponte da Tabuleta e causa congestionamento entre Teresina e Timon",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/acidente-ponte-da-tabuleta.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/07/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
       "title": "Piauí adere a programa nacional de proteção a crianças e adolescentes ameaçados de morte",
       "url": "https://www.pi.gov.br/piaui-adere-a-programa-nacional-de-protecao-a-criancas-e-adolescentes-ameacados-de-morte/",
       "source": "Governo do Piauí",
@@ -316,102 +412,6 @@
       "title": "Exportações do Piauí crescem 16,4% de janeiro a novembro de 2026",
       "url": "https://www.pi.gov.br/exportacoes-do-piaui-crescem-164-de-janeiro-a-novembro-de-2026/",
       "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Piauíprev esclarece etapas para realização do Censo Previdenciário",
-      "url": "https://www.pi.gov.br/piauiprev-esclarece-etapas-para-realizacao-do-censo-previdenciario/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Piauiense Creusa Angélica conquista prata no Brasileiro de Halterofilismo e busca vaga nas Paralimpíadas de 2028",
-      "url": "https://www.pi.gov.br/piauiense-creusa-angelica-conquista-prata-no-brasileiro-de-halterofilismo-e-busca-vaga-nas-paralimpiadas-de-2028/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Etipi ganha destaque na Revista Sapiência e apresenta avanços da transformação digital do Piauí",
-      "url": "https://www.pi.gov.br/etipi-ganha-destaque-na-revista-sapiencia-e-apresenta-avancos-da-transformacao-digital-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Semarh orienta empreendedores sobre pagamento e regularização da taxa de fiscalização ambiental no Piauí",
-      "url": "https://www.pi.gov.br/semarh-orienta-empreendedores-sobre-pagamento-e-regularizacao-da-taxa-de-fiscalizacao-ambiental-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Férias no Piauí: aplicativo reúne opções de passeios, hospedagens e atrativos turísticos",
-      "url": "https://www.pi.gov.br/ferias-no-piaui-aplicativo-reune-opcoes-de-passeios-hospedagens-e-atrativos-turisticos/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Governo do Estado homenageia destaques do agronegócio com Medalha do Mérito Agropecuário nesta terça (8) na Expoapi",
-      "url": "https://www.pi.gov.br/governo-do-estado-homenageia-destaques-do-agronegocio-com-medalha-do-merito-agropecuario-nesta-terca-8-na-expoapi/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Temporal com ventos de quase 80 km/h derrubou mais de 10 postes e deixou casas interditadas em Picos",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/temporal-picos.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Promotor acusado de cobrar R$ 3 milhões para arquivar investigação pode perder cargo no MPPI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/promotor-perder-cargo.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Idoso morre após perder controle de moto e bater em mureta no interior do PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/idoso-morre-perder-controle-moto.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Metrô de Teresina terá circulação limitada e viagens suspensas a partir de segunda-feira (7)",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/metro-de-teresina-viagens-suspensas.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Promotor acusado de cobrar R$ 3 milhões para arquivar investigação já foi flagrado em vídeo negociando com empresário; assista",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/promotor-acusado-arquivar-investigacao-video.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Promotor acusado de cobrar R$ 3 milhões para arquivar investigação é afastado do cargo por cinco anos e tem salário reduzido pela metade",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/promotor-mauricio-verdejo-afastado-salario.ghtml",
-      "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:57:56.303Z",
+  "generatedAt": "2026-12-09T03:36:24.099Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 89.91,
-          "unit": "USD/barril",
-          "changePct": -3.26,
-          "currency": "USD",
-          "marketTime": "2026-12-08T17:47:52.000Z"
-        },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1259.5,
+          "price": 1268.75,
           "unit": "USc/bushel",
-          "changePct": -0.2,
+          "changePct": 0.53,
           "currency": "USX",
-          "marketTime": "2026-12-08T17:47:54.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.64,
-          "unit": "USD/MMBtu",
-          "changePct": -0.49,
-          "currency": "USD",
-          "marketTime": "2026-12-08T17:47:54.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3796.6,
-          "unit": "USD/oz",
-          "changePct": 0.68,
-          "currency": "USD",
-          "marketTime": "2026-12-08T17:47:54.000Z"
-        },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 81.74,
-          "unit": "USD/barril",
-          "changePct": -3.11,
-          "currency": "USD",
-          "marketTime": "2026-12-08T17:47:56.000Z"
+          "marketTime": "2026-12-09T03:26:21.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
-          "price": 454.25,
+          "price": 452.5,
           "unit": "USc/bushel",
-          "changePct": 0.94,
+          "changePct": 0.56,
           "currency": "USX",
-          "marketTime": "2026-12-08T17:47:51.000Z"
+          "marketTime": "2026-12-09T03:23:54.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 82.08,
+          "unit": "USD/barril",
+          "changePct": -2.7,
+          "currency": "USD",
+          "marketTime": "2026-12-09T03:26:01.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.57,
+          "unit": "USD/MMBtu",
+          "changePct": -2.35,
+          "currency": "USD",
+          "marketTime": "2026-12-09T03:25:55.000Z"
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 88.15,
+          "unit": "USD/barril",
+          "changePct": -5.15,
+          "currency": "USD",
+          "marketTime": "2026-12-09T03:23:54.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3790,
+          "unit": "USD/oz",
+          "changePct": 0.51,
+          "currency": "USD",
+          "marketTime": "2026-12-09T03:26:22.000Z"
         }
       }
     },
@@ -105,28 +105,60 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 38.7,
-        "humidity": 26,
-        "uv": 0.8,
-        "windKmh": 8.2,
-        "time": "2026-12-08T14:45",
+        "tempC": 29,
+        "humidity": 64,
+        "uv": 0,
+        "windKmh": 12.7,
+        "time": "2026-12-09T00:30",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 31.5,
-        "uv": 5.2
+        "tempC": 27.7,
+        "uv": 0
       },
       "picos": {
-        "tempC": 37.6,
-        "uv": 1.75
+        "tempC": 28.5,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 36.5,
-        "uv": 6
+        "tempC": 26.4,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-09",
+      "title": "Governo do Estado homenageia nomes que contribuem para o desenvolvimento do agronegócio no Piauí",
+      "url": "https://www.pi.gov.br/governo-do-estado-homenageia-nomes-que-contribuem-para-o-desenvolvimento-do-agronegocio-no-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Jovens de 25 e 15 anos são mortos a tiros em ataque dentro de casa em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/irmaos-mortos-tiros-casa.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Inscrições para auxílio-moradia da Uespi começam nesta quarta (9); veja como participar",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/auxilio-moradia-uespi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Motorista fica ferido após batida entre veículos de carga na BR-230, no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/motorista-ferido-batida.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-08",
       "title": "Motociclista morre em acidente entre duas motos e carro no Norte do PI",
@@ -145,7 +177,7 @@
     },
     {
       "date": "2026-12-08",
-      "title": "'Sou justiceiro': preso por homicídio confessa 2º assassinato e diz que matava por acreditar que eram criminosos",
+      "title": "Preso por homicídio confessa 2º assassinato e diz que matava por acreditar que eram criminosos",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/preso-por-homicidio-confessa-segundo-assassinato.ghtml",
       "source": "g1 Piauí",
       "category": "Segurança",
@@ -212,6 +244,14 @@
       "title": "Previsão do tempo hoje para Teresina (PI): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/08/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Porto Piauí mantém operações após Semarh confirmar validade das licenças ambientais",
+      "url": "https://www.pi.gov.br/porto-piaui-mantem-operacoes-apos-semarh-confirmar-validade-das-licencas-ambientais/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -361,30 +401,6 @@
     },
     {
       "date": "2026-12-07",
-      "title": "Noiva de MC Gui tem desejo de comer carneiro na gravidez; veja como piauienses preparam a iguaria",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/noiva-mc-gui-desejo-comer-carneiro.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Cerca de 48 mil beneficiários do Bolsa Família em Teresina correm risco de perder o benefício; entenda",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/beneficiarios-bolsa-familia.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Suspeito de tentar fraudar concurso da PM é preso em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/suspeito-fraude-concurso-pm.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
       "title": "Piauí adere a programa nacional de proteção a crianças e adolescentes ameaçados de morte",
       "url": "https://www.pi.gov.br/piaui-adere-a-programa-nacional-de-protecao-a-criancas-e-adolescentes-ameacados-de-morte/",
       "source": "Governo do Piauí",
@@ -397,22 +413,6 @@
       "url": "https://www.pi.gov.br/uespi-divulga-edital-para-auxilio-moradia-com-80-vagas-de-r-300-mensais/",
       "source": "Governo do Piauí",
       "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Badespi leva orientação sobre crédito a empreendedores e produtores rurais de Piracuruca e Cocal dos Alves",
-      "url": "https://www.pi.gov.br/badespi-leva-orientacao-sobre-credito-a-empreendedores-e-produtores-rurais-de-piracuruca-e-cocal-dos-alves/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Exportações do Piauí crescem 16,4% de janeiro a novembro de 2026",
-      "url": "https://www.pi.gov.br/exportacoes-do-piaui-crescem-164-de-janeiro-a-novembro-de-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {

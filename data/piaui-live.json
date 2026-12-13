@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:53:41.821Z",
+  "generatedAt": "2026-12-13T12:50:15.809Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -20,7 +20,7 @@
         "data": "11/12/2026",
         "valor": "5.7407"
       },
-      "status": "fallback (This operation was aborted)"
+      "status": "fallback (Unexpected token '<', \"<?xml vers\"... is not valid JSON)"
     },
     "siconfi": {
       "status": "ok",
@@ -31,45 +31,25 @@
     "commodities": {
       "status": "ok",
       "icbr": {
-        "total": {
-          "data": "01/11/2026",
-          "valor": "478.73"
-        },
-        "agro": {
-          "data": "01/11/2026",
-          "valor": "480.16"
-        },
-        "metal": {
-          "data": "01/11/2026",
-          "valor": "709.32"
-        },
-        "energia": {
-          "data": "01/11/2026",
-          "valor": "233.04"
-        }
+        "total": null,
+        "agro": null,
+        "metal": null,
+        "energia": null
       },
       "quotes": {
         "wti": {
           "symbol": "CL=F",
           "price": 77.2,
           "unit": "USD/barril",
-          "changePct": -5.38,
+          "changePct": -6.19,
           "currency": "USD",
           "marketTime": "2026-12-11T21:59:58.000Z"
-        },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 83.04,
-          "unit": "USD/barril",
-          "changePct": -7.62,
-          "currency": "USD",
-          "marketTime": "2026-12-11T21:59:33.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
           "price": 1264.25,
           "unit": "USc/bushel",
-          "changePct": 0.76,
+          "changePct": -0.02,
           "currency": "USX",
           "marketTime": "2026-12-11T19:19:59.000Z"
         },
@@ -77,25 +57,33 @@
           "symbol": "ZC=F",
           "price": 444,
           "unit": "USc/bushel",
-          "changePct": 0.17,
+          "changePct": 1.6,
           "currency": "USX",
           "marketTime": "2026-12-11T19:19:59.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.97,
-          "unit": "USD/MMBtu",
-          "changePct": 14.21,
-          "currency": "USD",
-          "marketTime": "2026-12-11T21:59:55.000Z"
         },
         "ouro": {
           "symbol": "GC=F",
           "price": 3743.7,
           "unit": "USD/oz",
-          "changePct": -1.09,
+          "changePct": -1.41,
           "currency": "USD",
           "marketTime": "2026-12-11T21:59:55.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.97,
+          "unit": "USD/MMBtu",
+          "changePct": 10.09,
+          "currency": "USD",
+          "marketTime": "2026-12-11T21:59:55.000Z"
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 83.04,
+          "unit": "USD/barril",
+          "changePct": -8.5,
+          "currency": "USD",
+          "marketTime": "2026-12-11T21:59:33.000Z"
         }
       }
     },
@@ -105,28 +93,100 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 34.9,
+        "tempC": 34.3,
         "humidity": 41,
-        "uv": 0,
-        "windKmh": 3.3,
-        "time": "2026-12-12T18:45",
+        "uv": 7.05,
+        "windKmh": 5.9,
+        "time": "2026-12-13T09:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 28.1,
-        "uv": 0
+        "tempC": 32.2,
+        "uv": 4.9
       },
       "picos": {
-        "tempC": 32.7,
-        "uv": 0
+        "tempC": 32.8,
+        "uv": 7.35
       },
       "bomJesus": {
-        "tempC": 32.2,
-        "uv": 0
+        "tempC": 28.2,
+        "uv": 7.15
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-13",
+      "title": "Falta de água pode afetar 28 bairros de Teresina a partir das 20h deste domingo (13)",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/falta-agua-bairros-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Pavê de bombom: aprenda deliciosa receita no Clube Rural",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/pave-de-bombom-receita.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Jovem com deficiência visual supera desafios e cursa pedagogia na Uespi com sonho de ajudar crianças no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/jovem-deficiencia-visual-pedagogia.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Calor extremo: Cidades mais quentes do PI somam 216 dias com temperaturas acima de 40°C, aponta Semarh",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/calor-extremo-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Previsão do tempo hoje para Teresina (PI): sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-teresina-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Teatro Sávio Barão supera 37 mil espectadores e impulsiona cena cultural em Picos",
+      "url": "https://www.pi.gov.br/teatro-savio-barao-supera-37-mil-espectadores-e-impulsiona-cena-cultural-em-picos/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Hospital da Polícia Militar ultrapassa 3,8 mil cirurgias ortopédicas em 2026 e reforça estrutura de atendimento no Piauí",
+      "url": "https://www.pi.gov.br/hospital-da-policia-militar-ultrapassa-38-mil-cirurgias-ortopedicas-em-2026-e-reforca-estrutura-de-atendimento-no-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Festival Estadual Seduc + Cultura reúne estudantes da rede estadual em Teresina nesta segunda-feira (14)",
+      "url": "https://www.pi.gov.br/festival-estadual-seduc-cultura-reune-estudantes-da-rede-estadual-em-teresina-nesta-segunda-feira-14/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Campeonato Piauiense de Karatê-Dô Tradicional será realizado neste domingo (13), em Teresina",
+      "url": "https://www.pi.gov.br/campeonato-piauiense-de-karate-do-tradicional-sera-realizado-neste-domingo-13-em-teresina/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-12",
       "title": "Secretário de cultura de Porto, no PI, morre; prefeitura lamenta",
@@ -264,22 +324,6 @@
       "feed": true
     },
     {
-      "date": "2026-12-12",
-      "title": "Piauí reduz focos de queimadas em 32% com reforço na prevenção e formação de 3,4 mil brigadistas",
-      "url": "https://www.pi.gov.br/piaui-reduz-focos-de-queimadas-em-32-com-reforco-na-prevencao-e-formacao-de-34-mil-brigadistas/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Oportunidade Jovem recebe cadastro de novos participantes e empresas até o fim de dezembro no Piauí; veja como acessar",
-      "url": "https://www.pi.gov.br/oportunidade-jovem-recebe-cadastro-de-novos-participantes-e-empresas-ate-o-fim-de-dezembro-no-piaui-veja-como-acessar/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
       "date": "2026-12-11",
       "title": "Poste cai após ser atingido por carro e interdita parcialmente Avenida Jóquei Clube em Teresina",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/poste-cai-teresina.ghtml",
@@ -348,62 +392,6 @@
       "title": "Rafael Fonteles define chefias do Detran e do Iaspi e anuncia mais seis nomes para gestão",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/rafael-fonteles-detran-iaspi-nomes-para-gestao.ghtml",
       "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Gestantes denunciam filas e demora para marcar consultas na Maternidade Evangelina Rosa em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/gestantes-denunciam-filas-e-demora-maternidade-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Eleições 2026: TRE conclui análise das contas dos eleitos e suplentes; diplomação será na quarta (16)",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/tre-analise-contas-eleitos-diplomacao.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Inmet emite alerta de grande perigo por onda de calor e aviso de baixa umidade para o Piauí",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/inmet-alerta-onda-de-calor-baixa-umidade.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Avião que caiu em rodovia no PI: polícia investiga se era usado para transporte de drogas",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-policia-investiga.ghtml",
-      "source": "g1 Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Piauí registra aumento no número de viajantes, mas ainda não recupera nível pré-pandemia; falta de dinheiro limita deslocamentos, diz IBGE",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/viagens-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Feiras de profissões aproximam estudantes da rede estadual do mercado de trabalho e incentivam a criatividade",
-      "url": "https://www.pi.gov.br/feiras-de-profissoes-aproximam-estudantes-da-rede-estadual-do-mercado-de-trabalho-e-incentivam-a-criatividade/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Pacto pela Economia fortalece a agricultura familiar em municípios do sul do Piauí",
-      "url": "https://www.pi.gov.br/pacto-pela-economia-fortalece-a-agricultura-familiar-em-municipios-do-sul-do-piaui/",
-      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },

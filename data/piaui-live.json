@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:50:15.809Z",
+  "generatedAt": "2026-12-14T07:34:31.423Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -20,7 +20,7 @@
         "data": "11/12/2026",
         "valor": "5.7407"
       },
-      "status": "fallback (Unexpected token '<', \"<?xml vers\"... is not valid JSON)"
+      "status": "ok"
     },
     "siconfi": {
       "status": "ok",
@@ -31,59 +31,71 @@
     "commodities": {
       "status": "ok",
       "icbr": {
-        "total": null,
-        "agro": null,
-        "metal": null,
-        "energia": null
+        "total": {
+          "data": "01/11/2026",
+          "valor": "478.73"
+        },
+        "agro": {
+          "data": "01/11/2026",
+          "valor": "480.16"
+        },
+        "metal": {
+          "data": "01/11/2026",
+          "valor": "709.32"
+        },
+        "energia": {
+          "data": "01/11/2026",
+          "valor": "233.04"
+        }
       },
       "quotes": {
         "wti": {
           "symbol": "CL=F",
-          "price": 77.2,
+          "price": 77.73,
           "unit": "USD/barril",
-          "changePct": -6.19,
+          "changePct": -5.22,
           "currency": "USD",
-          "marketTime": "2026-12-11T21:59:58.000Z"
-        },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1264.25,
-          "unit": "USc/bushel",
-          "changePct": -0.02,
-          "currency": "USX",
-          "marketTime": "2026-12-11T19:19:59.000Z"
+          "marketTime": "2026-12-14T07:24:35.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
-          "price": 444,
+          "price": 443.5,
           "unit": "USc/bushel",
-          "changePct": 1.6,
+          "changePct": 0.97,
           "currency": "USX",
-          "marketTime": "2026-12-11T19:19:59.000Z"
+          "marketTime": "2026-12-14T07:24:29.000Z"
         },
         "ouro": {
           "symbol": "GC=F",
-          "price": 3743.7,
+          "price": 3730.9,
           "unit": "USD/oz",
-          "changePct": -1.41,
+          "changePct": -1.86,
           "currency": "USD",
-          "marketTime": "2026-12-11T21:59:55.000Z"
+          "marketTime": "2026-12-14T07:24:41.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
-          "price": 3.97,
+          "price": 3.9,
           "unit": "USD/MMBtu",
-          "changePct": 10.09,
+          "changePct": 7.02,
           "currency": "USD",
-          "marketTime": "2026-12-11T21:59:55.000Z"
+          "marketTime": "2026-12-14T07:24:22.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
-          "price": 83.04,
+          "price": 83.66,
           "unit": "USD/barril",
-          "changePct": -8.5,
+          "changePct": -6.73,
           "currency": "USD",
-          "marketTime": "2026-12-11T21:59:33.000Z"
+          "marketTime": "2026-12-14T07:24:23.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1261,
+          "unit": "USc/bushel",
+          "changePct": -0.67,
+          "currency": "USX",
+          "marketTime": "2026-12-14T07:23:57.000Z"
         }
       }
     },
@@ -93,28 +105,92 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 34.3,
-        "humidity": 41,
-        "uv": 7.05,
-        "windKmh": 5.9,
-        "time": "2026-12-13T09:45",
+        "tempC": 26.7,
+        "humidity": 74,
+        "uv": 0,
+        "windKmh": 7.6,
+        "time": "2026-12-14T04:30",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 32.2,
-        "uv": 4.9
+        "tempC": 26.5,
+        "uv": 0
       },
       "picos": {
-        "tempC": 32.8,
-        "uv": 7.35
+        "tempC": 27.7,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 28.2,
-        "uv": 7.15
+        "tempC": 25,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-13",
+      "title": "Homem é preso suspeito de agredir companheira após ela se recusar a entregar dinheiro de benefícios no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/preso-agredir-companheira.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Criminosos são flagrados tentando arrombar caixas eletrônicos no PI; polícia faz buscas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/criminosos-arrombar-caixas-eletronicos.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Corpo de homem que desapareceu após pular em rio é encontrado no litoral do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/corpo-homem-desapareceu-encontrado.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Cajutone: confeitaria piauiense cria panetone com doce, suco e castanha de caju",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/panetone-caju.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Sindilojas anuncia comércio aberto até as 18h aos sábados em Teresina, mas sindicato dos trabalhadores diz que ainda não há acordo",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/comercio-sabados-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Resultado Mega-Sena 3098: aposta do PI ganha R$ 26,9 mil na quina; outras 28 acertam a quadra",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/resultado-mega-sena-3098.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Bebê de 11 meses é encontrado sozinho em imóvel durante prisão da mãe por suspeita de tráfico em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/bebe-prisao-mae-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Homem é encontrado morto com indícios de violência em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/homem-encontrado-morto-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-13",
       "title": "Falta de água pode afetar 28 bairros de Teresina a partir das 20h deste domingo (13)",
@@ -157,6 +233,22 @@
     },
     {
       "date": "2026-12-13",
+      "title": "Atlético Piauiense vence Traipu nos pênaltis e conquista bicampeonato do Brasileiro de Futsal",
+      "url": "https://www.pi.gov.br/atletico-piauiense-vence-traipu-nos-penaltis-e-conquista-bicampeonato-do-brasileiro-de-futsal/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Obras da adutora de Jaicós avançam e vão beneficiar 22 mil moradores",
+      "url": "https://www.pi.gov.br/obras-da-adutora-de-jaicos-avancam-e-vao-beneficiar-22-mil-moradores/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-13",
       "title": "Teatro Sávio Barão supera 37 mil espectadores e impulsiona cena cultural em Picos",
       "url": "https://www.pi.gov.br/teatro-savio-barao-supera-37-mil-espectadores-e-impulsiona-cena-cultural-em-picos/",
       "source": "Governo do Piauí",
@@ -189,7 +281,7 @@
     },
     {
       "date": "2026-12-12",
-      "title": "Secretário de cultura de Porto, no PI, morre; prefeitura lamenta",
+      "title": "Secretário de Cultura morre aos 34 anos no Piauí; cidade decreta luto oficial de três dias",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/secretario-de-cultura-de-porto-piaui.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -308,89 +400,9 @@
       "feed": true
     },
     {
-      "date": "2026-12-12",
-      "title": "Equoterapia alcança 2.500 atendimentos gratuitos no Piauí em 2026",
-      "url": "https://www.pi.gov.br/equoterapia-alcanca-2-500-atendimentos-gratuitos-no-piaui-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Iaspi Saúde passa a oferecer telemedicina gratuita pelo Piauí Saúde Digital",
-      "url": "https://www.pi.gov.br/iaspi-saude-passa-a-oferecer-telemedicina-gratuita-pelo-piaui-saude-digital/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
       "date": "2026-12-11",
       "title": "Poste cai após ser atingido por carro e interdita parcialmente Avenida Jóquei Clube em Teresina",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/poste-cai-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Prefeitura de Teresina anuncia calendário de matrículas para novos alunos da rede municipal em 2027; veja datas",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/prefeitura-calendario-de-matriculas.ghtml",
-      "source": "g1 Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Dono de avião que caiu em cidade no Piauí é identificado pela polícia",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-em-cidade-no-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Programa gratuito de Ensino Médio com formação profissional abre 110 vagas no Piauí; confira",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/gratuito-formacao-profissional.ghtml",
-      "source": "g1 Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "PM é condenado a 21 anos de prisão por matar adolescente com tiro na nuca em São Raimundo Nonato",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/pm-morte-adolescente.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Desembargadoras Basiliça Alves e Liana Ferraz tomam posse na direção do TRT-PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/desembargadoras-posse-trt-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "'Me leva para casa': animal sem pata, vítima de atropelamento e abandono; veja cães esperando adoção no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/caes-adocao-no-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Maternidade do Satélite perde leitos e opera com mofo e macas quebradas em Teresina, diz CRM-PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/maternidade-fiscalizacao-crm.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Rafael Fonteles define chefias do Detran e do Iaspi e anuncia mais seis nomes para gestão",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/rafael-fonteles-detran-iaspi-nomes-para-gestao.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true

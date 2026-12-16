@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:53:31.690Z",
+  "generatedAt": "2026-12-16T05:46:53.557Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -17,8 +17,8 @@
         "valor": "0.36"
       },
       "usdBrl": {
-        "data": "14/12/2026",
-        "valor": "5.7686"
+        "data": "15/12/2026",
+        "valor": "5.7868"
       },
       "status": "ok"
     },
@@ -51,51 +51,51 @@
       "quotes": {
         "wti": {
           "symbol": "CL=F",
-          "price": 77,
+          "price": 76.48,
           "unit": "USD/barril",
-          "changePct": -5.99,
+          "changePct": -0.93,
           "currency": "USD",
-          "marketTime": "2026-12-15T09:43:32.000Z"
-        },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 82.6,
-          "unit": "USD/barril",
-          "changePct": -8.41,
-          "currency": "USD",
-          "marketTime": "2026-12-15T09:43:31.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 445.75,
-          "unit": "USc/bushel",
-          "changePct": 3.24,
-          "currency": "USX",
-          "marketTime": "2026-12-15T09:42:31.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3719.8,
-          "unit": "USD/oz",
-          "changePct": -0.69,
-          "currency": "USD",
-          "marketTime": "2026-12-15T09:43:15.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.87,
-          "unit": "USD/MMBtu",
-          "changePct": -2.64,
-          "currency": "USD",
-          "marketTime": "2026-12-15T09:43:26.000Z"
+          "marketTime": "2026-12-16T05:36:50.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1247.25,
+          "price": 1244.5,
           "unit": "USc/bushel",
-          "changePct": -1.95,
+          "changePct": -1.56,
           "currency": "USX",
-          "marketTime": "2026-12-15T09:42:13.000Z"
+          "marketTime": "2026-12-16T05:34:01.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 442.25,
+          "unit": "USc/bushel",
+          "changePct": 3.51,
+          "currency": "USX",
+          "marketTime": "2026-12-16T05:30:04.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.88,
+          "unit": "USD/MMBtu",
+          "changePct": -2.42,
+          "currency": "USD",
+          "marketTime": "2026-12-16T05:36:02.000Z"
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 82.31,
+          "unit": "USD/barril",
+          "changePct": -2.9,
+          "currency": "USD",
+          "marketTime": "2026-12-16T05:35:52.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3712.6,
+          "unit": "USD/oz",
+          "changePct": -0.83,
+          "currency": "USD",
+          "marketTime": "2026-12-16T05:36:54.000Z"
         }
       }
     },
@@ -105,306 +105,338 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 27.4,
-        "humidity": 78,
-        "uv": 1,
-        "windKmh": 8.1,
-        "time": "2026-12-15T06:45",
+        "tempC": 27.6,
+        "humidity": 73,
+        "uv": 0,
+        "windKmh": 6.3,
+        "time": "2026-12-16T02:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 27.4,
-        "uv": 0.7
+        "tempC": 27.3,
+        "uv": 0
       },
       "picos": {
-        "tempC": 28.3,
-        "uv": 1.25
+        "tempC": 28.9,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 25.1,
-        "uv": 1
+        "tempC": 24.8,
+        "uv": 0
       }
     }
   },
   "news": [
     {
-      "date": "2026-12-15",
-      "title": "Calor extremo no Piauí: conheça a cidade que teve mais de 60 dias com temperaturas acima de 40°C em 2026",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/calor-extremo-piaui-oeiras.ghtml",
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para União (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-uniao-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Várzea Branca (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-varzea-branca-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para São Lourenço do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-lourenco-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com algumas nuvens; não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Vera Mendes (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-vera-mendes-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Teresina (PI): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-teresina-pi-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Valença do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-valenca-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-wall-ferraz-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para São Julião (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-juliao-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Uruçuí (PI): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-urucui-pi-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Santa Rosa do Piauí (PI): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-rosa-do-piaui-pi-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Várzea Grande (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-varzea-grande-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Simplício Mendes (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-simplicio-mendes-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Vila Nova do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-vila-nova-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Pajeú do Piauí (PI): Sol com muitas nuvens de manhã e pancadas de chuva à tarde; à noite, a chuva para",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-pajeu-do-piaui-pi-sol-com-muitas-nuvens-de-manha-e-pancadas-de-chuva-a-tarde-a-noite-a-chuva-para.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Sussuapara (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sussuapara-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Sebastião Barros (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sebastiao-barros-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Tamboril do Piauí (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-tamboril-do-piaui-pi-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Sebastião Leal (PI): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sebastiao-leal-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Simões (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-simoes-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para São José do Divino (PI): Sol com aumento de nuvens à tarde; muitas nuvens à noite, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-jose-do-divino-pi-sol-com-aumento-de-nuvens-a-tarde-muitas-nuvens-a-noite-mas-nao-chove.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-tanque-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Previsão do tempo hoje para São João da Serra (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-joao-da-serra-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-15",
-      "title": "Homem de 56 anos é encontrado morto após forro de teto desabar em casa no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-campo-maior.ghtml",
-      "source": "g1 Piauí",
+      "title": "Operação integrada prende sete pessoas e cumpre 17 mandados contra organização criminosa em Picos",
+      "url": "https://www.ssp.pi.gov.br/operacao-integrada-prende-sete-pessoas-e-cumpre-17-mandados-contra-organizacao-criminosa-em-picos/",
+      "source": "SSP-PI",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "ANP autoriza Brasbio, primeira indústria de etanol de milho e sorgo do Piauí, a operar em Uruçuí",
+      "url": "https://www.pi.gov.br/anp-autoriza-brasbio-primeira-industria-de-etanol-de-milho-e-sorgo-do-piaui-a-operar-em-urucui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Obras do maior frigorífico de aves do Nordeste avançam no Piauí, com previsão de gerar mais de 10 mil empregos",
+      "url": "https://www.pi.gov.br/obras-do-maior-frigorifico-de-aves-do-nordeste-avancam-no-piaui-com-previsao-de-gerar-mais-de-10-mil-empregos/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Tecnologia aproxima saúde dos piauienses e quase 3 milhões de pessoas foram beneficiadas em 4 anos com o Piauí Saúde Digital",
+      "url": "https://www.pi.gov.br/tecnologia-aproxima-saude-dos-piauienses-e-quase-3-milhoes-de-pessoas-foram-beneficiadas-em-4-anos-com-o-piaui-saude-digital/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Detran-PI registra alta de 63% na emissão de primeira habilitação em três anos",
+      "url": "https://www.pi.gov.br/detran-pi-registra-alta-de-63-na-emissao-de-primeira-habilitacao-em-tres-anos/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Governo do Piauí aprova incentivos para quatro empresas com previsão de 392 empregos",
+      "url": "https://www.pi.gov.br/governo-do-piaui-aprova-incentivos-para-quatro-empresas-com-previsao-de-392-empregos/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Iaspi faz prestação de contas com lançamento de revista digital",
+      "url": "https://www.pi.gov.br/iaspi-faz-prestacao-de-contas-com-lancamento-de-revista-digital/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Semarh capacita equipe em São Paulo para melhorar monitoramento da água no Piauí",
+      "url": "https://www.pi.gov.br/semarh-capacita-equipe-em-sao-paulo-para-melhorar-monitoramento-da-agua-no-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Com apoio da Secult, Festival DEVIR reúne arte, diversidade e economia criativa nesta terça-feira (15)",
+      "url": "https://www.pi.gov.br/com-apoio-da-secult-festival-devir-reune-arte-diversidade-e-economia-criativa-nesta-terca-feira-15/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Curta piauiense conquista dois prêmios no 17º Festival de Cinema de Triunfo, em Pernambuco",
+      "url": "https://www.pi.gov.br/curta-piauiense-conquista-dois-premios-no-17o-festival-de-cinema-de-triunfo-em-pernambuco/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Agrespi alcança melhor resultado do Nordeste em boas práticas regulatórias sobre abastecimento emergencial de água",
+      "url": "https://www.pi.gov.br/agrespi-alcanca-melhor-resultado-do-nordeste-em-boas-praticas-regulatorias-sobre-abastecimento-emergencial-de-agua/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-14",
-      "title": "Teresina terá emissão gratuita de segunda via de documentos e atendimento jurídico nesta terça (15)",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/teresina-emissao-documentos-atendimento-juridico.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Rafael Fonteles anuncia mais 15 nomes para secretarias e órgãos do PI em 2027; veja lista",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/rafael-fonteles-nomes-governo-do-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Homem é encontrado morto em caixa d'água no quintal de casa no PI; polícia investiga afogamento",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-encontrado-morto-luzilandia.ghtml",
-      "source": "g1 Piauí",
+      "title": "SSP-PI prende homem por tráfico de droga e furto qualificado na zona Sul de Teresina",
+      "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-homem-por-trafico-de-droga-e-furto-qualificado-na-zona-sul-de-teresina/",
+      "source": "SSP-PI",
       "category": "Segurança",
       "feed": true
     },
     {
       "date": "2026-12-14",
-      "title": "Homem é preso suspeito de tentar matar outro a facadas em União, no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/preso-suspeito-de-tentar-matar-homem.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Câmera registra ataque a tiros contra homem sentado com amigos em frente a bar no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/camera-ataque-a-tiros-homem-picos.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Estudo revela bairros com maiores proporções de moradores brancos e negros em Teresina; veja quais",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/bairros-proporcoes-brancos-e-negros-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Homem é baleado e morre em calçada na Zona Sul de Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Cadastro para programas habitacionais de Teresina já reúne 22 mil famílias e passa a ser permanente",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/cadastro-para-programas-habitacionais-de-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Jovem é preso suspeito de estupro coletivo de adolescente de 16 anos em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jovem-preso-suspeito-teresina.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Mais de R$ 200 mil e 400 maços de cigarro são apreendidos em operação da PRF no litoral do PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/dinheiro-macos-cigarro-apreendidos-operacao-prf-litoral.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Adolescente suspeito de render dono de concessionária com arma durante roubo de carro é apreendido em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/adolescente-apreendido-teresina.ghtml",
-      "source": "g1 Piauí",
+      "title": "Instituto de Cidadania Digital alcança 100% dos municípios piauienses com unidades de atendimento",
+      "url": "https://www.ssp.pi.gov.br/instituto-de-cidadania-digital-alcanca-100-dos-municipios-piauienses-com-unidades-de-atendimento/",
+      "source": "SSP-PI",
       "category": "Segurança",
       "feed": true
     },
     {
-      "date": "2026-12-14",
-      "title": "Quando começam as chuvas no Piauí? Veja o que diz a previsão para o início do período chuvoso em todo o estado",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/quando-comecam-chuvas-piaui-previsao-periodo-chuvoso.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Homem de 27 anos é morto a tiros durante comemoração de aniversário de amigos no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-tiros-comemoracao.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Sine oferece 428 vagas de emprego em quatro cidades do Piauí nesta segunda-feira (14); confira",
-      "url": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/noticia/2026/12/14/sine-vagas-emprego-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Abastecimento de água será suspenso temporariamente em quatro cidades do litoral do PI; veja data e horário",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/abastecimento-agua-suspenso-cidades-litoral.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Contribuintes têm até terça-feira (15) para aderir ao Refis 2026 e obter descontos de até 95% em juros e multas no PI; saiba como",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/refis-2026-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Moto cai em tubulação após colisão com ônibus escolar e carro tomba em acidente na BR-316, em Teresina",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/br-interditada.ghtml",
-      "source": "g1 Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Jovem morre após ataque a tiros no Piauí; polícia suspeita que ele tenha sido morto por engano",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jovem-morto-piaui.ghtml",
-      "source": "g1 Piauí",
+      "date": "2026-12-12",
+      "title": "Operação Silêncio e Paz: SSP-PI conduz quatro pessoas e apreende drogas e arma de fogo na zona Sul de Teresina",
+      "url": "https://www.ssp.pi.gov.br/operacao-silencio-e-paz-ssp-pi-conduz-quatro-pessoas-e-apreende-drogas-e-arma-de-fogo-na-zona-sul-de-teresina/",
+      "source": "SSP-PI",
       "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Motociclista é flagrado com 4 kg de maconha após sofrer acidente e quebrar a perna no litoral do PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/motociclista-acidente-autuado-maconha.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Jogador morre após sofrer mal súbito durante partida de futebol no Piauí",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jogador-morre-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Golpe usa nome do Bolsa Família para roubar dados bancários e dinheiro de vítimas no PI, alerta delegado",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/golpe-bolsa-familia-delegado.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Previsão do tempo hoje para Teresina (PI): muitas nuvens o dia todo, com aberturas de sol",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-teresina-pi-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Adolescente morre afogado no rio Parnaíba enquanto tomava banho com amigos no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/adolescente-morre-afogado.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Seduc-PI realiza último Encontro Territorial para construção do Plano Estadual de Educação 2026-2036 em Picos",
-      "url": "https://www.pi.gov.br/seduc-pi-realiza-ultimo-encontro-territorial-para-construcao-do-plano-estadual-de-educacao-2026-2036-em-picos/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Reforma Tributária: Sefaz-PI orienta contribuintes sobre novas regras para emissão de documentos fiscais eletrônicos",
-      "url": "https://www.pi.gov.br/reforma-tributaria-sefaz-pi-orienta-contribuintes-sobre-novas-regras-para-emissao-de-documentos-fiscais-eletronicos/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Seduc + Cultura: Festival premia talentos da rede estadual em mostra artística em Teresina",
-      "url": "https://www.pi.gov.br/seduc-cultura-festival-premia-talentos-da-rede-estadual-em-mostra-artistica-em-teresina/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Piauí participa de reunião regional em Fortaleza (CE) para alinhar execução do Projeto Sertão Vivo",
-      "url": "https://www.pi.gov.br/piaui-participa-de-reuniao-regional-em-fortaleza-ce-para-alinhar-execucao-do-projeto-sertao-vivo/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Rafael Fonteles será diplomado para segundo mandato como governador do Piauí nesta quarta (16)",
-      "url": "https://www.pi.gov.br/rafael-fonteles-sera-diplomado-para-segundo-mandato-como-governador-do-piaui-nesta-quarta-16/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Piauiense Nathielle Boneca conquista prata no Pan-Americano de Capoeira, no Peru",
-      "url": "https://www.pi.gov.br/piauiense-nathielle-boneca-conquista-prata-no-pan-americano-de-capoeira-no-peru/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Sead divulga relação de imóveis do Estado previstos para futuros leilões públicos",
-      "url": "https://www.pi.gov.br/sead-divulga-relacao-de-imoveis-do-estado-previstos-para-futuros-leiloes-publicos/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "SDE e parceiros discutem fortalecimento da cadeia produtiva da opala de Pedro II",
-      "url": "https://www.pi.gov.br/sde-e-parceiros-discutem-fortalecimento-da-cadeia-produtiva-da-opala-de-pedro-ii/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Guilherme Medeiros conquista bronze no Sul-Americano Sub-18 e coroa temporada histórica para o atletismo piauiense",
-      "url": "https://www.pi.gov.br/guilherme-medeiros-conquista-bronze-no-sul-americano-sub-18-e-coroa-temporada-historica-para-o-atletismo-piauiense/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Central de Diagnóstico de Castelo do Piauí já realizou mais de 18 mil exames e atendimentos em 2026",
-      "url": "https://www.pi.gov.br/central-de-diagnostico-de-castelo-do-piaui-ja-realizou-mais-de-18-mil-exames-e-atendimentos-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {
@@ -451,38 +483,6 @@
       "date": "2026-12-10",
       "title": "SSP-PI prende suspeito de homicídio durante ação integrada no litora",
       "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-suspeito-de-homicidio-durante-acao-integrada-no-litora/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-09",
-      "title": "SSP-PI e MPPI acompanham demolição de 18 imóveis abandonados em Luís Correia",
-      "url": "https://www.ssp.pi.gov.br/ssp-pi-e-mppi-acompanham-demolicao-de-18-imoveis-abandonados-em-luis-correia/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-09",
-      "title": "SSP-PI deflagra operação contra organização criminosa com movimentação financeira superior a R$ 20 milhões",
-      "url": "https://www.ssp.pi.gov.br/ssp-pi-deflagra-operacao-contra-organizacao-criminosa-com-movimentacao-financeira-superior-a-r-20-milhoes/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Homem preso por homicídio confessa segundo assassinato durante interrogatório em Teresina",
-      "url": "https://www.ssp.pi.gov.br/homem-preso-por-homicidio-confessa-segundo-assassinato-durante-interrogatorio-em-teresina/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-07",
-      "title": "SSP-PI prende investigado por homicídio na zona Norte de Teresina e apreende arma de fogo",
-      "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-investigado-por-homicidio-na-zona-norte-de-teresina-e-apreende-arma-de-fogo/",
       "source": "SSP-PI",
       "category": "Segurança",
       "feed": true

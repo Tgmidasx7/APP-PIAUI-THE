@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T16:56:31.333Z",
+  "generatedAt": "2026-12-16T23:54:02.861Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
       "uf": "PI",
       "municipiosCount": 224,
-      "status": "fallback (HTTP 404 for https://servicodados.ibge.gov.br/api/v1/projecoes/populacao/BR)"
+      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v1/localidades/estados/22/municipios)"
     },
     "bcb": {
       "selic": {
@@ -20,7 +20,7 @@
         "data": "15/12/2026",
         "valor": "5.7868"
       },
-      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?formato=json)"
+      "status": "fallback (Unexpected token '<', \"<?xml vers\"... is not valid JSON)"
     },
     "siconfi": {
       "status": "ok",
@@ -31,102 +31,178 @@
     "commodities": {
       "status": "ok",
       "icbr": {
-        "total": {
-          "data": "01/11/2026",
-          "valor": "478.73"
-        },
-        "agro": {
-          "data": "01/11/2026",
-          "valor": "480.16"
-        },
-        "metal": {
-          "data": "01/11/2026",
-          "valor": "709.32"
-        },
-        "energia": {
-          "data": "01/11/2026",
-          "valor": "233.04"
-        }
+        "total": null,
+        "agro": null,
+        "metal": null,
+        "energia": null
       },
       "quotes": {
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 438.75,
-          "unit": "USc/bushel",
-          "changePct": 2.69,
-          "currency": "USX",
-          "marketTime": "2026-12-16T16:46:28.000Z"
-        },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1238.75,
-          "unit": "USc/bushel",
-          "changePct": -2.02,
-          "currency": "USX",
-          "marketTime": "2026-12-16T16:46:06.000Z"
+        "wti": {
+          "symbol": "CL=F",
+          "price": 78.81,
+          "unit": "USD/barril",
+          "changePct": 2.09,
+          "currency": "USD",
+          "marketTime": "2026-12-16T23:42:36.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
-          "price": 84.08,
+          "price": 84.88,
           "unit": "USD/barril",
-          "changePct": -0.81,
+          "changePct": 0.13,
           "currency": "USD",
-          "marketTime": "2026-12-16T16:46:20.000Z"
+          "marketTime": "2026-12-16T23:31:27.000Z"
         },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3637.5,
-          "unit": "USD/oz",
-          "changePct": -2.84,
-          "currency": "USD",
-          "marketTime": "2026-12-16T16:46:30.000Z"
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1234.5,
+          "unit": "USc/bushel",
+          "changePct": -2.35,
+          "currency": "USX",
+          "marketTime": "2026-12-16T19:19:59.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
-          "price": 3.91,
+          "price": 3.93,
           "unit": "USD/MMBtu",
-          "changePct": -1.44,
+          "changePct": -1.11,
           "currency": "USD",
-          "marketTime": "2026-12-16T16:46:33.000Z"
+          "marketTime": "2026-12-16T23:44:02.000Z"
         },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 78.03,
-          "unit": "USD/barril",
-          "changePct": 1.08,
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3681.7,
+          "unit": "USD/oz",
+          "changePct": -1.66,
           "currency": "USD",
-          "marketTime": "2026-12-16T16:46:31.000Z"
+          "marketTime": "2026-12-16T23:44:03.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 437.5,
+          "unit": "USc/bushel",
+          "changePct": 2.4,
+          "currency": "USX",
+          "marketTime": "2026-12-16T19:19:58.000Z"
         }
       }
     },
     "education": {
-      "status": "ok",
+      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v3/noticias/?busca=educacao&qtd=6)",
       "ibgeNoticias": []
     },
     "weather": {
       "teresina": {
-        "tempC": 38.8,
-        "humidity": 29,
-        "uv": 4.55,
-        "windKmh": 8.8,
-        "time": "2026-12-16T13:45",
+        "tempC": 28.5,
+        "humidity": 72,
+        "uv": 0,
+        "windKmh": 12,
+        "time": "2026-12-16T20:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 31.9,
-        "uv": 6.9
+        "tempC": 28.1,
+        "uv": 0
       },
       "picos": {
-        "tempC": 38.6,
-        "uv": 7.55
+        "tempC": 34,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 36.9,
-        "uv": 7.4
+        "tempC": 30.7,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-16",
+      "title": "SSP-PI prende homem por roubo na zona Sul de Teresina; ele também é suspeito de tentativa de homicídio contra policial",
+      "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-homem-por-trafico-de-drogas-e-associacao-criminosa-em-teresina-ele-tambem-e-suspeito-de-tentativa-de-homicidio-contra-policial/",
+      "source": "SSP-PI",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Orçamento de R$ 39 bilhões para o Piauí em 2027 é aprovado pela Alepi",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/orcamento-aprovado-pela-alepi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Rafael Fonteles e outros eleitos em 2026 participam de diplomação em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/eleicoes/2026/noticia/2026/12/16/diplomacao-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Três pessoas são presas após tentar retirar ilegalmente bebê recém-nascido do Hospital da Mulher, em Caruaru",
+      "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/16/tres-pessoas-sao-presas-apos-tentar-levar-ilegalmente-bebe-recem-nascido-do-hospital-da-mulher-em-caruaru.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Jovem suspeito de envolvimento com facção e ameaças contra entregadores é preso em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/jovem-suspeito-envolvimento-com-faccao-ameacas-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "'Deu água nos olhos': pizzas de pequi, pé de galinha e piaba dividem opiniões após viralizar em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/pizzas-de-pequi-pe-de-galinha-e-piaba-dividem-opinioes-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "'Minha fé aumenta', chef Lorena Dayse compartilha relatos de mães após filha ser intubada com leucemia aguda",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/fe-chef-lorena-dayse-filha-leucemia-aguda.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Homem suspeito de atirar contra policial durante roubo é preso em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/homem-suspeito-preso-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Enamed 2026: Cursos de Medicina do PI têm notas 3 e 4; confira",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/enamed-cursos-de-medicina-do-piaui-notas.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Obras de esgoto interditam parcialmente ruas e avenidas de bairros de Teresina; veja lista",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/obras-interditam-parcialmente-ruas-lista.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Escola de filha da chef Lorena Dayse mobiliza doação de sangue para jovem intubada em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/filha-chef-lorena-dayse-doacao-sangue.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
     {
       "date": "2026-12-16",
       "title": "Chef Lorena Dayse relata estoque baixo de sangue e reforça pedido de doações para filha",
@@ -249,81 +325,41 @@
     },
     {
       "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para União (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-uniao-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Seduc divulga resultado do processo seletivo das turmas ITA/IME com 80 estudantes selecionados",
+      "url": "https://www.pi.gov.br/seduc-divulga-resultado-do-processo-seletivo-das-turmas-ita-ime-com-80-estudantes-selecionados/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "4ª Jornada Estadual de Lançamento de Foguetes reúne estudantes da rede estadual de 17 municípios nesta quinta (17)",
+      "url": "https://www.pi.gov.br/4a-jornada-estadual-de-lancamento-de-foguetes-reune-estudantes-da-rede-estadual-de-17-municipios-nesta-quinta-17/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Projeto leva celebrações religiosas a internos do sistema prisional no Piauí",
+      "url": "https://www.pi.gov.br/projeto-leva-celebracoes-religiosas-a-internos-do-sistema-prisional-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para Várzea Branca (PI): Dia de sol com névoa fraca ao amanhecer e à noite",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-varzea-branca-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí valida 70 mil cadastros ambientais rurais em 2026 e responde por quase metade do avanço nacional da análise documental",
+      "url": "https://www.pi.gov.br/piaui-valida-70-mil-cadastros-ambientais-rurais-em-2026-e-responde-por-quase-metade-do-avanco-nacional-da-analise-documental/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para São Lourenço do Piauí (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-lourenco-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para Vera Mendes (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-vera-mendes-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-teresina-pi-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para Valença do Piauí (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-valenca-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-wall-ferraz-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para São Julião (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-juliao-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Previsão do tempo hoje para Uruçuí (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-urucui-pi-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
-      "source": "g1 Piauí",
+      "title": "Programa Água Doce amplia acesso à água de qualidade e já beneficia 18,4 mil pessoas no semiárido piauiense",
+      "url": "https://www.pi.gov.br/programa-agua-doce-amplia-acesso-a-agua-de-qualidade-e-ja-beneficia-184-mil-pessoas-no-semiarido-piauiense/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -363,46 +399,6 @@
       "date": "2026-12-16",
       "title": "Refis 2026: Governo do Piauí prorroga até 30 de dezembro prazo para regularização de dívidas com descontos de até 95% em juros e multas",
       "url": "https://www.pi.gov.br/refis-2026-governo-do-piaui-prorroga-ate-30-de-dezembro-prazo-para-regularizacao-de-dividas-com-descontos-de-ate-95-em-juros-e-multas/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Hemopi reforça incentivo à doação de sangue para manter estoques durante as festas de fim de ano; saiba como doar",
-      "url": "https://www.pi.gov.br/hemopi-reforca-incentivo-a-doacao-de-sangue-para-manter-estoques-durante-as-festas-de-fim-de-ano-saiba-como-doar/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Complexo eólico em construção no Piauí terá capacidade para produzir energia suficiente para abastecer 2 milhões de residências",
-      "url": "https://www.pi.gov.br/complexo-eolico-em-construcao-no-piaui-tera-capacidade-para-produzir-energia-suficiente-para-abastecer-2-milhoes-de-residencias/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Governo do Piauí lança edital de R$ 400 mil para apoiar blocos e escolas de samba no Carnaval 2027",
-      "url": "https://www.pi.gov.br/governo-do-piaui-lanca-edital-de-r-400-mil-para-apoiar-blocos-e-escolas-de-samba-no-carnaval-2027/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Inscrições para 35 bolsas integrais de pós-graduação do Projeto Titula Mulher são prorrogadas até domingo (20)",
-      "url": "https://www.pi.gov.br/inscricoes-para-35-bolsas-integrais-de-pos-graduacao-do-projeto-titula-mulher-sao-prorrogadas-ate-domingo-20/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Made in Piauí realiza sorteio de Natal com produtos piauienses no próximo domingo (20)",
-      "url": "https://www.pi.gov.br/made-in-piaui-realiza-sorteio-de-natal-com-produtos-piauienses-no-proximo-domingo-20/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
@@ -475,14 +471,6 @@
       "date": "2026-12-10",
       "title": "SSP-PI prende quatro suspeitos de assaltar postos de combustíveis em Monsenhor Gil",
       "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-quatro-suspeitos-de-assaltar-postos-de-combustiveis-em-monsenhor-gil/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-10",
-      "title": "SSP-PI prende suspeito de homicídio durante ação integrada no litora",
-      "url": "https://www.ssp.pi.gov.br/ssp-pi-prende-suspeito-de-homicidio-durante-acao-integrada-no-litora/",
       "source": "SSP-PI",
       "category": "Segurança",
       "feed": true

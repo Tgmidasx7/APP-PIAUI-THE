@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T05:24:26.729Z",
+  "generatedAt": "2026-12-17T12:43:27.092Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
       "uf": "PI",
       "municipiosCount": 224,
-      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v1/localidades/estados/22/municipios)"
+      "status": "fallback (HTTP 404 for https://servicodados.ibge.gov.br/api/v1/projecoes/populacao/BR)"
     },
     "bcb": {
       "selic": {
@@ -49,84 +49,124 @@
         }
       },
       "quotes": {
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1235.5,
-          "unit": "USc/bushel",
-          "changePct": -1.48,
-          "currency": "USX",
-          "marketTime": "2026-12-17T05:10:53.000Z"
-        },
         "brent": {
           "symbol": "BZ=F",
-          "price": 86.4,
+          "price": 86.38,
           "unit": "USD/barril",
-          "changePct": 1.91,
+          "changePct": 1.89,
           "currency": "USD",
-          "marketTime": "2026-12-17T05:14:00.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.94,
-          "unit": "USD/MMBtu",
-          "changePct": -0.1,
-          "currency": "USD",
-          "marketTime": "2026-12-17T05:14:04.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 439.25,
-          "unit": "USc/bushel",
-          "changePct": 3.29,
-          "currency": "USX",
-          "marketTime": "2026-12-17T05:11:27.000Z"
+          "marketTime": "2026-12-17T12:33:23.000Z"
         },
         "wti": {
           "symbol": "CL=F",
-          "price": 79.93,
+          "price": 79.66,
           "unit": "USD/barril",
-          "changePct": 3.11,
+          "changePct": 2.76,
           "currency": "USD",
-          "marketTime": "2026-12-17T05:13:28.000Z"
+          "marketTime": "2026-12-17T12:33:27.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 439.5,
+          "unit": "USc/bushel",
+          "changePct": 3.35,
+          "currency": "USX",
+          "marketTime": "2026-12-17T12:33:23.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.76,
+          "unit": "USD/MMBtu",
+          "changePct": -4.6,
+          "currency": "USD",
+          "marketTime": "2026-12-17T12:33:24.000Z"
         },
         "ouro": {
           "symbol": "GC=F",
-          "price": 3695.8,
+          "price": 3704.7,
           "unit": "USD/oz",
-          "changePct": 0.17,
+          "changePct": 0.41,
           "currency": "USD",
-          "marketTime": "2026-12-17T05:14:10.000Z"
+          "marketTime": "2026-12-17T12:33:20.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1247.25,
+          "unit": "USc/bushel",
+          "changePct": -0.54,
+          "currency": "USX",
+          "marketTime": "2026-12-17T12:32:26.000Z"
         }
       }
     },
     "education": {
-      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v3/noticias/?busca=educacao&qtd=6)",
+      "status": "ok",
       "ibgeNoticias": []
     },
     "weather": {
       "teresina": {
-        "tempC": 27.2,
-        "humidity": 78,
-        "uv": 0,
-        "windKmh": 9.9,
-        "time": "2026-12-17T02:15",
+        "tempC": 33.2,
+        "humidity": 49,
+        "uv": 6.5,
+        "windKmh": 9,
+        "time": "2026-12-17T09:30",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 26.8,
-        "uv": 0
+        "tempC": 30.9,
+        "uv": 6.15
       },
       "picos": {
-        "tempC": 30.4,
-        "uv": 0
+        "tempC": 34.2,
+        "uv": 6.8
       },
       "bomJesus": {
-        "tempC": 26.7,
-        "uv": 0
+        "tempC": 34.2,
+        "uv": 6.65
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-17",
+      "title": "Pais de criança de 8 anos resgatada após ser encontrada sozinha em rua de Teresina são presos",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/17/pais-crianca-resgatada-presos-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Viatura da PM capota e cai em grotão na Zona Sudeste de Teresina; Corpo de Bombeiros é acionado",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/17/viatura-da-pm-teresina-bombeiros.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Operação da Polícia Civil mira suspeitos de crimes violentos em cidades do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/17/operacao-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Feriados e pontos facultativos: governo do PI anuncia datas para 2027",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/17/feriados-e-pontos-facultativos-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Chef Lorena Dayse desabafa sobre filha intubada com leucemia e agradece doações: 'Ouvindo apenas o barulho dos aparelhos'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/17/chef-lorena-dayse-filha-doacoes.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-17",
       "title": "Previsão do tempo hoje para Vera Mendes (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
@@ -153,7 +193,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Várzea Grande (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "title": "Previsão do tempo hoje para Várzea Grande (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-varzea-grande-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -185,7 +225,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Valença do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "title": "Previsão do tempo hoje para Valença do Piauí (PI): Sol com algumas nuvens; não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-valenca-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -209,7 +249,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -225,7 +265,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Simplício Mendes (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "title": "Previsão do tempo hoje para Simplício Mendes (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-simplicio-mendes-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -233,7 +273,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-wall-ferraz-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -241,7 +281,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-tanque-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -249,7 +289,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Sussuapara (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "title": "Previsão do tempo hoje para Sussuapara (PI): Sol com algumas nuvens; não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sussuapara-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -257,7 +297,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "title": "Previsão do tempo hoje para Teresina (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -273,7 +313,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para São João do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "title": "Previsão do tempo hoje para São João do Piauí (PI): Sol com algumas nuvens; não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-joao-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -281,7 +321,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -289,41 +329,25 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para São Raimundo Nonato (PI): Dia de sol com névoa fraca ao amanhecer; à noite as nuvens aumentam bastante",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-raimundo-nonato-pi-dia-de-sol-com-nevoa-fraca-ao-amanhecer-a-noite-as-nuvens-aumentam-bastante.ghtml",
-      "source": "g1 Piauí",
+      "title": "Entrega 176 apartamentos do Minha Casa, Minha Vida beneficia 704 moradores de Teresina nesta sexta (18)",
+      "url": "https://www.pi.gov.br/entrega-176-apartamentos-do-minha-casa-minha-vida-beneficia-704-moradores-de-teresina-nesta-sexta-18/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para São José do Peixe (PI): Muitas nuvens o dia todo, com aberturas de sol",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-jose-do-peixe-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
+      "title": "Atuação da Agrespi reduz impacto do reajuste da energia elétrica no Piauí",
+      "url": "https://www.pi.gov.br/atuacao-da-agrespi-reduz-impacto-do-reajuste-da-energia-eletrica-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para Socorro do Piauí (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-socorro-do-piaui-pi-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para São Luís do Piauí (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-luis-do-piaui-pi-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Previsão do tempo hoje para São João da Varjota (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-joao-da-varjota-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Governo do Piauí divulga calendário de feriados e pontos facultativos para 2027; confira as datas",
+      "url": "https://www.pi.gov.br/governo-do-piaui-divulga-calendario-de-feriados-e-pontos-facultativos-para-2027-confira-as-datas/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -387,30 +411,6 @@
       "date": "2026-12-16",
       "title": "Escola de Governo do Piauí ultrapassa 31 mil certificações e amplia qualificação de servidores e gestores",
       "url": "https://www.pi.gov.br/escola-de-governo-do-piaui-ultrapassa-31-mil-certificacoes-e-amplia-qualificacao-de-servidores-e-gestores/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Sead alcança R$ 13,24 bilhões em patrimônio imobiliário avaliado e arrecada R$ 4,28 milhões com leilões no Piauí",
-      "url": "https://www.pi.gov.br/sead-alcanca-r-1324-bilhoes-em-patrimonio-imobiliario-avaliado-e-arrecada-r-428-milhoes-com-leiloes-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Feira na Praça encerra temporada 2026 neste domingo (20) com música, cultura e economia criativa no Centro de Teresina",
-      "url": "https://www.pi.gov.br/feira-na-praca-encerra-temporada-2026-neste-domingo-20-com-musica-cultura-e-economia-criativa-no-centro-de-teresina/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Universidade Aberta do Piauí (UAPI) forma 1.045 estudantes de 63 municípios no curso de Administração",
-      "url": "https://www.pi.gov.br/universidade-aberta-do-piaui-uapi-forma-1-045-estudantes-de-63-municipios-no-curso-de-administracao/",
       "source": "Governo do Piauí",
       "category": "Educação",
       "feed": true

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:21:38.527Z",
+  "generatedAt": "2026-12-18T21:46:49.845Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -17,8 +17,8 @@
         "valor": "0.36"
       },
       "usdBrl": {
-        "data": "17/12/2026",
-        "valor": "5.7256"
+        "data": "18/12/2026",
+        "valor": "5.6807"
       },
       "status": "ok"
     },
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 442.25,
-          "unit": "USc/bushel",
-          "changePct": 4,
-          "currency": "USX",
-          "marketTime": "2026-12-18T12:11:05.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3672.8,
-          "unit": "USD/oz",
-          "changePct": -0.46,
-          "currency": "USD",
-          "marketTime": "2026-12-18T12:11:40.000Z"
-        },
         "brent": {
           "symbol": "BZ=F",
-          "price": 87.08,
+          "price": 88.11,
           "unit": "USD/barril",
-          "changePct": 2.71,
+          "changePct": 3.93,
           "currency": "USD",
-          "marketTime": "2026-12-18T12:11:08.000Z"
+          "marketTime": "2026-12-18T21:34:36.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1263,
+          "price": 1269.75,
           "unit": "USc/bushel",
-          "changePct": 0.72,
+          "changePct": 1.26,
           "currency": "USX",
-          "marketTime": "2026-12-18T12:11:29.000Z"
+          "marketTime": "2026-12-18T19:19:59.000Z"
         },
         "wti": {
           "symbol": "CL=F",
-          "price": 80.08,
+          "price": 80.95,
           "unit": "USD/barril",
-          "changePct": 3.3,
+          "changePct": 4.42,
           "currency": "USD",
-          "marketTime": "2026-12-18T12:11:23.000Z"
+          "marketTime": "2026-12-18T21:36:50.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 442,
+          "unit": "USc/bushel",
+          "changePct": 3.94,
+          "currency": "USX",
+          "marketTime": "2026-12-18T19:19:58.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3672.3,
+          "unit": "USD/oz",
+          "changePct": -0.47,
+          "currency": "USD",
+          "marketTime": "2026-12-18T21:36:47.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
-          "price": 3.59,
+          "price": 3.58,
           "unit": "USD/MMBtu",
-          "changePct": -8.91,
+          "changePct": -9.24,
           "currency": "USD",
-          "marketTime": "2026-12-18T12:11:41.000Z"
+          "marketTime": "2026-12-18T21:36:46.000Z"
         }
       }
     },
@@ -105,28 +105,188 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 33,
-        "humidity": 49,
-        "uv": 6,
-        "windKmh": 9.7,
-        "time": "2026-12-18T09:15",
+        "tempC": 35.5,
+        "humidity": 35,
+        "uv": 0,
+        "windKmh": 4,
+        "time": "2026-12-18T18:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 31.2,
-        "uv": 5.9
+        "tempC": 28.2,
+        "uv": 0
       },
       "picos": {
         "tempC": 34.3,
-        "uv": 6.3
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 32.7,
-        "uv": 6.15
+        "tempC": 27.5,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-18",
+      "title": "Feminicídios caem 50% no Piauí, que registra uma das três menores taxas do Brasil",
+      "url": "https://www.ssp.pi.gov.br/feminicidios-caem-50-no-piaui-que-registra-uma-das-tres-menores-taxas-do-brasil/",
+      "source": "SSP-PI",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Temporal com granizo e ventos fortes atinge cidades do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/temporal-granizo-cidades-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Homem é baleado nas pernas e no ombro na Zona Leste de Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/homem-baleado-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "OAB-PI suspende advogado por até 90 dias após denúncias de intimidação em presídios",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/oab-advogado-denuncias.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Longo congestionamento é registrado na BR-343 após acidente com morte em Altos, no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/congestionamento-br-343-apos-acidente.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Cachorro é resgatado após cair em poço de 25 metros no litoral do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/cachorro-resgatado-poco-litoral-do-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Nando Reis elogia versão de \"Flash\" por Zé Vaqueiro e nega oportunismo em show no Piauí: \"é muito genial\"",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/nando-reis-flash-ze-vaqueiro.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Moto usada por crianças mortas em acidente em Teresina teria sido emprestada por familiar de uma delas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/moto-criancas-mortas-acidente-teresina-emprestada-familiar.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Ônibus de Teresina terão passe livre neste fim de ano; veja os dias",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/onibus-teresina-passe-livre.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Lojas de Teresina mudam horário com escala 5x2 e abrem até as 18h neste domingo para compras de Natal",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/lojas-teresina-escala-5x2-horario-funcionamento-natal.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Alphaville registra venda de mais de 300 lotes em duas horas em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/especial-publicitario/alphaville/noticia/2026/12/18/alphaville-registra-venda-de-mais-de-300-lotes-em-duas-horas-em-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Governo do Piauí divulga calendário de pagamento dos servidores para 2027; veja datas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/governo-do-piaui-calendario-pagamento-servidores-2027-datas.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Minha Casa, Minha Vida: 176 apartamentos serão entregues nesta sexta-feira (18) em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/minha-casa-minha-vida-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Uma a cada dez mulheres piauienses sofreu violência do marido ou companheiro, aponta IBGE",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/mulheres-piauienses-violencia.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Suspeito de matar e decepar pelo menos três pessoas no PI é preso em Timon",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/suspeito-matar-pessoas-preso-timon-ma.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Motorista é preso suspeito de apresentar documento falso de veículo no litoral do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/motorista-preso-documento-falso-veiculo-parnaiba.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Retrospectiva 2026 da Rede Clube relembra fatos que marcaram o ano no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/retrospectiva-2026-rede-clube.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Ex-cunhado é preso por suspeita de participação na execução de vítima no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/suspeito-execucao-cunhado-preso.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "4ª Mostra Piranhão de Cinema começa sexta (18); veja programação no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/mostra-piranhao-cinema-programacao.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Crianças de 11 e 13 anos morrem após acidente grave em Teresina; escola das vítimas suspende aulas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/criancas-acidente-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
     {
       "date": "2026-12-18",
       "title": "Bolsa Família: Cerca de 30% dos beneficiários podem ter benefício cancelado em Teresina; entenda",
@@ -161,7 +321,7 @@
     },
     {
       "date": "2026-12-18",
-      "title": "Após caso de mpox em bebê, FMS recomenda isolamento preventivo de família em Teresina",
+      "title": "Mpox em bebê de oito meses no PI: pai é isolado por suspeita da doença, e contatos recebem vacina",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/caso-mpox-bebe.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -169,7 +329,7 @@
     },
     {
       "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Muitas nuvens o dia todo, com aberturas de sol",
+      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -177,160 +337,80 @@
     },
     {
       "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Riacho Frio (PI): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-riacho-frio-pi-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-      "source": "g1 Piauí",
+      "title": "“A meta é feminicídio zero”, diz Rafael ao celebrar redução de 50% dos casos no Piauí",
+      "url": "https://www.pi.gov.br/a-meta-e-feminicidio-zero-diz-rafael-ao-celebrar-reducao-de-50-dos-casos-no-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Rafael sanciona lei que premia municípios com até R$ 200 mil por meta de alfabetizar 95% das crianças na idade certa",
+      "url": "https://www.pi.gov.br/rafael-sanciona-lei-que-premia-municipios-com-ate-r-200-mil-por-meta-de-alfabetizar-95-das-criancas-na-idade-certa/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Fapepi recebe Comenda do Mérito Agronômico 2026 por contribuição à pesquisa agropecuária",
+      "url": "https://www.pi.gov.br/fapepi-recebe-comenda-do-merito-agronomico-2026-por-contribuicao-a-pesquisa-agropecuaria/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Nossa Senhora de Nazaré (PI): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-nossa-senhora-de-nazare-pi-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Rafael Fonteles sanciona bonificação que garante até o 17º salário a profissionais da educação estadual",
+      "url": "https://www.pi.gov.br/rafael-fonteles-sanciona-bonificacao-que-garante-ate-o-17o-salario-a-profissionais-da-educacao-estadual/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Governo do Piauí cria Fundo de Desenvolvimento Sustentável para fomentar investimentos e geração de empregos",
+      "url": "https://www.pi.gov.br/governo-do-piaui-cria-fundo-de-desenvolvimento-sustentavel-para-fomentar-investimentos-e-geracao-de-empregos/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Prata do Piauí (PI): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-prata-do-piaui-pi-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí receberá 14 novas ambulâncias em ação do Ministério da Saúde",
+      "url": "https://www.pi.gov.br/piaui-recebera-14-novas-ambulancias-em-acao-do-ministerio-da-saude/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para São José do Peixe (PI): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-jose-do-peixe-pi-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Seduc-PI realiza colação de grau de 75 estudantes da primeira turma ITA/IME neste sábado (19)",
+      "url": "https://www.pi.gov.br/seduc-pi-realiza-colacao-de-grau-de-75-estudantes-da-primeira-turma-ita-ime-neste-sabado-19/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Rafael Fonteles inaugura obras de asfalto e visita ampliação do estádio em Betânia do Piauí neste sábado (19)",
+      "url": "https://www.pi.gov.br/rafael-fonteles-inaugura-obras-de-asfalto-e-visita-ampliacao-do-estadio-em-betania-do-piaui-neste-sabado-19/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para São José do Piauí (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-jose-do-piaui-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Força-tarefa viabiliza envio de órgãos captados no Piauí para outros estados",
+      "url": "https://www.pi.gov.br/forca-tarefa-viabiliza-envio-de-orgaos-captados-no-piaui-para-outros-estados/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para São Francisco do Piauí (PI): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-francisco-do-piaui-pi-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Nazaré do Piauí (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-nazare-do-piaui-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Pavussu (PI): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-pavussu-pi-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para São Francisco de Assis do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-francisco-de-assis-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Ribeira do Piauí (PI): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-ribeira-do-piaui-pi-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Pedro II (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-pedro-ii-pi-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Regeneração (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-regeneracao-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Paulistana (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-paulistana-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Patos do Piauí (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-patos-do-piaui-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Pimenteiras (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-pimenteiras-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Nova Santa Rita (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-nova-santa-rita-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Padre Marcos (PI): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-padre-marcos-pi-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Nazária (PI): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-nazaria-pi-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Previsão do tempo hoje para Monsenhor Hipólito (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-monsenhor-hipolito-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Comunidades quilombolas tituladas pelo Interpi recebem R$ 17 milhões em crédito do Incra",
-      "url": "https://www.pi.gov.br/comunidades-quilombolas-tituladas-pelo-interpi-recebem-r-17-milhoes-em-credito-do-incra/",
+      "title": "Equipe de Atenção Domiciliar do HGV leva presentes e momentos de emoção a pacientes de comunidades rurais",
+      "url": "https://www.pi.gov.br/equipe-de-atencao-domiciliar-do-hgv-leva-presentes-e-momentos-de-emocao-a-pacientes-de-comunidades-rurais/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
@@ -357,78 +437,6 @@
       "url": "https://www.ssp.pi.gov.br/seguranca-publica-deflagra-operacao-cerco-fechado-em-todo-o-piaui/",
       "source": "SSP-PI",
       "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Jornada de Foguetes 2026: Seduc premia seis equipes que representarão o Piauí na etapa nacional, no RJ",
-      "url": "https://www.pi.gov.br/jornada-de-foguetes-2026-seduc-premia-seis-equipes-que-representarao-o-piaui-na-etapa-nacional-no-rj/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Experiência do Piauí com transformação digital da saúde é apresentada em livro do Conass",
-      "url": "https://www.pi.gov.br/experiencia-do-piaui-com-transformacao-digital-da-saude-e-apresentada-em-livro-do-conass/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Sudarpi certifica 11 lojas da Central de Artesanato Mestre Dezinho com selo de autenticidade",
-      "url": "https://www.pi.gov.br/sudarpi-certifica-11-lojas-da-central-de-artesanato-mestre-dezinho-com-selo-de-autenticidade/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Saúde Mental no Piauí encerra 2026 com ações de prevenção ao suicídio e entrega de plano estadual",
-      "url": "https://www.pi.gov.br/saude-mental-no-piaui-encerra-2026-com-acoes-de-prevencao-ao-suicidio-e-entrega-de-plano-estadual/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Ouvidoria-Geral do Estado do Piauí premia boas práticas e talentos da fotografia",
-      "url": "https://www.pi.gov.br/ouvidoria-geral-do-estado-do-piaui-premia-boas-praticas-e-talentos-da-fotografia/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Etipi conquista primeiro lugar no IV Concurso de Boas Práticas em Ouvidoria Pública do Piauí",
-      "url": "https://www.pi.gov.br/etipi-conquista-primeiro-lugar-no-iv-concurso-de-boas-praticas-em-ouvidoria-publica-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Rafael Fonteles sanciona lei que reduz gradualmente alíquota modal do ICMS no Piauí",
-      "url": "https://www.pi.gov.br/rafael-fonteles-sanciona-lei-que-reduz-gradualmente-aliquota-modal-do-icms-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Piauí dá passo histórico para entrar no mercado de créditos de carbono",
-      "url": "https://www.pi.gov.br/piaui-da-passo-historico-para-entrar-no-mercado-de-creditos-de-carbono/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Sesapi entrega 63 veículos para vigilância em saúde e transporte de pacientes nesta sexta (18)",
-      "url": "https://www.pi.gov.br/sesapi-entrega-63-veiculos-para-vigilancia-em-saude-e-transporte-de-pacientes-nesta-sexta-18/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {
@@ -475,14 +483,6 @@
       "date": "2026-12-14",
       "title": "Instituto de Cidadania Digital alcança 100% dos municípios piauienses com unidades de atendimento",
       "url": "https://www.ssp.pi.gov.br/instituto-de-cidadania-digital-alcanca-100-dos-municipios-piauienses-com-unidades-de-atendimento/",
-      "source": "SSP-PI",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Operação Silêncio e Paz: SSP-PI conduz quatro pessoas e apreende drogas e arma de fogo na zona Sul de Teresina",
-      "url": "https://www.ssp.pi.gov.br/operacao-silencio-e-paz-ssp-pi-conduz-quatro-pessoas-e-apreende-drogas-e-arma-de-fogo-na-zona-sul-de-teresina/",
       "source": "SSP-PI",
       "category": "Segurança",
       "feed": true

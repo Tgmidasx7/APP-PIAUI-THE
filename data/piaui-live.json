@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:49:40.029Z",
+  "generatedAt": "2026-12-19T21:04:06.225Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -31,24 +31,28 @@
     "commodities": {
       "status": "ok",
       "icbr": {
-        "total": {
-          "data": "01/11/2026",
-          "valor": "478.73"
-        },
-        "agro": {
-          "data": "01/11/2026",
-          "valor": "480.16"
-        },
-        "metal": {
-          "data": "01/11/2026",
-          "valor": "709.32"
-        },
-        "energia": {
-          "data": "01/11/2026",
-          "valor": "233.04"
-        }
+        "total": null,
+        "agro": null,
+        "metal": null,
+        "energia": null
       },
       "quotes": {
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 441.25,
+          "unit": "USc/bushel",
+          "changePct": 3.76,
+          "currency": "USX",
+          "marketTime": "2026-12-18T19:19:58.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1269,
+          "unit": "USc/bushel",
+          "changePct": 1.2,
+          "currency": "USX",
+          "marketTime": "2026-12-18T19:19:59.000Z"
+        },
         "ouro": {
           "symbol": "GC=F",
           "price": 3677.9,
@@ -65,14 +69,6 @@
           "currency": "USD",
           "marketTime": "2026-12-18T21:59:59.000Z"
         },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 441.25,
-          "unit": "USc/bushel",
-          "changePct": 3.76,
-          "currency": "USX",
-          "marketTime": "2026-12-18T19:19:58.000Z"
-        },
         "wti": {
           "symbol": "CL=F",
           "price": 80.69,
@@ -80,14 +76,6 @@
           "changePct": 4.09,
           "currency": "USD",
           "marketTime": "2026-12-18T21:59:53.000Z"
-        },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1269,
-          "unit": "USc/bushel",
-          "changePct": 1.2,
-          "currency": "USX",
-          "marketTime": "2026-12-18T19:19:59.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
@@ -105,28 +93,60 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 37.4,
-        "humidity": 35,
-        "uv": 4.65,
-        "windKmh": 9.7,
-        "time": "2026-12-19T13:45",
+        "tempC": 34.5,
+        "humidity": 42,
+        "uv": 0,
+        "windKmh": 4.2,
+        "time": "2026-12-19T18:00",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 30.3,
-        "uv": 7.2
+        "tempC": 28.1,
+        "uv": 0
       },
       "picos": {
-        "tempC": 37.8,
-        "uv": 3.55
+        "tempC": 35.4,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 37.7,
-        "uv": 7.15
+        "tempC": 33.6,
+        "uv": 0.1
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-19",
+      "title": "Vídeo: mulher é assassinada a facadas por companheiro com bebê no colo em cidade do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/19/mulher-assassinada-facadas.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Idoso morre em acidente entre caminhão e caminhonete no Norte do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/19/acidente-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Baixa umidade no Piauí: Inmet emite aviso para mais de 170 municípios; alerta de calor intenso e chuvas isoladas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/19/baixa-umidade-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Justiça autoriza vereador condenado por estupro de vulnerável a votar em eleição de Câmara no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/19/justica-vereador-eleicao-camara.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-19",
       "title": "'Pior dia da minha vida': chef Lorena Dayse relata angústia após cirurgia de emergência da filha com leucemia",
@@ -297,33 +317,17 @@
     },
     {
       "date": "2026-12-19",
-      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-tanque-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
+      "title": "Rafael Fonteles inaugura obras de mobilidade e autoriza construção de barragens em Betânia do Piauí",
+      "url": "https://www.pi.gov.br/rafael-fonteles-inaugura-obras-de-mobilidade-e-autoriza-construcao-de-barragens-em-betania-do-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-19",
-      "title": "Previsão do tempo hoje para São Gonçalo do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-goncalo-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Previsão do tempo hoje para São Luís do Piauí (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-luis-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Previsão do tempo hoje para Sussuapara (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sussuapara-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
+      "title": "Em Betânia do Piauí, Pacto pela Economia fortalece produção de leite e beneficia 135 famílias",
+      "url": "https://www.pi.gov.br/em-betania-do-piaui-pacto-pela-economia-fortalece-producao-de-leite-e-beneficia-135-familias/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -397,22 +401,6 @@
       "url": "https://www.pi.gov.br/minha-casa-minha-vida-entrega-apartamentos-com-estrutura-completa-para-176-familias-na-zona-sul-de-teresina/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "“A meta é feminicídio zero”, diz Rafael ao celebrar redução de 50% dos casos no Piauí",
-      "url": "https://www.pi.gov.br/a-meta-e-feminicidio-zero-diz-rafael-ao-celebrar-reducao-de-50-dos-casos-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Rafael sanciona lei que premia municípios com até R$ 200 mil por meta de alfabetizar 95% das crianças na idade certa",
-      "url": "https://www.pi.gov.br/rafael-sanciona-lei-que-premia-municipios-com-ate-r-200-mil-por-meta-de-alfabetizar-95-das-criancas-na-idade-certa/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
       "feed": true
     },
     {

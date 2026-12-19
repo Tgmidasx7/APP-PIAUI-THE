@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:41:09.394Z",
+  "generatedAt": "2026-12-19T11:45:32.448Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,37 +49,37 @@
         }
       },
       "quotes": {
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1269.75,
-          "unit": "USc/bushel",
-          "changePct": 1.26,
-          "currency": "USX",
-          "marketTime": "2026-12-18T19:19:59.000Z"
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 87.8,
+          "unit": "USD/barril",
+          "changePct": 3.56,
+          "currency": "USD",
+          "marketTime": "2026-12-18T21:59:30.000Z"
         },
         "wti": {
           "symbol": "CL=F",
-          "price": 81.05,
+          "price": 80.69,
           "unit": "USD/barril",
-          "changePct": 4.55,
+          "changePct": 4.09,
           "currency": "USD",
           "marketTime": "2026-12-18T21:59:53.000Z"
         },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 442,
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1269,
           "unit": "USc/bushel",
-          "changePct": 3.94,
+          "changePct": 1.2,
           "currency": "USX",
-          "marketTime": "2026-12-18T19:19:58.000Z"
+          "marketTime": "2026-12-18T19:19:59.000Z"
         },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 88.23,
-          "unit": "USD/barril",
-          "changePct": 4.07,
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3677.9,
+          "unit": "USD/oz",
+          "changePct": -0.32,
           "currency": "USD",
-          "marketTime": "2026-12-18T21:59:30.000Z"
+          "marketTime": "2026-12-18T21:59:56.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
@@ -89,13 +89,13 @@
           "currency": "USD",
           "marketTime": "2026-12-18T21:59:59.000Z"
         },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3675.1,
-          "unit": "USD/oz",
-          "changePct": -0.39,
-          "currency": "USD",
-          "marketTime": "2026-12-18T21:59:56.000Z"
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 441.25,
+          "unit": "USc/bushel",
+          "changePct": 3.76,
+          "currency": "USX",
+          "marketTime": "2026-12-18T19:19:58.000Z"
         }
       }
     },
@@ -105,28 +105,36 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 28.6,
-        "humidity": 66,
-        "uv": 0,
-        "windKmh": 8.6,
-        "time": "2026-12-19T01:30",
+        "tempC": 32.5,
+        "humidity": 54,
+        "uv": 5,
+        "windKmh": 7.2,
+        "time": "2026-12-19T08:45",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 27.4,
-        "uv": 0
+        "tempC": 31,
+        "uv": 4.85
       },
       "picos": {
-        "tempC": 29.6,
-        "uv": 0
+        "tempC": 32.4,
+        "uv": 5.3
       },
       "bomJesus": {
-        "tempC": 24.2,
-        "uv": 0
+        "tempC": 29.9,
+        "uv": 5.1
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-19",
+      "title": "Sete pessoas são levadas à delegacia após denúncia de tentativa de roubo a carro-forte no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/19/pessoas-conduzidas-floriano-denuncia.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
     {
       "date": "2026-12-19",
       "title": "Previsão do tempo hoje para Sebastião Barros (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
@@ -321,9 +329,25 @@
     },
     {
       "date": "2026-12-19",
-      "title": "Previsão do tempo hoje para Simões (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-simoes-pi-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Governo do Piauí inicia recuperação da PI-376 para melhorar o tráfego entre Picos e comunidades da Chapada do Mocambo",
+      "url": "https://www.pi.gov.br/governo-do-piaui-inicia-recuperacao-da-pi-376-para-melhorar-o-trafego-entre-picos-e-comunidades-da-chapada-do-mocambo/",
+      "source": "Governo do Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Idepi investe R$ 240 milhões na construção da Barragem Nova Algodões para ampliar a segurança hídrica do norte do Piauí",
+      "url": "https://www.pi.gov.br/idepi-investe-r-240-milhoes-na-construcao-da-barragem-nova-algodoes-para-ampliar-a-seguranca-hidrica-do-norte-do-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Feminicídios caem 50% no Piauí, que registra uma das três menores taxas do país",
+      "url": "https://www.pi.gov.br/feminicidios-caem-50-no-piaui-que-registra-uma-das-tres-menores-taxas-do-pais/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -387,30 +411,6 @@
       "date": "2026-12-18",
       "title": "Piauí receberá 14 novas ambulâncias em ação do Ministério da Saúde",
       "url": "https://www.pi.gov.br/piaui-recebera-14-novas-ambulancias-em-acao-do-ministerio-da-saude/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Seduc-PI realiza colação de grau de 75 estudantes da primeira turma ITA/IME neste sábado (19)",
-      "url": "https://www.pi.gov.br/seduc-pi-realiza-colacao-de-grau-de-75-estudantes-da-primeira-turma-ita-ime-neste-sabado-19/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Rafael Fonteles inaugura obras de asfalto e visita ampliação do estádio em Betânia do Piauí neste sábado (19)",
-      "url": "https://www.pi.gov.br/rafael-fonteles-inaugura-obras-de-asfalto-e-visita-ampliacao-do-estadio-em-betania-do-piaui-neste-sabado-19/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Força-tarefa viabiliza envio de órgãos captados no Piauí para outros estados",
-      "url": "https://www.pi.gov.br/forca-tarefa-viabiliza-envio-de-orgaos-captados-no-piaui-para-outros-estados/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true

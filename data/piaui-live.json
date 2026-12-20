@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:52:37.965Z",
+  "generatedAt": "2026-12-20T17:04:52.391Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,6 +49,38 @@
         }
       },
       "quotes": {
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 87.8,
+          "unit": "USD/barril",
+          "changePct": 5.57,
+          "currency": "USD",
+          "marketTime": "2026-12-18T21:59:30.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 441.25,
+          "unit": "USc/bushel",
+          "changePct": -0.56,
+          "currency": "USX",
+          "marketTime": "2026-12-18T19:19:58.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1269,
+          "unit": "USc/bushel",
+          "changePct": 2.3,
+          "currency": "USX",
+          "marketTime": "2026-12-18T19:19:59.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.57,
+          "unit": "USD/MMBtu",
+          "changePct": -7.29,
+          "currency": "USD",
+          "marketTime": "2026-12-18T21:59:59.000Z"
+        },
         "wti": {
           "symbol": "CL=F",
           "price": 80.69,
@@ -64,38 +96,6 @@
           "changePct": -1.61,
           "currency": "USD",
           "marketTime": "2026-12-18T21:59:56.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 441.25,
-          "unit": "USc/bushel",
-          "changePct": -0.56,
-          "currency": "USX",
-          "marketTime": "2026-12-18T19:19:58.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.57,
-          "unit": "USD/MMBtu",
-          "changePct": -7.29,
-          "currency": "USD",
-          "marketTime": "2026-12-18T21:59:59.000Z"
-        },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 87.8,
-          "unit": "USD/barril",
-          "changePct": 5.57,
-          "currency": "USD",
-          "marketTime": "2026-12-18T21:59:30.000Z"
-        },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1269,
-          "unit": "USc/bushel",
-          "changePct": 2.3,
-          "currency": "USX",
-          "marketTime": "2026-12-18T19:19:59.000Z"
         }
       }
     },
@@ -105,28 +105,52 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 31.5,
-        "humidity": 55,
-        "uv": 4.8,
-        "windKmh": 6.6,
-        "time": "2026-12-20T08:45",
+        "tempC": 38.7,
+        "humidity": 29,
+        "uv": 5.6,
+        "windKmh": 6.8,
+        "time": "2026-12-20T14:00",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 31,
-        "uv": 4.85
+        "tempC": 30.6,
+        "uv": 6.75
       },
       "picos": {
-        "tempC": 32.3,
-        "uv": 5.3
+        "tempC": 39.3,
+        "uv": 7.2
       },
       "bomJesus": {
-        "tempC": 32.3,
-        "uv": 5.05
+        "tempC": 38.5,
+        "uv": 7.7
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-20",
+      "title": "Empresas criam campanhas com sorteios para incentivar doações de sangue à filha da chef Lorena Dayse",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/20/empresas-campanhas-doacoes.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Motociclista morre após colisão com carro em Teresina; motorista tinha consumido álcool",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/20/motociclista-morre-colisao.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Mulher morre e homem fica ferido após ataque a tiros contra carro no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/20/mulher-morre-homem-ferido.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-20",
       "title": "Bolo natalino: aprenda deliciosa receita no Clube Rural",
@@ -193,7 +217,7 @@
     },
     {
       "date": "2026-12-20",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-teresina-pi-dia-nublado-com-possibilidade-de-garoa-de-manha-e-aberturas-de-sol-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -305,25 +329,25 @@
     },
     {
       "date": "2026-12-20",
-      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí Oportunidades amplia acesso à qualificação e ao mercado de trabalho com participação da SDE",
+      "url": "https://www.pi.gov.br/piaui-oportunidades-amplia-acesso-a-qualificacao-e-ao-mercado-de-trabalho-com-participacao-da-sde/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-20",
-      "title": "Previsão do tempo hoje para São Francisco de Assis do Piauí (PI): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-francisco-de-assis-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
+      "title": "Etipi atualiza processos de proteção de dados e adota novas práticas de segurança da informação",
+      "url": "https://www.pi.gov.br/etipi-atualiza-processos-de-protecao-de-dados-e-adota-novas-praticas-de-seguranca-da-informacao/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
       "feed": true
     },
     {
       "date": "2026-12-20",
-      "title": "Previsão do tempo hoje para São José do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-jose-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
+      "title": "Oportunidade Jovem: veja como o Governo do Piauí facilita acesso ao primeiro emprego",
+      "url": "https://www.pi.gov.br/oportunidade-jovem-veja-como-o-governo-do-piaui-facilita-acesso-ao-primeiro-emprego/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -381,30 +405,6 @@
       "url": "https://www.pi.gov.br/farmacia-do-povo-mantem-atendimento-no-fim-de-ano-oferece-servicos-digitais-e-entrega-gratuita-de-medicamentos-em-casa/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Seduc-PI lança edital de matrículas para o ano letivo de 2027 na rede estadual de ensino",
-      "url": "https://www.pi.gov.br/seduc-pi-lanca-edital-de-matriculas-para-o-ano-letivo-de-2027-na-rede-estadual-de-ensino/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Governo do Piauí inicia recuperação da PI-376 para melhorar o tráfego entre Picos e comunidades da Chapada do Mocambo",
-      "url": "https://www.pi.gov.br/governo-do-piaui-inicia-recuperacao-da-pi-376-para-melhorar-o-trafego-entre-picos-e-comunidades-da-chapada-do-mocambo/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Idepi investe R$ 240 milhões na construção da Barragem Nova Algodões para ampliar a segurança hídrica do norte do Piauí",
-      "url": "https://www.pi.gov.br/idepi-investe-r-240-milhoes-na-construcao-da-barragem-nova-algodoes-para-ampliar-a-seguranca-hidrica-do-norte-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Segurança",
       "feed": true
     },
     {

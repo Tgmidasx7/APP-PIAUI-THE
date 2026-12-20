@@ -1,0 +1,378 @@
+{
+ "manifest": {
+  "snapshot_id": "atualizada-2026-12-20",
+  "generated_at": "2026-12-20T01:55:00-03:00",
+  "mode": "demonstracao",
+  "note": "Snapshot local curado a partir de indicadores já registrados no painel; selo por indicador. Hash do manifesto calculado no teste de orçamento/integridade."
+ },
+ "indicators": [
+  {
+   "id": "pop-ter",
+   "area": "populacao",
+   "label": "População de Teresina (estimativa)",
+   "value": "905.692 hab.",
+   "period": "2025",
+   "seal": "estimate",
+   "seal_label": "ESTIMATIVA",
+   "source": "IBGE Cidades — Teresina",
+   "url": "https://www.ibge.gov.br/cidades-e-estados/pi/teresina.html",
+   "note": "Censo 2022: 866.300 hab., 26,48% do estado. Estimativa não é censo."
+  },
+  {
+   "id": "pop-pi",
+   "area": "populacao",
+   "label": "População do Piauí (Censo)",
+   "value": "3.271.199 hab.",
+   "period": "2022",
+   "seal": "official",
+   "seal_label": "OFICIAL",
+   "source": "IBGE Censo 2022",
+   "url": "https://censo2022.ibge.gov.br/",
+   "note": "Taxa intercensitária 2010–2022 de +0,26% ao ano."
+  },
+  {
+   "id": "area",
+   "area": "mapa",
+   "label": "Área territorial do Piauí",
+   "value": "251.755 km²",
+   "period": "2022",
+   "seal": "official",
+   "seal_label": "OFICIAL",
+   "source": "IBGE Cidades",
+   "url": "https://www.ibge.gov.br/cidades-e-estados/pi.html",
+   "note": "224 municípios. Malha estatística de referência, não demarcação oficial."
+  },
+  {
+   "id": "urbanizacao",
+   "area": "populacao",
+   "label": "Urbanização estadual",
+   "value": "69,44%",
+   "period": "2022",
+   "seal": "official",
+   "seal_label": "OFICIAL",
+   "source": "IBGE Censo 2022",
+   "url": "https://censo2022.ibge.gov.br/",
+   "note": "Concentração urbana em poucos polos, com Teresina como centro."
+  },
+  {
+   "id": "ideb",
+   "area": "educacao",
+   "label": "IDEB Ensino Médio",
+   "value": "4,5",
+   "period": "2023",
+   "seal": "official",
+   "seal_label": "OFICIAL",
+   "source": "INEP / MEC",
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb",
+   "note": "Ciclo divulgado pelo INEP; conferir rede e recorte na fonte."
+  },
+  {
+   "id": "pib",
+   "area": "economia",
+   "label": "PIB estadual",
+   "value": "R$ 80,9 bi",
+   "period": "2023",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "IBGE Contas Regionais",
+   "url": "https://www.ibge.gov.br/explica/pib.php",
+   "note": "Valor registrado no painel; confirmar série vigente no snapshot oficial antes de uso em proposta."
+  },
+  {
+   "id": "pib-pc",
+   "area": "economia",
+   "label": "PIB per capita do Piauí",
+   "value": "R$ 24.736",
+   "period": "2023",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "IBGE Contas Regionais",
+   "url": "https://www.ibge.gov.br/explica/pib.php",
+   "note": "Teresina registrada em R$ 33.994 no painel; confirmar na fonte."
+  },
+  {
+   "id": "dcl",
+   "area": "economia",
+   "label": "Dívida consolidada líquida / RCL",
+   "value": "56,1%",
+   "period": "2025",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "SEFAZ-PI / SICONFI",
+   "url": "https://www.gov.br/tesouronacional/pt-br",
+   "note": "Teto da LRF: 200%. Confirmar RREO/RGF vigente e retificações."
+  },
+  {
+   "id": "pessoal",
+   "area": "economia",
+   "label": "Despesa com pessoal / RCL",
+   "value": "38,77%",
+   "period": "2025",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "SEFAZ-PI / RGF",
+   "url": "https://www.sefaz.pi.gov.br/",
+   "note": "Limite do Executivo na LRF: 49% (alerta em 44,10%). Confirmar no RGF."
+  },
+  {
+   "id": "emprego",
+   "area": "economia",
+   "label": "Saldo de emprego formal",
+   "value": "+21.022 vagas",
+   "period": "2025",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "Novo Caged / MTE",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br",
+   "note": "Saldo registrado no painel; série mensal sujeita a revisão."
+  },
+  {
+   "id": "energia",
+   "area": "economia",
+   "label": "Capacidade renovável em operação",
+   "value": "4,96 GW",
+   "period": "2025",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "ANEEL",
+   "url": "https://www.gov.br/aneel/pt-br",
+   "note": "Eólica + solar citadas no painel; confirmar conjunto ANEEL e licença por conjunto."
+  },
+  {
+   "id": "matriculas",
+   "area": "educacao",
+   "label": "Matrículas na educação básica",
+   "value": "829.549",
+   "period": "2024",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "INEP Censo Escolar",
+   "url": "https://www.gov.br/inep/pt-br",
+   "note": "Confirmar rede, etapa e município no Censo Escolar."
+  },
+  {
+   "id": "idh",
+   "area": "populacao",
+   "label": "IDH estadual",
+   "value": "0,690",
+   "period": "2021",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "PNUD / AtlasDH",
+   "url": "https://www.undp.org/pt/brazil",
+   "note": "Não comparar direto com IDHM municipal de 2010 sem ajuste de série."
+  },
+  {
+   "id": "gini",
+   "area": "populacao",
+   "label": "Índice de Gini da renda",
+   "value": "0,552",
+   "period": "2023",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "IBGE PNAD Contínua",
+   "url": "https://www.ibge.gov.br/",
+   "note": "Desigualdade elevada; acompanhar série anual e intervalo."
+  },
+  {
+   "id": "seguranca",
+   "area": "seguranca",
+   "label": "Variação de CVLI em Teresina",
+   "value": "−52,17%",
+   "period": "2022–2026",
+   "seal": "curation",
+   "seal_label": "CURADORIA",
+   "source": "SSP-PI / DataSSP",
+   "url": "https://www.ssp.pi.gov.br/",
+   "note": "Dado agregado citado no painel; recorte exato deve ser confirmado na SSP-PI. Nenhuma ocorrência identificável."
+  }
+ ],
+ "pois": [
+  {
+   "name": "Aeroporto Senador Petrônio Portella (THE)",
+   "cat": "transporte",
+   "lat": -5.06056,
+   "lon": -42.82444,
+   "source": "https://en.wikipedia.org/wiki/Teresina_Airport",
+   "note": "Aeroporto de Teresina; coordenada da fonte: 05°03′38″S 042°49′28″W / -5.06056; -42.82444."
+  },
+  {
+   "name": "Ponte Estaiada João Isidoro França (Rio Poti)",
+   "cat": "ponte",
+   "lat": -5.070278,
+   "lon": -42.805278,
+   "source": "https://pt.wikipedia.org/wiki/Ponte_Estaiada_Jo%C3%A3o_Isidoro_Fran%C3%A7a",
+   "note": "Ponte estaiada sobre o Rio Poti, centro–zona leste; DMS da fonte 5°04′13″S, 42°48′19″O convertido para decimal."
+  },
+  {
+   "name": "Ponte Metálica João Luís Ferreira (Rio Parnaíba)",
+   "cat": "ponte",
+   "lat": -5.086667,
+   "lon": -42.824444,
+   "source": "https://pt.wikipedia.org/wiki/Ponte_Met%C3%A1lica_Jo%C3%A3o_Lu%C3%ADs_Ferreira",
+   "note": "Ponte histórica Teresina–Timon sobre o Parnaíba; DMS da fonte 5°05′12″S, 42°49′28″O convertido para decimal."
+  },
+  {
+   "name": "Ponte da Amizade / Ponte Presidente José Sarney (Rio Parnaíba)",
+   "cat": "ponte",
+   "lat": -5.096764,
+   "lon": -42.817389,
+   "source": "https://meta.ai?place_id=949081842909034",
+   "note": "Liga Av. Maranhão (Teresina) à Av. Piauí (Timon) sobre o Parnaíba; 'Exact Location' do cadastro retornado na busca."
+  },
+  {
+   "name": "Centro / Praça da Bandeira (Praça Marechal Deodoro da Fonseca)",
+   "cat": "cultura",
+   "lat": -5.09084,
+   "lon": -42.81785,
+   "source": "https://mapcarta.com/pt/W265529104",
+   "note": "Marco zero / centro histórico de Teresina; MapCarta (base OpenStreetMap/Wikidata): -5,09084; -42,81785."
+  },
+  {
+   "name": "Universidade Federal do Piauí — Campus Ministro Petrônio Portella",
+   "cat": "educação",
+   "lat": -5.057593,
+   "lon": -42.79792,
+   "source": "https://ufpi.br/",
+   "note": "Campus central da UFPI (Ininga); 'Exact Location' do cadastro retornado na busca, endereço Campus Universitário Ministro Petrônio Portella. Campus extenso: ponto de referência, não centroide."
+  },
+  {
+   "name": "Hospital Getúlio Vargas (HGV)",
+   "cat": "saúde",
+   "lat": -5.088008,
+   "lon": -42.804337,
+   "source": "http://hospitalgetuliovargas2.placeweb.site",
+   "note": "Hospital estadual de referência, Av. Frei Serafim, 2352, Centro; 'Exact Location' do cadastro retornado na busca."
+  },
+  {
+   "name": "Rodoviária de Teresina — Terminal Rodoviário Lucídio Portela",
+   "cat": "transporte",
+   "lat": -5.11926,
+   "lon": -42.78463,
+   "source": "https://mapcarta.com/W46677001",
+   "note": "Terminal rodoviário na Av. Presidente Getúlio Vargas, zona sul; MapCarta: -5.11926; -42.78463."
+  },
+  {
+   "name": "Parque Lagoas do Norte",
+   "cat": "rio",
+   "lat": -5.059922,
+   "lon": -42.834986,
+   "source": "https://meta.ai?place_id=894390486291866",
+   "note": "Parque ambiental urbano da zona norte, às margens do Parnaíba; parque linear extenso, ponto do cadastro retornado na busca."
+  },
+  {
+   "name": "Encontro dos Rios — Parque Ambiental Encontro dos Rios",
+   "cat": "rio",
+   "lat": -5.035482,
+   "lon": -42.838689,
+   "source": "https://meta.ai?place_id=969778964497262",
+   "note": "Foz do Rio Poti no Rio Parnaíba, bairro Poti Velho, zona norte; 'Exact Location' do cadastro retornado na busca."
+  },
+  {
+   "name": "Estádio Albertão (Estádio Governador Alberto Tavares Silva)",
+   "cat": "cultura",
+   "lat": -5.116735,
+   "lon": -42.793834,
+   "source": "https://www.instagram.com/explore/locations/110931305626369",
+   "note": "Maior estádio do Piauí, zona sul (Av. Industrial Gil Martins); 'Exact Location' do cadastro retornado na busca."
+  },
+  {
+   "name": "Teresina Shopping — Av. Raul Lopes, 1000",
+   "cat": "cultura",
+   "lat": -5.0848,
+   "lon": -42.78972,
+   "source": "https://mapcarta.com/W328912505",
+   "note": "Shopping na Av. Raul Lopes (margem do Poti, zona leste), bairro dos Noivos; MapCarta: -5.0848; -42.78972. Categoria cultura por lazer/comércio."
+  },
+  {
+   "name": "Zona leste — Av. Presidente Kennedy, 570 (São Cristóvão)",
+   "cat": "transporte",
+   "lat": -5.077361,
+   "lon": -42.773609,
+   "source": "https://portal.pi.gov.br/isbpi/wp-content/uploads/sites/64/2025/12/4.-Art-1.pdf",
+   "note": "Ponto de referência no eixo da Av. Presidente Kennedy (PI-112), zona leste; coordenadas geográficas citadas no documento oficial do portal.pi.gov.br para o nº 570."
+  },
+  {
+   "name": "Zona sul — Parque Piauí (bairro)",
+   "cat": "cultura",
+   "lat": -5.1434,
+   "lon": -42.7862,
+   "source": "https://mapcarta.com/pt/19131664",
+   "note": "Bairro Parque Piauí, zona sul; MapCarta (place=suburb, GeoNames 3392993): -5,1434; -42,7862. Ponto de referência do bairro."
+  }
+ ],
+ "territories": [
+  [
+   "TD 01",
+   "Planície Litorânea",
+   "Parnaíba",
+   11
+  ],
+  [
+   "TD 02",
+   "Cocais",
+   "Piripiri",
+   22
+  ],
+  [
+   "TD 03",
+   "Carnaubais",
+   "Campo Maior",
+   16
+  ],
+  [
+   "TD 04",
+   "Entre Rios",
+   "Teresina",
+   30
+  ],
+  [
+   "TD 05",
+   "Vale do Sambito",
+   "Valença do Piauí",
+   15
+  ],
+  [
+   "TD 06",
+   "Vale do Rio Guaribas",
+   "Picos",
+   23
+  ],
+  [
+   "TD 07",
+   "Vale do Canindé",
+   "Oeiras",
+   17
+  ],
+  [
+   "TD 08",
+   "Serra da Capivara",
+   "São Raimundo Nonato",
+   18
+  ],
+  [
+   "TD 09",
+   "Rios Piauí e Itaueiras",
+   "Floriano",
+   28
+  ],
+  [
+   "TD 10",
+   "Tabuleiros do Alto Parnaíba",
+   "Uruçuí",
+   8
+  ],
+  [
+   "TD 11",
+   "Chapada das Mangabeiras",
+   "Bom Jesus",
+   20
+  ],
+  [
+   "TD 12",
+   "Chapada Vale do Itaim",
+   "Paulistana",
+   16
+  ]
+ ]
+}

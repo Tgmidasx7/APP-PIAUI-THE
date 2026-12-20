@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Piauí Analytics X7 — Versão Atualizada · Teresina e Piauí</title>
+<meta name="description" content="Sala de situação de Teresina e do Piauí com fonte, período e selo de frescor em cada número. Demonstração honesta, mapa realista e monitoramento somente com feed oficial autorizado.">
+<meta name="theme-color" content="#020604">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://tiles.openfreemap.org; font-src 'self' data: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org https://api.bcb.gov.br https://servicodados.ibge.gov.br; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div id="boot" role="dialog" aria-label="Inicialização">
+  <div class="boot-box">
+    <p class="boot-brand">PIAUÍ <span>ANALYTICS X7</span></p>
+    <p class="boot-line" id="bootLine">Módulos locais carregados.</p>
+    <div class="boot-bar" aria-hidden="true"><i id="bootFill"></i></div>
+    <button id="bootSkip" type="button">Entrar agora</button>
+  </div>
+</div>
+
+<header class="hud" aria-label="Barra de situação">
+  <button class="hud-brand" type="button" data-go="situacao">
+    <span class="pulse" aria-hidden="true"></span>
+    <span><strong>PIAUÍ ANALYTICS</strong><small>X7 · TERESINA / PI</small></span>
+  </button>
+  <span class="mode-badge" title="Nenhum feed oficial de câmera conectado nesta demonstração">DEMONSTRAÇÃO</span>
+  <div class="hud-meta">
+    <span id="clock" aria-label="Horário de Teresina">--:--:--</span>
+    <button id="freshnessBtn" type="button" data-go="fontes" title="Ver fontes e frescor">Frescor: snapshot local</button>
+  </div>
+  <div class="hud-actions">
+    <button id="searchBtn" type="button" aria-label="Buscar (Ctrl+K)">⌕ <span>Buscar</span></button>
+    <button id="motionBtn" type="button" aria-pressed="false">Pausar animações</button>
+    <button id="contrastBtn" type="button" aria-pressed="false">Alto contraste</button>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Áreas do sistema">
+  <div id="railNav" role="tablist" aria-orientation="vertical"></div>
+  <p class="rail-note">Fonte · período · selo<br>em cada número.</p>
+</nav>
+
+<main id="conteudo" tabindex="-1">
+  <section class="hero" aria-labelledby="heroTitle">
+    <p class="eyebrow">SALA DE SITUAÇÃO · CAPITAL E ESTADO</p>
+    <h1 id="heroTitle">PIAUÍ &amp; <span>TERESINA</span></h1>
+    <p class="hero-sub">Decisão com prova de fonte: valor, período, órgão e selo de frescor. Mapa urbano realista, dados oficiais e monitoramento somente com autorização do órgão.</p>
+    <div class="hero-cta">
+      <button type="button" class="btn primary" data-go="mapa">Abrir mapa de Teresina</button>
+      <button type="button" class="btn" data-go="seguranca">Segurança e Monitoramento</button>
+      <button type="button" class="btn ghost" id="syncBtn">Atualizar fontes oficiais</button>
+    </div>
+    <p class="sync-status" id="syncStatus" role="status">Snapshot local de 20/12/2026. Nenhuma consulta externa na abertura.</p>
+  </section>
+
+  <div id="areas"></div>
+
+  <footer class="foot">
+    <p><strong>Piauí Analytics X7 — versão atualizada.</strong> Demonstração pública: sem login, sem rastreador, sem dado pessoal, sem câmera conectada.</p>
+    <p>Base cartográfica da demonstração: © colaboradores do OpenStreetMap (ODbL), via OpenFreeMap. Implantação contratada: base auto-hospedada do órgão.</p>
+  </footer>
+</main>
+
+<nav class="bottombar" aria-label="Navegação principal">
+  <button type="button" data-go="situacao">Situação</button>
+  <button type="button" data-go="mapa">Mapa</button>
+  <button type="button" data-go="economia">Economia</button>
+  <button type="button" data-go="seguranca">Segurança</button>
+  <button type="button" id="moreBtn" aria-haspopup="dialog">Mais</button>
+</nav>
+
+<dialog id="searchDialog" aria-label="Busca local">
+  <form method="dialog" class="dialog-head">
+    <label for="searchInput">Buscar área, indicador ou ponto</label>
+    <button value="close" aria-label="Fechar busca">×</button>
+  </form>
+  <input id="searchInput" type="search" autocomplete="off" placeholder="Ex.: IDEB, mapa, ponte, fiscal…">
+  <ul id="searchResults" class="search-results"></ul>
+  <p class="muted">Índice local no aparelho. Nenhuma consulta sai daqui.</p>
+</dialog>
+
+<dialog id="moreDialog" aria-label="Todas as áreas">
+  <form method="dialog" class="dialog-head">
+    <span>Todas as áreas</span>
+    <button value="close" aria-label="Fechar">×</button>
+  </form>
+  <div id="moreList" class="more-list"></div>
+</dialog>
+
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

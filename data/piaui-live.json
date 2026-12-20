@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T17:04:52.391Z",
+  "generatedAt": "2026-12-20T21:21:03.403Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
       "uf": "PI",
       "municipiosCount": 224,
-      "status": "fallback (HTTP 404 for https://servicodados.ibge.gov.br/api/v1/projecoes/populacao/BR)"
+      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v1/projecoes/populacao/BR)"
     },
     "bcb": {
       "selic": {
@@ -49,14 +49,6 @@
         }
       },
       "quotes": {
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 87.8,
-          "unit": "USD/barril",
-          "changePct": 5.57,
-          "currency": "USD",
-          "marketTime": "2026-12-18T21:59:30.000Z"
-        },
         "milho": {
           "symbol": "ZC=F",
           "price": 441.25,
@@ -64,22 +56,6 @@
           "changePct": -0.56,
           "currency": "USX",
           "marketTime": "2026-12-18T19:19:58.000Z"
-        },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1269,
-          "unit": "USc/bushel",
-          "changePct": 2.3,
-          "currency": "USX",
-          "marketTime": "2026-12-18T19:19:59.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.57,
-          "unit": "USD/MMBtu",
-          "changePct": -7.29,
-          "currency": "USD",
-          "marketTime": "2026-12-18T21:59:59.000Z"
         },
         "wti": {
           "symbol": "CL=F",
@@ -96,37 +72,77 @@
           "changePct": -1.61,
           "currency": "USD",
           "marketTime": "2026-12-18T21:59:56.000Z"
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 87.8,
+          "unit": "USD/barril",
+          "changePct": 5.57,
+          "currency": "USD",
+          "marketTime": "2026-12-18T21:59:30.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1269,
+          "unit": "USc/bushel",
+          "changePct": 2.3,
+          "currency": "USX",
+          "marketTime": "2026-12-18T19:19:59.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.57,
+          "unit": "USD/MMBtu",
+          "changePct": -7.29,
+          "currency": "USD",
+          "marketTime": "2026-12-18T21:59:59.000Z"
         }
       }
     },
     "education": {
-      "status": "ok",
+      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v3/noticias/?busca=educacao&qtd=6)",
       "ibgeNoticias": []
     },
     "weather": {
       "teresina": {
-        "tempC": 38.7,
-        "humidity": 29,
-        "uv": 5.6,
-        "windKmh": 6.8,
-        "time": "2026-12-20T14:00",
+        "tempC": 35.2,
+        "humidity": 36,
+        "uv": 0,
+        "windKmh": 4,
+        "time": "2026-12-20T18:15",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 30.6,
-        "uv": 6.75
+        "tempC": 28.3,
+        "uv": 0
       },
       "picos": {
-        "tempC": 39.3,
-        "uv": 7.2
+        "tempC": 36.7,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 38.5,
-        "uv": 7.7
+        "tempC": 34.7,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-20",
+      "title": "Homem é encontrado morto com diversos ferimentos às margens de BR no Piauí; polícia investiga",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/20/morto-br-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Motociclista morre após bater em carro na Zona Leste de Teresina; vítima estaria trabalhando, diz BPTran",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/20/acidente-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-20",
       "title": "Empresas criam campanhas com sorteios para incentivar doações de sangue à filha da chef Lorena Dayse",
@@ -307,22 +323,6 @@
       "date": "2026-12-20",
       "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Previsão do tempo hoje para São João da Serra (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-joao-da-serra-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Previsão do tempo hoje para São João da Varjota (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-joao-da-varjota-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true

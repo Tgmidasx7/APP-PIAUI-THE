@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T05:35:43.404Z",
+  "generatedAt": "2026-12-23T13:28:03.661Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
       "uf": "PI",
       "municipiosCount": 224,
-      "status": "fallback (HTTP 404 for https://servicodados.ibge.gov.br/api/v1/projecoes/populacao/BR)"
+      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v1/projecoes/populacao/BR)"
     },
     "bcb": {
       "selic": {
@@ -20,7 +20,7 @@
         "data": "22/12/2026",
         "valor": "5.6635"
       },
-      "status": "ok"
+      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json)"
     },
     "siconfi": {
       "status": "ok",
@@ -49,84 +49,140 @@
         }
       },
       "quotes": {
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.54,
-          "unit": "USD/MMBtu",
-          "changePct": -1.01,
-          "currency": "USD",
-          "marketTime": "2026-12-23T05:25:35.000Z"
-        },
         "wti": {
           "symbol": "CL=F",
-          "price": 83.75,
+          "price": 81.89,
           "unit": "USD/barril",
-          "changePct": 3.08,
+          "changePct": 0.79,
           "currency": "USD",
-          "marketTime": "2026-12-23T05:25:20.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3599.2,
-          "unit": "USD/oz",
-          "changePct": -2.14,
-          "currency": "USD",
-          "marketTime": "2026-12-23T05:25:36.000Z"
+          "marketTime": "2026-12-23T13:18:02.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
-          "price": 90.55,
+          "price": 88.94,
           "unit": "USD/barril",
-          "changePct": 0.59,
+          "changePct": -1.2,
           "currency": "USD",
-          "marketTime": "2026-12-23T05:24:40.000Z"
+          "marketTime": "2026-12-23T13:17:47.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.17,
+          "unit": "USD/MMBtu",
+          "changePct": -11.26,
+          "currency": "USD",
+          "marketTime": "2026-12-23T13:18:02.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3612.8,
+          "unit": "USD/oz",
+          "changePct": -1.77,
+          "currency": "USD",
+          "marketTime": "2026-12-23T13:18:00.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
-          "price": 442.75,
+          "price": 443.75,
           "unit": "USc/bushel",
-          "changePct": 0.34,
+          "changePct": 0.57,
           "currency": "USX",
-          "marketTime": "2026-12-23T05:20:52.000Z"
+          "marketTime": "2026-12-23T13:17:48.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1271.5,
+          "price": 1271,
           "unit": "USc/bushel",
-          "changePct": 0.02,
+          "changePct": -0.02,
           "currency": "USX",
-          "marketTime": "2026-12-23T05:25:07.000Z"
+          "marketTime": "2026-12-23T13:17:39.000Z"
         }
       }
     },
     "education": {
-      "status": "ok",
+      "status": "fallback (HTTP 403 for https://servicodados.ibge.gov.br/api/v3/noticias/?busca=educacao&qtd=6)",
       "ibgeNoticias": []
     },
     "weather": {
       "teresina": {
-        "tempC": 27.3,
-        "humidity": 73,
-        "uv": 0,
-        "windKmh": 8.5,
-        "time": "2026-12-23T02:30",
+        "tempC": 35.1,
+        "humidity": 37,
+        "uv": 7.7,
+        "windKmh": 10.5,
+        "time": "2026-12-23T10:15",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 26.5,
-        "uv": 0
+        "tempC": 32.1,
+        "uv": 7.35
       },
       "picos": {
-        "tempC": 28.7,
-        "uv": 0
+        "tempC": 35.3,
+        "uv": 7.95
       },
       "bomJesus": {
-        "tempC": 25.1,
-        "uv": 0
+        "tempC": 35.7,
+        "uv": 7.85
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-23",
+      "title": "Médico do HUT teria cobrado R$ 50 mil para atender paciente com AVC, denuncia prefeito de Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/silvio-mendes-denuncia-medico-hut-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Vídeo: homem é assassinado a tiros e motos são incendiadas após crime no Norte do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/homem-assassinado-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Idoso morre atropelado ao tentar atravessar a BR-316, no Centro-Norte do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/idoso-atropelado-br-316-demerval-lobao.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "'Recebi uma palavra através deles': cantora Stefhany relata surpresa ao ser recebida por coral gospel de detentos em presídio no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/cantora-stefhany-surpresa-coral.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Homem é encontrado morto com marcas de tiros em rua de Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/homem-morto-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Resultado da Lotofácil 3861: três apostas do Piauí acertam 14 números; veja valores",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/lotofacil-3861-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Missas de Natal: veja locais e horários das celebrações católicas em Teresina e no interior do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/missas-natal-locais-horarios-teresina-parnaiba-picos-floriano.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-23",
       "title": "Previsão do tempo hoje para Vera Mendes (PI): Muitas nuvens o dia todo, com aberturas de sol",
@@ -273,57 +329,65 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Previsão do tempo hoje para São Miguel da Baixa Grande (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-miguel-da-baixa-grande-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Hospital de Uruçuí realiza treinamento sobre montagem de mesa cirúrgica para reforçar segurança dos procedimentos",
+      "url": "https://www.pi.gov.br/hospital-de-urucui-realiza-treinamento-sobre-montagem-de-mesa-cirurgica-para-reforcar-seguranca-dos-procedimentos/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "CGE-PI amplia uso de tecnologia e inteligência artificial para fortalecer transparência e controle dos recursos públicos em 2026",
+      "url": "https://www.pi.gov.br/cge-utiliza-tecnologia-para-ampliar-transparencia-e-aprimorar-o-controle-dos-recursos-publicos-no-piaui/",
+      "source": "Governo do Piauí",
+      "category": "EdTech",
+      "feed": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Hospital Infantil realiza cirurgias de alta complexidade e fortalece assistência especializada a crianças no Piauí",
+      "url": "https://www.pi.gov.br/hospital-infantil-realiza-cirurgias-de-alta-complexidade-e-fortalece-assistencia-especializada-a-criancas-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-23",
-      "title": "Previsão do tempo hoje para Sebastião Barros (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sebastiao-barros-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí mantém equilíbrio das contas públicas e fecha 2026 na liderança nacional em investimentos",
+      "url": "https://www.pi.gov.br/piaui-mantem-equilibrio-das-contas-publicas-e-fecha-2026-na-lideranca-nacional-em-investimentos/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-23",
-      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Muitas nuvens o dia todo, com aberturas de sol",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
+      "title": "Obras de expansão do saneamento em Teresina geram 300 novas oportunidades de emprego em 2026",
+      "url": "https://www.pi.gov.br/obras-de-expansao-do-saneamento-em-teresina-geram-300-novas-oportunidades-de-emprego-em-2026/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-23",
-      "title": "Previsão do tempo hoje para Santa Luz (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-santa-luz-pi-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Secid investe mais de R$ 33 milhões em obras de infraestrutura e urbanização pelo OPA em cinco municípios do Piauí",
+      "url": "https://www.pi.gov.br/secid-investe-mais-de-r-33-milhoes-em-obras-de-infraestrutura-e-urbanizacao-pelo-opa-em-cinco-municipios-do-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-23",
-      "title": "Previsão do tempo hoje para São Lourenço do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-lourenco-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
+      "title": "Defesa Civil do Piauí amplia ações de prevenção a desastres, capacita municípios e investe em segurança hídrica em 2026",
+      "url": "https://www.pi.gov.br/defesa-civil-do-piaui-amplia-atuacao-em-2026-e-fortalece-prevencao-resposta-a-desastres-e-seguranca-hidrica-no-estado/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
       "feed": true
     },
     {
       "date": "2026-12-23",
-      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Previsão do tempo hoje para Socorro do Piauí (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-socorro-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
+      "title": "Governo do Piauí prevê R$ 4,9 milhões em obras de infraestrutura, esporte e lazer em seis municípios",
+      "url": "https://www.pi.gov.br/governo-do-piaui-preve-r-49-milhoes-em-obras-de-infraestrutura-esporte-e-lazer-em-seis-municipios/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -341,70 +405,6 @@
       "url": "https://www.pi.gov.br/seduc-pi-lanca-curso-preparatorio-para-ita-ime-voltado-a-egressos-da-rede-estadual/",
       "source": "Governo do Piauí",
       "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Núcleo de altas habilidades acompanha 147 estudantes e desenvolve projetos científicos, artísticos e tecnológicos",
-      "url": "https://www.pi.gov.br/nucleo-de-altas-habilidades-acompanha-147-estudantes-e-desenvolve-projetos-cientificos-artisticos-e-tecnologicos/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Porto Piauí avalia sistema de energia limpa para navios no Porto do Pecém",
-      "url": "https://www.pi.gov.br/porto-piaui-avalia-sistema-de-energia-limpa-para-navios-no-porto-do-pecem/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Atuação da Agrespi na regulação dos serviços públicos ganha reconhecimento nacional e internacional em 2026",
-      "url": "https://www.pi.gov.br/atuacao-da-agrespi-na-regulacao-dos-servicos-publicos-ganha-reconhecimento-nacional-e-internacional-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Investimentos e gestão inteligente impulsionam a qualidade rodoviária e ampliam interligações do Piauí entre 2023 e 2026",
-      "url": "https://www.pi.gov.br/investimentos-e-gestao-inteligente-impulsionam-a-qualidade-rodoviaria-e-ampliam-interligacoes-do-piaui-entre-2023-e-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Governador toma posse no dia 6 de janeiro em solenidades na Alepi e no Centro de Convenções",
-      "url": "https://www.pi.gov.br/governador-toma-posse-no-dia-6-de-janeiro-em-solenidades-na-alepi-e-no-centro-de-convencoes/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Hospital Infantil melhora indicadores de prevenção e controle de infecções na unidade",
-      "url": "https://www.pi.gov.br/hospital-infantil-melhora-indicadores-de-prevencao-e-controle-de-infeccoes-na-unidade/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Semarh disponibiliza plataforma para cadastro de nascentes; saiba como registrar informações",
-      "url": "https://www.pi.gov.br/semarh-disponibiliza-plataforma-para-cadastro-de-nascentes-saiba-como-registrar-informacoes/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Pavimentação em paralelepípedo amplia infraestrutura urbana e transforma a realidade de comunidades piauienses",
-      "url": "https://www.pi.gov.br/pavimentacao-em-paralelepipedo-amplia-infraestrutura-urbana-e-transforma-a-realidade-de-comunidades-piauienses/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {

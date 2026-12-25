@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:26:13.439Z",
+  "generatedAt": "2026-12-25T22:39:14.802Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -65,6 +65,22 @@
           "currency": "USD",
           "marketTime": "2026-12-24T18:43:37.000Z"
         },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3646.7,
+          "unit": "USD/oz",
+          "changePct": 0.3,
+          "currency": "USD",
+          "marketTime": "2026-12-24T18:44:57.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 445.75,
+          "unit": "USc/bushel",
+          "changePct": -0.67,
+          "currency": "USX",
+          "marketTime": "2026-12-24T18:04:59.000Z"
+        },
         "gas_natural": {
           "symbol": "NG=F",
           "price": 3.13,
@@ -80,22 +96,6 @@
           "changePct": -1.23,
           "currency": "USD",
           "marketTime": "2026-12-24T18:44:59.000Z"
-        },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 445.75,
-          "unit": "USc/bushel",
-          "changePct": -0.67,
-          "currency": "USX",
-          "marketTime": "2026-12-24T18:04:59.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3646.7,
-          "unit": "USD/oz",
-          "changePct": 0.3,
-          "currency": "USD",
-          "marketTime": "2026-12-24T18:44:57.000Z"
         }
       }
     },
@@ -105,28 +105,92 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 33.2,
-        "humidity": 49,
-        "uv": 7.65,
-        "windKmh": 5.1,
-        "time": "2026-12-25T10:15",
+        "tempC": 34.7,
+        "humidity": 37,
+        "uv": 0,
+        "windKmh": 0.2,
+        "time": "2026-12-25T19:30",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 32.5,
-        "uv": 7.35
+        "tempC": 27.9,
+        "uv": 0
       },
       "picos": {
-        "tempC": 33.9,
-        "uv": 7.95
+        "tempC": 32.2,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 35.7,
-        "uv": 7.85
+        "tempC": 32.9,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-25",
+      "title": "Saiba quem era Wellina Gondim, psicóloga que morreu aos 45 anos no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/saiba-quem-era-wellina-gondim.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Conselho Regional de Psicologia do Piauí presta homenagem a psicóloga Wellina Gondim",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/conselho-de-psicologia-homenagem-wellina-gondim.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Natal solidário: Jovens aprendizes arrecadam mais de 1,3 tonelada de alimentos e 1.400 fraldas em gincana",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/natal-solidario-jovens-aprendizes-doacoes-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Motociclista morre em grave acidente na PI-331, no Centro-Norte do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/motociclista-morre-em-acidente-no-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Polícia monta 'árvore de Natal' com invólucros de crack apreendidos no PI; dois homens são presos",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/policia-arvore-natal-crack.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Cenouras apreendidas em caminhão que transportava 3,5 toneladas de drogas são doadas a instituições no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/cenouras-apreendidas-doadas.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Carro capota durante acidente em cruzamento na Zona Leste de Teresina; poste é atingido",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/carro-acidente-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Morre aos 45 anos a psicóloga Wellina Gondim, esposa do empresário e escritor Alexandre Nolleto",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/morre-esposa-empresario.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-25",
       "title": "Cachorro que teve patas amputadas após ser atropelado por trem se recupera e aguarda prótese: 'ele está ótimo', celebra cuidadora",
@@ -209,7 +273,7 @@
     },
     {
       "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Teresina (PI): Sol com algumas nuvens; chove rápido durante o dia e à noite",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-teresina-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -265,65 +329,25 @@
     },
     {
       "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Santo Antônio de Lisboa (PI): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com pouca nebulosidade",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-santo-antonio-de-lisboa-pi-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml",
-      "source": "g1 Piauí",
+      "title": "Com apoio do Bolsa Atleta, piauiense Yasmin Vitória leva o jiu-jítsu do Piauí ao pódio de competições internacionais",
+      "url": "https://www.pi.gov.br/com-apoio-do-bolsa-atleta-piauiense-yasmin-vitoria-leva-o-jiu-jitsu-do-piaui-a-competicoes-internacionais/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Sussuapara (PI): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sussuapara-pi-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml",
-      "source": "g1 Piauí",
+      "title": "Vigilante e fotógrafo eterniza em imagens as transformações históricas do Porto de Luís Correia; confira os registros",
+      "url": "https://www.pi.gov.br/vigilante-e-fotografo-eterniza-em-imagens-as-transformacoes-historicas-do-porto-de-luis-correia-confira-registros/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Várzea Grande (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-varzea-grande-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Sebastião Barros (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sebastiao-barros-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Tamboril do Piauí (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-tamboril-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Vila Nova do Piauí (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-vila-nova-do-piaui-pi-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Previsão do tempo hoje para Várzea Branca (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-varzea-branca-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí amplia investimentos em cultura e gera oportunidades para artistas e produtores entre 2023 e 2026",
+      "url": "https://www.pi.gov.br/piaui-amplia-investimentos-em-cultura-e-gera-oportunidades-para-artistas-e-produtores-entre-2023-e-2026/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -353,7 +377,7 @@
     },
     {
       "date": "2026-12-25",
-      "title": "Secretaria das Relações Sociais aproxima população do Governo e transforma demandas em ações",
+      "title": "Secretaria das Relações Sociais aproxima população do governo e transforma demandas em ações",
       "url": "https://www.pi.gov.br/secretaria-das-relacoes-sociais-aproxima-populacao-do-governo-e-transforma-demandas-em-acoes/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
@@ -381,30 +405,6 @@
       "url": "https://www.pi.gov.br/governo-do-piaui-antecipa-pagamento-do-14o-ao-17o-salario-para-mais-de-40-mil-profissionais-da-educacao-na-vespera-do-natal/",
       "source": "Governo do Piauí",
       "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Edital da Sefaz-PI bate recorde nacional com propostas de 22 estados para soluções inovadoras na gestão fiscal",
-      "url": "https://www.pi.gov.br/edital-da-sefaz-pi-bate-recorde-nacional-com-propostas-de-22-estados-para-solucoes-inovadoras-na-gestao-fiscal/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Piauí avança em conectividade, inteligência artificial e segurança digital em 2026",
-      "url": "https://www.pi.gov.br/piaui-avanca-em-conectividade-inteligencia-artificial-e-seguranca-digital-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "EdTech",
-      "feed": true
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Governo do Piauí investe mais de R$ 36 milhões em manutenção, recuperação e estudos técnicos para fortalecer a segurança hídrica",
-      "url": "https://www.pi.gov.br/governo-do-piaui-investe-mais-de-r-36-milhoes-em-manutencao-recuperacao-e-estudos-tecnicos-para-fortalecer-a-seguranca-hidrica/",
-      "source": "Governo do Piauí",
-      "category": "Segurança",
       "feed": true
     },
     {

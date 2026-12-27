@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:55:31.939Z",
+  "generatedAt": "2026-12-27T22:00:18.867Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,6 +49,22 @@
         }
       },
       "quotes": {
+        "wti": {
+          "symbol": "CL=F",
+          "price": 80.63,
+          "unit": "USD/barril",
+          "changePct": -1.6,
+          "currency": "USD",
+          "marketTime": "2026-12-24T18:44:59.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 446,
+          "unit": "USc/bushel",
+          "changePct": -0.61,
+          "currency": "USX",
+          "marketTime": "2026-12-24T18:04:59.000Z"
+        },
         "ouro": {
           "symbol": "GC=F",
           "price": 3651.5,
@@ -57,11 +73,11 @@
           "currency": "USD",
           "marketTime": "2026-12-24T18:44:57.000Z"
         },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 80.63,
-          "unit": "USD/barril",
-          "changePct": -1.6,
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 3.13,
+          "unit": "USD/MMBtu",
+          "changePct": -10.66,
           "currency": "USD",
           "marketTime": "2026-12-24T18:44:59.000Z"
         },
@@ -73,14 +89,6 @@
           "currency": "USD",
           "marketTime": "2026-12-24T18:43:37.000Z"
         },
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 446,
-          "unit": "USc/bushel",
-          "changePct": -0.61,
-          "currency": "USX",
-          "marketTime": "2026-12-24T18:04:59.000Z"
-        },
         "soja": {
           "symbol": "ZS=F",
           "price": 1276,
@@ -88,14 +96,6 @@
           "changePct": -1.49,
           "currency": "USX",
           "marketTime": "2026-12-24T18:04:59.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 3.13,
-          "unit": "USD/MMBtu",
-          "changePct": -10.66,
-          "currency": "USD",
-          "marketTime": "2026-12-24T18:44:59.000Z"
         }
       }
     },
@@ -105,28 +105,108 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 30.8,
-        "humidity": 63,
-        "uv": 6.6,
-        "windKmh": 4.9,
-        "time": "2026-12-27T09:45",
+        "tempC": 32.5,
+        "humidity": 49,
+        "uv": 0,
+        "windKmh": 5,
+        "time": "2026-12-27T19:00",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 31.1,
-        "uv": 6.35
+        "tempC": 27.9,
+        "uv": 0
       },
       "picos": {
-        "tempC": 34,
-        "uv": 7.1
+        "tempC": 34.4,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 35.5,
-        "uv": 6.95
+        "tempC": 33.7,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-27",
+      "title": "Corpo é encontrado perto de estrada em Parnaíba; é o terceiro no Piauí em cerca de 24 horas",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/corpo-encontrado-estrada-parnaiba.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Noah, Anthony ou Mavie? Veja os nomes mais registrados no Piauí em 2026",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/nomes-mais-registrados-no-piaui-em-2026.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "'Você é safadinha': vídeo de influenciador japonês com empresária de Teresina viraliza após brincadeira sobre casamento",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/video-influenciador-japones-empresaria.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Jovem de 18 anos morre e outro fica ferido em acidente de moto na PI-354, no Centro-Norte do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/jovem-morre-e-outro-fica-ferido-acidente-pi-354.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Jovem de 25 anos morre após acidente de motocicleta no interior do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/jovem-de-25-anos-morre-apos-acidente.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Corpos em avançado estado de decomposição são encontrados enterrados em cova rasa no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/corpos-encontrados-cova-rasa.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Temporal causa danos à rede elétrica e moradores relatam falta de energia em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/teresina-falta-energia-chuva.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Mulher morre após cair de motocicleta e bater a cabeça no Sudeste do Piauí; namorado fugiu do local do acidente",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/mulher-morre-motocicleta.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Homem de 50 anos morre atropelado, e motorista foge sem prestar socorro no Centro-Norte do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/homem-morre-atropelado.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Tempestade em Teresina: capital teve registro de 19 raios em 14 minutos durante forte chuva, diz plataforma",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/chuva-raios-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-27",
       "title": "Top model Lais Ribeiro visita Cânion do Rio Poti, no Piauí, e se encanta: 'Um oásis no meio da Caatinga'",
@@ -233,7 +313,7 @@
     },
     {
       "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Teresina (PI): Sol com algumas nuvens; chove rápido durante o dia e à noite",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-teresina-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -249,81 +329,25 @@
     },
     {
       "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para Sebastião Leal (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sebastiao-leal-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Seres amplia participação popular, fortalece diálogo com sindicatos e investe na formação de lideranças no Piauí",
+      "url": "https://www.pi.gov.br/seres-amplia-participacao-popular-fortalece-dialogo-com-sindicatos-e-investe-na-formacao-de-liderancas-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tanque-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Cultura que transforma vidas: Piauí amplia o acesso à arte e abre caminhos para novas gerações",
+      "url": "https://www.pi.gov.br/cultura-que-transforma-vidas-piaui-amplia-o-acesso-a-arte-e-abre-caminhos-para-novas-geracoes/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para União (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-uniao-pi-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para Várzea Branca (PI): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-varzea-branca-pi-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para São Julião (PI): Sol com aumento de nuvens à tarde e pancadas de chuva à noite",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-juliao-pi-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para Tamboril do Piauí (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tamboril-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para São Raimundo Nonato (PI): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-raimundo-nonato-pi-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para Simões (PI): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-simoes-pi-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para São Pedro do Piauí (PI): Sol e aumento de nuvens; pancadas de chuva à tarde, à noite, muitas nuvens, mas sem chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-pedro-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Previsão do tempo hoje para São Miguel da Baixa Grande (PI): Muitas nuvens o dia todo, com aberturas de sol",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-miguel-da-baixa-grande-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Artesanato piauiense ganha novos mercados, conquista o Brasil e movimenta mais de R$ 699 mil em vendas durante 2026",
+      "url": "https://www.pi.gov.br/artesanato-piauiense-ganha-novos-mercados-conquista-o-brasil-e-movimenta-mais-de-r-699-mil-em-vendas-durante-2026/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
@@ -379,30 +403,6 @@
       "date": "2026-12-26",
       "title": "PIT fortalece o empreendedorismo e impulsiona negócios piauienses para novos mercados",
       "url": "https://www.pi.gov.br/pit-fortalece-o-empreendedorismo-e-impulsiona-negocios-piauienses-para-novos-mercados/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Da audiência de custódia à reintegração social, a Sejus amplia assistência psicossocial e de saúde no sistema penal do Piauí",
-      "url": "https://www.pi.gov.br/da-audiencia-de-custodia-a-reintegracao-social-a-sejus-amplia-assistencia-psicossocial-e-de-saude-no-sistema-penal-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-26",
-      "title": "TV Brasil exibe reportagem especial sobre o Cânion do Poti e as belezas do Piauí neste sábado (26)",
-      "url": "https://www.pi.gov.br/tv-brasil-exibe-reportagem-especial-sobre-o-canion-do-poti-e-as-belezas-do-piaui-neste-sabado-26/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Pessoas com autismo contam com assistência integrada de especialistas em 13 áreas no Cetea-PI; saiba como acessar",
-      "url": "https://www.pi.gov.br/pessoas-com-autismo-contam-com-assistencia-integrada-de-especialistas-em-13-areas-no-cetea-pi-saiba-como-acessar/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true

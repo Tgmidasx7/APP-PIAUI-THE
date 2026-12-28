@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:42:21.179Z",
+  "generatedAt": "2026-12-28T16:01:24.372Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "wti": {
-          "symbol": "CL=F",
-          "price": 81.04,
-          "unit": "USD/barril",
-          "changePct": -3.91,
-          "currency": "USD",
-          "marketTime": "2026-12-28T05:32:05.000Z"
-        },
         "milho": {
           "symbol": "ZC=F",
-          "price": 440.5,
+          "price": 437.5,
           "unit": "USc/bushel",
-          "changePct": -0.51,
+          "changePct": -1.19,
           "currency": "USX",
-          "marketTime": "2026-12-28T05:32:01.000Z"
-        },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 88.23,
-          "unit": "USD/barril",
-          "changePct": -6.04,
-          "currency": "USD",
-          "marketTime": "2026-12-28T05:31:06.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3615.2,
-          "unit": "USD/oz",
-          "changePct": 0.22,
-          "currency": "USD",
-          "marketTime": "2026-12-28T05:32:22.000Z"
-        },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 2.96,
-          "unit": "USD/MMBtu",
-          "changePct": -17.41,
-          "currency": "USD",
-          "marketTime": "2026-12-28T05:32:09.000Z"
+          "marketTime": "2026-12-28T15:51:23.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1250.25,
+          "price": 1251.75,
           "unit": "USc/bushel",
-          "changePct": -1.36,
+          "changePct": -1.24,
           "currency": "USX",
-          "marketTime": "2026-12-28T05:31:34.000Z"
+          "marketTime": "2026-12-28T15:51:16.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3601.9,
+          "unit": "USD/oz",
+          "changePct": -0.15,
+          "currency": "USD",
+          "marketTime": "2026-12-28T15:51:24.000Z"
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 87.34,
+          "unit": "USD/barril",
+          "changePct": -6.99,
+          "currency": "USD",
+          "marketTime": "2026-12-28T15:51:18.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 79.55,
+          "unit": "USD/barril",
+          "changePct": -5.68,
+          "currency": "USD",
+          "marketTime": "2026-12-28T15:51:22.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 2.78,
+          "unit": "USD/MMBtu",
+          "changePct": -22.38,
+          "currency": "USD",
+          "marketTime": "2026-12-28T15:51:23.000Z"
         }
       }
     },
@@ -105,31 +105,103 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 26.5,
-        "humidity": 78,
-        "uv": 0,
-        "windKmh": 8.3,
-        "time": "2026-12-28T02:30",
+        "tempC": 37.3,
+        "humidity": 34,
+        "uv": 8.2,
+        "windKmh": 5.1,
+        "time": "2026-12-28T13:00",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 25.8,
-        "uv": 0
+        "tempC": 31.6,
+        "uv": 7.9
       },
       "picos": {
-        "tempC": 30.4,
-        "uv": 0
+        "tempC": 38.1,
+        "uv": 8.65
       },
       "bomJesus": {
-        "tempC": 25.9,
-        "uv": 0
+        "tempC": 38.3,
+        "uv": 7.5
       }
     }
   },
   "news": [
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Sussuapara (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Tutora procura gatinha com problemas renais desaparecida há 14 dias em Teresina: 'Momentos angustiantes'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/tutora-procura-gatinha.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Mpox no Piauí: Colônia do Piauí registra primeiro caso da doença, afirma prefeitura",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/mpox-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Filha da chef Lorena Dayse continua com plaquetas abaixo de 20 mil; família faz apelo após queda de doações no fim do ano",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/chef-lorena-dayse.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Onda de calor: cidades do Piauí seguem sob alerta vermelho até terça-feira (29); veja quais",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/onda-de-calor-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "'Que o sofrimento não seja destruição': Wellina Gondim, psicóloga que morreu aos 45 anos, aparece em vídeo divulgado pelo marido",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/wellina-gondim-psicologa.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Unimed Teresina alcança marca histórica de 50 transplantes renais intervivos",
+      "url": "https://g1.globo.com/pi/piaui/especial-publicitario/unimed-teresina/sos-unimed/noticia/2026/12/28/unimed-teresina-alcanca-marca-historica-de-50-transplantes-renais-intervivos.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Filha de 13 anos de Wellina Nolleto, psicóloga que morreu no PI, escreve carta para mãe: 'precisava de um abraço seu'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/filha-wellina-nolleto-escreve-carta.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Homem é morto a tiros em via pública no PI; suspeitos teriam voltado ao local para confirmar morte",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/crime-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Economia do Piauí em 2026: emprego, empresas e exportações crescem, mas renda cai",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/economia-do-piaui-em-2026.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Previsão do tempo hoje para Sussuapara (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sussuapara-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -137,7 +209,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-tanque-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -145,7 +217,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Vera Mendes (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Vera Mendes (PI): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-vera-mendes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -153,7 +225,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Gonçalo do Gurguéia (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para São Gonçalo do Gurguéia (PI): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-goncalo-do-gurgueia-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -161,7 +233,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -177,7 +249,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para União (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+      "title": "Previsão do tempo hoje para União (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-uniao-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -193,7 +265,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Valença do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Valença do Piauí (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-valenca-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -201,7 +273,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Vila Nova do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Vila Nova do Piauí (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-vila-nova-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -209,7 +281,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "title": "Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -217,7 +289,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Várzea Branca (PI): Dia de sol com muitas nuvens à tarde e à noite, mas sem chuva",
+      "title": "Previsão do tempo hoje para Várzea Branca (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-varzea-branca-pi-dia-de-sol-com-muitas-nuvens-a-tarde-e-a-noite-mas-sem-chuva.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -233,7 +305,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Socorro do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Socorro do Piauí (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-socorro-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -241,7 +313,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -249,7 +321,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-wall-ferraz-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -257,154 +329,82 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Sebastião Leal (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sebastiao-leal-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Uespi lança edital para seleção de candidatos a bolsas de mestrado e doutorado na China",
+      "url": "https://www.pi.gov.br/uespi-lanca-edital-para-selecao-de-candidatos-a-bolsas-de-mestrado-e-doutorado-na-china/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Bombeiros realizam mais de 2,4 mil ações no litoral e mantêm operação sem registro de mortes por afogamento",
+      "url": "https://www.pi.gov.br/bombeiros-realizam-mais-de-24-mil-acoes-no-litoral-e-mantem-operacao-sem-registro-de-mortes-por-afogamento/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Sigefredo Pacheco (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sigefredo-pacheco-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Com proximidade do Réveillon, litoral do Piauí recebe visitantes em busca de praia e lazer",
+      "url": "https://www.pi.gov.br/com-proximidade-do-reveillon-litoral-do-piaui-recebe-visitantes-em-busca-de-praia-e-lazer/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Braz do Piauí (PI): Dia de sol com muitas nuvens à tarde e à noite, mas sem chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-braz-do-piaui-pi-dia-de-sol-com-muitas-nuvens-a-tarde-e-a-noite-mas-sem-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Litoral do Piauí terá reforço no abastecimento de água durante o Réveillon",
+      "url": "https://www.pi.gov.br/litoral-do-piaui-tera-reforco-no-abastecimento-de-agua-durante-o-reveillon/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Luís do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-luis-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Idepi executa construção de praça pública no povoado Furta-Lhe a Volta, em Ipiranga do Piauí",
+      "url": "https://www.pi.gov.br/idepi-executa-construcao-de-praca-publica-no-povoado-furta-lhe-a-volta-em-ipiranga-do-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Simplício Mendes (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-simplicio-mendes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí movimenta mais de R$ 14,9 bilhões em exportações em dois anos e fortalece presença no mercado internacional",
+      "url": "https://www.pi.gov.br/piaui-movimenta-mais-de-r-149-bilhoes-em-exportacoes-em-dois-anos-e-fortalece-presenca-no-mercado-internacional/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Uruçuí (PI): Sol e aumento de nuvens; pancadas de chuva à tarde, à noite, muitas nuvens, mas sem chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-urucui-pi-sol-e-aumento-de-nuvens-pancadas-de-chuva-a-tarde-a-noite-muitas-nuvens-mas-sem-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Ações integradas da Segurança no Piauí resultam em 548 prisões e prejuízo de mais de R$ 86 milhões ao crime durante 2026",
+      "url": "https://www.pi.gov.br/acoes-integradas-da-seguranca-no-piaui-resultam-em-548-prisoes-e-prejuizo-de-mais-de-r-86-milhoes-ao-crime-durante-2026/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Sead amplia concessões e fortalece investimentos em infraestrutura e serviços públicos em 2026",
+      "url": "https://www.pi.gov.br/sead-amplia-concessoes-e-fortalece-investimentos-em-infraestrutura-e-servicos-publicos-em-2026/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Félix do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-felix-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí reforça defesa sanitária animal, conquista certificação internacional e amplia oportunidades para produção pecuária",
+      "url": "https://www.pi.gov.br/piaui-reforca-defesa-sanitaria-animal-conquista-certificacao-internacional-e-amplia-oportunidades-para-producao-pecuaria/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Pedro do Piauí (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-pedro-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Miguel da Baixa Grande (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-miguel-da-baixa-grande-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Seres amplia participação popular, fortalece diálogo com sindicatos e investe na formação de lideranças no Piauí",
-      "url": "https://www.pi.gov.br/seres-amplia-participacao-popular-fortalece-dialogo-com-sindicatos-e-investe-na-formacao-de-liderancas-no-piaui/",
+      "title": "PM-PI envia mais de 150 policiais para reforçar segurança no litoral durante o Réveillon 2027",
+      "url": "https://www.pi.gov.br/pm-pi-envia-mais-de-150-policiais-para-reforcar-seguranca-no-litoral-durante-o-reveillon-2027/",
       "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Cultura que transforma vidas: Piauí amplia o acesso à arte e abre caminhos para novas gerações",
-      "url": "https://www.pi.gov.br/cultura-que-transforma-vidas-piaui-amplia-o-acesso-a-arte-e-abre-caminhos-para-novas-geracoes/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Artesanato piauiense ganha novos mercados, conquista o Brasil e movimenta mais de R$ 699 mil em vendas durante 2026",
-      "url": "https://www.pi.gov.br/artesanato-piauiense-ganha-novos-mercados-conquista-o-brasil-e-movimenta-mais-de-r-699-mil-em-vendas-durante-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Assistência Social do Piauí investe mais de R$ 13,5 milhões em ações de proteção social em 2026",
-      "url": "https://www.pi.gov.br/assistencia-social-do-piaui-investe-mais-de-r-135-milhoes-em-acoes-de-protecao-social-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Da água à comercialização: políticas públicas fortalecem a agricultura familiar e transformam a vida de produtores no Piauí",
-      "url": "https://www.pi.gov.br/da-agua-a-comercializacao-politicas-publicas-fortalecem-a-agricultura-familiar-e-transformam-a-vida-de-produtores-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Nova sede e transformação digital marcam ciclo de modernização da PGE-PI entre 2023 e 2026",
-      "url": "https://www.pi.gov.br/nova-sede-e-transformacao-digital-marcam-ciclo-de-modernizacao-da-pge-pi-entre-2023-e-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Com apoio e assistência do Governo do Estado, agricultores de Porto preservam tradição do arroz crioulo com produção sustentável",
-      "url": "https://www.pi.gov.br/com-apoio-e-assistencia-do-governo-do-estado-agricultores-de-porto-preservam-tradicao-do-arroz-crioulo-com-producao-sustentavel/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Imepi amplia canais de escuta e atendimento ao consumidor e reforça acompanhamento de demandas no Piauí",
-      "url": "https://www.pi.gov.br/da-ouvidoria-ao-fala-consumidor-governo-do-piaui-amplia-os-canais-de-escuta-do-consumidor-no-imepi/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Rafael Fonteles lança Soberano 2: IA desenvolvida no Piauí é mais rápida, econômica e tem maior capacidade de análise",
-      "url": "https://www.pi.gov.br/rafael-fonteles-lanca-soberano-2-ia-desenvolvida-no-piaui-e-mais-rapida-economica-e-tem-maior-capacidade-de-analise/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-26",
-      "title": "PIT fortalece o empreendedorismo e impulsiona negócios piauienses para novos mercados",
-      "url": "https://www.pi.gov.br/pit-fortalece-o-empreendedorismo-e-impulsiona-negocios-piauienses-para-novos-mercados/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
+      "category": "Segurança",
       "feed": true
     },
     {

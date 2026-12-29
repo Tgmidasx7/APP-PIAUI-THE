@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:01:24.372Z",
+  "generatedAt": "2026-12-29T01:39:39.108Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -17,8 +17,8 @@
         "valor": "0.36"
       },
       "usdBrl": {
-        "data": "24/12/2026",
-        "valor": "5.6779"
+        "data": "28/12/2026",
+        "valor": "5.6691"
       },
       "status": "ok"
     },
@@ -49,53 +49,53 @@
         }
       },
       "quotes": {
-        "milho": {
-          "symbol": "ZC=F",
-          "price": 437.5,
-          "unit": "USc/bushel",
-          "changePct": -1.19,
-          "currency": "USX",
-          "marketTime": "2026-12-28T15:51:23.000Z"
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 88.9,
+          "unit": "USD/barril",
+          "changePct": -5.32,
+          "currency": "USD",
+          "marketTime": "2026-12-29T01:28:49.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1251.75,
+          "price": 1254.75,
           "unit": "USc/bushel",
-          "changePct": -1.24,
+          "changePct": -1.01,
           "currency": "USX",
-          "marketTime": "2026-12-28T15:51:16.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3601.9,
-          "unit": "USD/oz",
-          "changePct": -0.15,
-          "currency": "USD",
-          "marketTime": "2026-12-28T15:51:24.000Z"
-        },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 87.34,
-          "unit": "USD/barril",
-          "changePct": -6.99,
-          "currency": "USD",
-          "marketTime": "2026-12-28T15:51:18.000Z"
-        },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 79.55,
-          "unit": "USD/barril",
-          "changePct": -5.68,
-          "currency": "USD",
-          "marketTime": "2026-12-28T15:51:22.000Z"
+          "marketTime": "2026-12-29T01:29:26.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
-          "price": 2.78,
+          "price": 2.75,
           "unit": "USD/MMBtu",
-          "changePct": -22.38,
+          "changePct": -23.19,
           "currency": "USD",
-          "marketTime": "2026-12-28T15:51:23.000Z"
+          "marketTime": "2026-12-29T01:29:31.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 80.76,
+          "unit": "USD/barril",
+          "changePct": -4.24,
+          "currency": "USD",
+          "marketTime": "2026-12-29T01:29:29.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3625,
+          "unit": "USD/oz",
+          "changePct": 0.49,
+          "currency": "USD",
+          "marketTime": "2026-12-29T01:29:30.000Z"
+        },
+        "milho": {
+          "symbol": "ZC=F",
+          "price": 438.75,
+          "unit": "USc/bushel",
+          "changePct": -0.9,
+          "currency": "USX",
+          "marketTime": "2026-12-29T01:29:03.000Z"
         }
       }
     },
@@ -105,28 +105,116 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 37.3,
-        "humidity": 34,
-        "uv": 8.2,
-        "windKmh": 5.1,
-        "time": "2026-12-28T13:00",
+        "tempC": 31,
+        "humidity": 52,
+        "uv": 0,
+        "windKmh": 11.7,
+        "time": "2026-12-28T22:30",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 31.6,
-        "uv": 7.9
+        "tempC": 27.9,
+        "uv": 0
       },
       "picos": {
-        "tempC": 38.1,
-        "uv": 8.65
+        "tempC": 32.2,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 38.3,
-        "uv": 7.5
+        "tempC": 29.6,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-28",
+      "title": "Réveillon no litoral do PI recebe reforço de 151 policiais militares, cavalaria e apoio aéreo",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/reveillon-no-litoral-do-pi-seguranca.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Maria Isabel, paçoca e cajuína: programa mostra sabores e tradições da culinária do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/maria-isabel-pacoca-e-cajuina-culinaria-piauiense.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Foragido por matar homem em bar de SP é preso no PI após um ano; vídeo mostra crime",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/foragido-por-matar-homem-preso.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Empresária investigada por desacato e abandono de incapaz tem prisão preventiva decretada em Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/empresaria-prisao-preventiva-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Irmãos de 13 e 15 anos admitem ter matado padrasto no Natal e alegam legítima defesa no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/adolescentes-morte-padrasto.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Mãe de bebê que quase foi levada de maternidade no PI relata traumas: 'Como se fosse acontecer outra vez'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/mae-de-bebe-quase-levada-de-maternidade-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Psicóloga Wellina Gondim morreu 7 anos após descobrir câncer e expectativa de 9 meses de vida",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/psicologa-wellina-gondim-nolleto-cancer.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "'Tô pelo Piauí': Di Ferrero mostra surfe e guarás em viagem com a esposa Isabeli Fontana ao litoral",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/di-ferrero-isabeli-fontana-litoral-do-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Bióloga denuncia acúmulo de lixo em praia no litoral do PI: 'Tristeza e frustração'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/acumulo-de-lixo-praia.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Prefeitura de Teresina divulga 3ª lista de convocados do Minha Casa, Minha Vida; veja",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/minha-casa-minha-vida-veja.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Desembargadora piauiense disputa vaga no STJ; Piauí é um dos 11 estados a apresentar candidatura feminina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/desembargadora-piauiense-disputa-vaga-no-stj.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-28",
       "title": "Tutora procura gatinha com problemas renais desaparecida há 14 dias em Teresina: 'Momentos angustiantes'",
@@ -241,90 +329,58 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Várzea Grande (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-varzea-grande-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Sesapi moderniza rede hospitalar e amplia a qualidade da assistência à saúde no Piauí",
+      "url": "https://www.pi.gov.br/sesapi-moderniza-rede-hospitalar-e-amplia-a-qualidade-da-assistencia-a-saude-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para União (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-uniao-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "source": "g1 Piauí",
+      "title": "Governo do Piauí supera marca de 4 milhões de mudas distribuídas para ampliar áreas verdes nos 224 municípios",
+      "url": "https://www.pi.gov.br/governo-do-piaui-supera-marca-de-4-milhoes-de-mudas-distribuidas-para-ampliar-areas-verdes-nos-224-municipios/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Tamboril do Piauí (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-tamboril-do-piaui-pi-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "source": "g1 Piauí",
+      "title": "Governo do Piauí amplia segurança hídrica no semiárido com entrega da Adutora Padre Lira e novos sistemas de abastecimento",
+      "url": "https://www.pi.gov.br/governo-do-piaui-amplia-seguranca-hidrica-no-semiarido-com-entrega-da-adutora-padre-lira-e-novos-sistemas-de-abastecimento/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "SSP-PI fortalece a segurança pública com formação de lideranças comunitárias",
+      "url": "https://www.pi.gov.br/ssp-pi-fortalece-a-seguranca-publica-com-formacao-de-liderancas-comunitarias/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Governo do Estado inaugura Centro Comercial da Vila, em Oeiras",
+      "url": "https://www.pi.gov.br/governo-do-estado-inaugura-centro-comercial-da-vila-em-oeiras/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Valença do Piauí (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-valenca-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Seinfra amplia mobilidade no Piauí com entrega de obras de pavimentação em rodovias e calçamento nos municípios",
+      "url": "https://www.pi.gov.br/seinfra-amplia-mobilidade-no-piaui-com-entrega-de-obras-de-pavimentacao-em-rodovias-e-calcamento-nos-municipios/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Vila Nova do Piauí (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-vila-nova-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Várzea Branca (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-varzea-branca-pi-dia-de-sol-com-muitas-nuvens-a-tarde-e-a-noite-mas-sem-chuva.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Socorro do Piauí (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-socorro-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-wall-ferraz-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
+      "title": "Tecnologia aproxima segurança dos piauienses com recuperação de celulares, registro de ocorrências e proteção a motoristas",
+      "url": "https://www.pi.gov.br/tecnologia-aproxima-seguranca-dos-piauienses-com-recuperacao-de-celulares-registro-de-ocorrencias-e-protecao-a-motoristas/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
       "feed": true
     },
     {
@@ -349,62 +405,6 @@
       "url": "https://www.pi.gov.br/com-proximidade-do-reveillon-litoral-do-piaui-recebe-visitantes-em-busca-de-praia-e-lazer/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Litoral do Piauí terá reforço no abastecimento de água durante o Réveillon",
-      "url": "https://www.pi.gov.br/litoral-do-piaui-tera-reforco-no-abastecimento-de-agua-durante-o-reveillon/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Idepi executa construção de praça pública no povoado Furta-Lhe a Volta, em Ipiranga do Piauí",
-      "url": "https://www.pi.gov.br/idepi-executa-construcao-de-praca-publica-no-povoado-furta-lhe-a-volta-em-ipiranga-do-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Piauí movimenta mais de R$ 14,9 bilhões em exportações em dois anos e fortalece presença no mercado internacional",
-      "url": "https://www.pi.gov.br/piaui-movimenta-mais-de-r-149-bilhoes-em-exportacoes-em-dois-anos-e-fortalece-presenca-no-mercado-internacional/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Ações integradas da Segurança no Piauí resultam em 548 prisões e prejuízo de mais de R$ 86 milhões ao crime durante 2026",
-      "url": "https://www.pi.gov.br/acoes-integradas-da-seguranca-no-piaui-resultam-em-548-prisoes-e-prejuizo-de-mais-de-r-86-milhoes-ao-crime-durante-2026/",
-      "source": "Governo do Piauí",
-      "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Sead amplia concessões e fortalece investimentos em infraestrutura e serviços públicos em 2026",
-      "url": "https://www.pi.gov.br/sead-amplia-concessoes-e-fortalece-investimentos-em-infraestrutura-e-servicos-publicos-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Piauí reforça defesa sanitária animal, conquista certificação internacional e amplia oportunidades para produção pecuária",
-      "url": "https://www.pi.gov.br/piaui-reforca-defesa-sanitaria-animal-conquista-certificacao-internacional-e-amplia-oportunidades-para-producao-pecuaria/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-28",
-      "title": "PM-PI envia mais de 150 policiais para reforçar segurança no litoral durante o Réveillon 2027",
-      "url": "https://www.pi.gov.br/pm-pi-envia-mais-de-150-policiais-para-reforcar-seguranca-no-litoral-durante-o-reveillon-2027/",
-      "source": "Governo do Piauí",
-      "category": "Segurança",
       "feed": true
     },
     {

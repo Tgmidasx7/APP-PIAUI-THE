@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:48:59.128Z",
+  "generatedAt": "2026-12-29T23:19:45.470Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -20,7 +20,7 @@
         "data": "28/12/2026",
         "valor": "5.6691"
       },
-      "status": "ok"
+      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json)"
     },
     "siconfi": {
       "status": "ok",
@@ -51,51 +51,51 @@
       "quotes": {
         "milho": {
           "symbol": "ZC=F",
-          "price": 444.75,
+          "price": 445.25,
           "unit": "USc/bushel",
-          "changePct": -0.5,
+          "changePct": -0.39,
           "currency": "USX",
-          "marketTime": "2026-12-29T14:38:58.000Z"
-        },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 79.9,
-          "unit": "USD/barril",
-          "changePct": -1.71,
-          "currency": "USD",
-          "marketTime": "2026-12-29T14:39:01.000Z"
+          "marketTime": "2026-12-29T19:19:59.000Z"
         },
         "soja": {
           "symbol": "ZS=F",
-          "price": 1263.25,
+          "price": 1260.25,
           "unit": "USc/bushel",
-          "changePct": -1.67,
+          "changePct": -1.91,
           "currency": "USX",
-          "marketTime": "2026-12-29T14:38:58.000Z"
+          "marketTime": "2026-12-29T19:19:56.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
-          "price": 88.19,
+          "price": 86.95,
           "unit": "USD/barril",
-          "changePct": -2.71,
+          "changePct": -4.08,
           "currency": "USD",
-          "marketTime": "2026-12-29T14:39:01.000Z"
+          "marketTime": "2026-12-29T23:05:17.000Z"
         },
-        "gas_natural": {
-          "symbol": "NG=F",
-          "price": 2.79,
-          "unit": "USD/MMBtu",
-          "changePct": -21.39,
+        "wti": {
+          "symbol": "CL=F",
+          "price": 78.76,
+          "unit": "USD/barril",
+          "changePct": -3.11,
           "currency": "USD",
-          "marketTime": "2026-12-29T14:38:59.000Z"
+          "marketTime": "2026-12-29T23:09:32.000Z"
         },
         "ouro": {
           "symbol": "GC=F",
-          "price": 3593.3,
+          "price": 3556.2,
           "unit": "USD/oz",
-          "changePct": -0.7,
+          "changePct": -1.72,
           "currency": "USD",
-          "marketTime": "2026-12-29T14:39:00.000Z"
+          "marketTime": "2026-12-29T23:09:37.000Z"
+        },
+        "gas_natural": {
+          "symbol": "NG=F",
+          "price": 2.8,
+          "unit": "USD/MMBtu",
+          "changePct": -21.06,
+          "currency": "USD",
+          "marketTime": "2026-12-29T23:09:18.000Z"
         }
       }
     },
@@ -105,28 +105,108 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 35.5,
+        "tempC": 33.5,
         "humidity": 38,
-        "uv": 6.5,
-        "windKmh": 10.2,
-        "time": "2026-12-29T11:45",
+        "uv": 0,
+        "windKmh": 6.5,
+        "time": "2026-12-29T20:15",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 32.1,
-        "uv": 8.55
+        "tempC": 28.3,
+        "uv": 0
       },
       "picos": {
-        "tempC": 37.6,
-        "uv": 6.85
+        "tempC": 34.9,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 37.1,
-        "uv": 9.2
+        "tempC": 33,
+        "uv": 0
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-29",
+      "title": "Obra de drenagem inacabada preocupa moradores após alagamentos no PI: 'O chão da rua cedeu'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/obra-de-drenagem-moradores-alagamentos-esperantina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Saiba quem era Joseane Borges, referência na luta pelos direitos de travestis e transexuais, que morreu aos 42 anos no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/saiba-quem-era-joseane-borges.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "VÍDEO: Caminhão carregado de frangos capota no PI; motoristas param para retirar aves vivas da pista",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/caminhao-capota-br-343.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Joseane Borges, referência na luta pelos direitos de travestis e transexuais, morre aos 42 anos no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/joseane-borges-morre-piauui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Adolescente relata abusos do pai a líder religioso em Teresina; homem é preso",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/pai-preso-suspeito-de-abusar-da-filha-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Imagem mostra 'campo de aguapés' no Rio Poti mesmo após retirada de 370 caminhões de vegetação",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/aguapes-no-rio-poti-teresina.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Piauí recebe 400 doses da vacina contra mpox; estado soma 45 casos confirmados",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/piaui-vacina-casos-mpox.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "'Te dava cinco mãozadas': suspeito de ameaçar delegado em vídeo é preso ao tentar levar moto apreendida de delegacia no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/suspeito-tentar-levar-moto-delegacia-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Segurança",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Mais de 220 servidores são cedidos entre Governo do Piauí e Prefeitura de Teresina; veja como funciona",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/servidores-cedidos-governo-prefeitura.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Serra da Capivara é único destino no Brasil em lista de 100 melhores sítios arqueológicos do mundo para visitação",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/serra-da-capivara-esta-entre-os-10-melhores-sitios-arqueologicos-para-visitacao-na-america-latina-em-site-internacional.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-29",
       "title": "Suspeito morre em troca de tiros com policias após assaltar padaria em cidade no PI, afirma PM",
@@ -249,88 +329,48 @@
     },
     {
       "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Santo Inácio do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-santo-inacio-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Rede estadual do Piauí lidera três rankings nacionais da OBMEP 2026 e conquista 420 medalhas",
+      "url": "https://www.pi.gov.br/rede-estadual-do-piaui-lidera-tres-rankings-nacionais-da-obmep-2026-e-conquista-420-medalhas/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Seduc inicia matrículas de novos alunos nas escolas da Rede Estadual do Piauí",
+      "url": "https://www.pi.gov.br/seduc-inicia-matriculas-de-novos-alunos-nas-escolas-da-rede-estadual-do-piaui/",
+      "source": "Governo do Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Termina nesta quarta-feira (30) o prazo de adesão ao Refis 2026",
+      "url": "https://www.pi.gov.br/termina-nesta-quarta-feira-30-o-prazo-de-adesao-ao-refis-2026/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Além do litoral: conheça destinos do Piauí para aproveitar o fim de ano",
+      "url": "https://www.pi.gov.br/alem-do-litoral-conheca-destinos-do-piaui-para-aproveitar-o-fim-de-ano/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Sebastião Leal (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sebastiao-leal-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí recebe mais 400 doses da vacina contra a Mpox",
+      "url": "https://www.pi.gov.br/piaui-recebe-mais-400-doses-da-vacina-contra-a-mpox/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Santana do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-santana-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Várzea Grande (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-varzea-grande-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Simplício Mendes (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-simplicio-mendes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Uruçuí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-urucui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-wall-ferraz-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para Tamboril do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tamboril-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Previsão do tempo hoje para São João da Varjota (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-joao-da-varjota-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Seduc inicia inscrições do preparatório ITA/IME voltado para egressos da rede estadual do Piauí; confira o edital",
-      "url": "https://www.pi.gov.br/seduc-inicia-inscricoes-do-preparatorio-ita-ime-voltado-para-egressos-da-rede-estadual-do-piaui-confira-o-edital/",
+      "title": "Seduc inicia inscrições do preparatório ITA/IME para egressos da rede estadual do Piauí; confira o edital",
+      "url": "https://www.pi.gov.br/seduc-inicia-inscricoes-do-preparatorio-ita-ime-para-egressos-da-rede-estadual-do-piaui-confira-o-edital/",
       "source": "Governo do Piauí",
       "category": "Educação",
       "feed": true
@@ -365,46 +405,6 @@
       "url": "https://www.pi.gov.br/novos-equipamentos-e-qualificacao-do-efetivo-fortalecem-estrutura-e-ampliam-capacidade-operacional-da-policia-militar-do-piaui/",
       "source": "Governo do Piauí",
       "category": "Segurança",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Governo do Piauí lança edital do SIEC com R$ 7,5 milhões para incentivar projetos culturais em todo o estado",
-      "url": "https://www.pi.gov.br/governo-do-piaui-lanca-edital-do-siec-com-r-75-milhoes-para-incentivar-projetos-culturais-em-todo-o-estado/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Prévias de Carnaval em Teresina reúnem escolas de samba, Cláudia Leitte, Olodum e outras atrações nacionais; veja programação",
-      "url": "https://www.pi.gov.br/previas-de-carnaval-em-teresina-reunem-escolas-de-samba-claudia-leitte-olodum-e-outras-atracoes-nacionais-veja-programacao/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Piauí realiza mais de 26 mil castrações gratuitas de cães e gatos em 2026 e amplia política de proteção animal",
-      "url": "https://www.pi.gov.br/piaui-realiza-mais-de-26-mil-castracoes-gratuitas-de-caes-e-gatos-em-2026-e-amplia-politica-de-protecao-animal/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "HGV supera 1,1 milhão de atendimentos em 2026 com ampliação de serviços e modernização da estrutura hospitalar",
-      "url": "https://www.pi.gov.br/hgv-supera-11-milhao-de-atendimentos-em-2026-com-ampliacao-de-servicos-e-modernizacao-da-estrutura-hospitalar/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Piauí investe na primeira infância, amplia proteção social e ultrapassa 1 milhão de refeições servidas nos restaurantes populares em 2026",
-      "url": "https://www.pi.gov.br/piaui-investe-na-primeira-infancia-amplia-protecao-social-e-ultrapassa-1-milhao-de-refeicoes-servidas-nos-restaurantes-populares-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
       "feed": true
     },
     {

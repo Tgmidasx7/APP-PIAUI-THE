@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:48:54.857Z",
+  "generatedAt": "2026-12-31T14:11:39.357Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -20,7 +20,7 @@
         "data": "30/12/2026",
         "valor": "5.6768"
       },
-      "status": "ok"
+      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?formato=json)"
     },
     "siconfi": {
       "status": "ok",
@@ -51,51 +51,51 @@
       "quotes": {
         "soja": {
           "symbol": "ZS=F",
-          "price": 1268.25,
+          "price": 1271.25,
           "unit": "USc/bushel",
-          "changePct": 0.92,
+          "changePct": 1.15,
           "currency": "USX",
-          "marketTime": "2026-12-31T05:03:24.000Z"
-        },
-        "brent": {
-          "symbol": "BZ=F",
-          "price": 87.27,
-          "unit": "USD/barril",
-          "changePct": -3.19,
-          "currency": "USD",
-          "marketTime": "2026-12-31T05:04:30.000Z"
-        },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 79.19,
-          "unit": "USD/barril",
-          "changePct": -0.88,
-          "currency": "USD",
-          "marketTime": "2026-12-31T05:04:59.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3588,
-          "unit": "USD/oz",
-          "changePct": -0.42,
-          "currency": "USD",
-          "marketTime": "2026-12-31T05:04:43.000Z"
+          "marketTime": "2026-12-31T13:04:15.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
-          "price": 2.77,
+          "price": 2.7,
           "unit": "USD/MMBtu",
-          "changePct": -7.26,
+          "changePct": -9.71,
           "currency": "USD",
-          "marketTime": "2026-12-31T05:04:44.000Z"
+          "marketTime": "2026-12-31T13:04:51.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
-          "price": 445.25,
+          "price": 442.75,
           "unit": "USc/bushel",
-          "changePct": 1.77,
+          "changePct": 1.2,
           "currency": "USX",
-          "marketTime": "2026-12-31T05:02:54.000Z"
+          "marketTime": "2026-12-31T13:04:20.000Z"
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "price": 89.03,
+          "unit": "USD/barril",
+          "changePct": -1.24,
+          "currency": "USD",
+          "marketTime": "2026-12-31T13:04:39.000Z"
+        },
+        "wti": {
+          "symbol": "CL=F",
+          "price": 80.71,
+          "unit": "USD/barril",
+          "changePct": 1.03,
+          "currency": "USD",
+          "marketTime": "2026-12-31T13:04:58.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3564,
+          "unit": "USD/oz",
+          "changePct": -1.09,
+          "currency": "USD",
+          "marketTime": "2026-12-31T13:04:59.000Z"
         }
       }
     },
@@ -105,28 +105,100 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 28,
-        "humidity": 74,
-        "uv": 0,
-        "windKmh": 8.5,
-        "time": "2026-12-31T02:45",
+        "tempC": 34.2,
+        "humidity": 41,
+        "uv": 4.3,
+        "windKmh": 11.5,
+        "time": "2026-12-31T11:00",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 27,
-        "uv": 0
+        "tempC": 32.3,
+        "uv": 8
       },
       "picos": {
-        "tempC": 31,
-        "uv": 0
+        "tempC": 35,
+        "uv": 8.25
       },
       "bomJesus": {
-        "tempC": 26.8,
-        "uv": 0
+        "tempC": 35.5,
+        "uv": 7
       }
     }
   },
   "news": [
+    {
+      "date": "2026-12-31",
+      "title": "'Governaremos o Piauí juntos': Rafael Fonteles diz confiar em Whashington Bandeira para assumir governo em pronunciamento",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/fonteles-mec-lula.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "O que esperar de 2027? Taróloga do PI revela previsões do tarô e da numerologia para o novo ano",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/o-que-esperar-de-2027-taro-e-numerologia.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Mega da Virada 2026: prêmio estimado em mais de R$ 1 bilhão movimenta lotéricas de Teresina; veja como apostar",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/mega-da-virada-2026-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Rede estadual de ensino do PI está com matrículas abertas para novos alunos em 2027; veja documentos necessários",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/matriculas-2027-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Missas de Ano Novo: veja locais e horários das celebrações católicas em Teresina e no interior do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/missas-de-ano-novo-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Após anúncio de Lula para o MEC, Rafael Fonteles relembra discurso do presidente: 'emocionado com as palavras'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/rafael-lula-mec.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Três pessoas morrem em confronto com a PM em Teresina; cinco são presas e granada é apreendida",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/acao-pm-pi.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Corpo de bebê que morreu minutos após o parto no Piauí é exumado; caso é investigado",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/corpo-bebe-exumado-piaui.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Retrospectiva 2026: novas regras de impostos, obras e calor extremo marcaram o Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/retrospectiva-2026-impostos-obras-e-calor.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
     {
       "date": "2026-12-31",
       "title": "Previsão do tempo hoje para Valença do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
@@ -257,74 +329,66 @@
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Vila Nova do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-vila-nova-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí recebe duas novas máquinas de ressonância magnética para ampliar oferta de exames pelo SUS",
+      "url": "https://www.pi.gov.br/piaui-recebe-duas-novas-maquinas-de-ressonancia-magnetica-para-ampliar-oferta-de-exames-pelo-sus/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Sebastião Leal (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sebastiao-leal-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Qualifica Piauí forma mais de 10 mil trabalhadores e Sine oferta 20 mil vagas de emprego entre 2023 e 2026",
+      "url": "https://www.pi.gov.br/qualifica-piaui-forma-mais-de-10-mil-trabalhadores-e-sine-oferta-20-mil-vagas-de-emprego-entre-2023-e-2026-2/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São Luís do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-luis-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Governo do Estado descentraliza tratamento contra o câncer e amplia acesso à oncologia pelo SUS no Piauí",
+      "url": "https://www.pi.gov.br/governo-do-estado-descentraliza-tratamento-contra-o-cancer-e-amplia-acesso-a-oncologia-pelo-sus-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Várzea Branca (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-varzea-branca-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí ultrapassa 1,3 milhão de m² de pavimentação urbana em quatro anos e amplia investimentos em infraestrutura viária",
+      "url": "https://www.pi.gov.br/piaui-ultrapassa-13-milhao-de-m%c2%b2-de-pavimentacao-urbana-em-quatro-anos-e-amplia-investimentos-em-infraestrutura-viaria/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tanque-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
+      "title": "Geradores de energia garantem abastecimento de água no litoral do Piauí durante Réveillon",
+      "url": "https://www.pi.gov.br/geradores-de-energia-garantem-abastecimento-de-agua-no-litoral-do-piaui-durante-reveillon/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São João da Fronteira (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-joao-da-fronteira-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "OPA completa quatro anos com mais de 220 obras e serviços entregues no Piauí",
+      "url": "https://www.pi.gov.br/opa-completa-quatro-anos-com-mais-de-220-obras-e-servicos-entregues-no-piaui/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São Lourenço do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-lourenco-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
+      "title": "Piauí amplia políticas de igualdade racial, combate ao racismo e garantia de direitos da população negra e comunidades tradicionais",
+      "url": "https://www.pi.gov.br/piaui-amplia-politicas-de-igualdade-racial-combate-ao-racismo-e-garantia-de-direitos-da-populacao-negra-e-comunidades-tradicionais/",
+      "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São Raimundo Nonato (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-raimundo-nonato-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São José do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-jose-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
+      "title": "Polícia Civil do Piauí intensifica combate a crimes de roubo e receptação de ouro e registra redução de ocorrências em 2026",
+      "url": "https://www.pi.gov.br/policia-civil-do-piaui-intensifica-combate-a-crimes-de-roubo-e-receptacao-de-ouro-e-registra-reducao-de-ocorrencias-em-2026/",
+      "source": "Governo do Piauí",
+      "category": "Segurança",
       "feed": true
     },
     {
@@ -339,70 +403,6 @@
       "date": "2026-12-30",
       "title": "Projetos de ciência e tecnologia posicionam o Piauí no cenário nacional",
       "url": "https://www.pi.gov.br/projetos-de-ciencia-e-tecnologia-posicionam-o-piaui-no-cenario-nacional/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Seinfra entrega passagem molhada de R$ 1,5 milhão e amplia o acesso na zona rural de Beneditinos",
-      "url": "https://www.pi.gov.br/seinfra-entrega-passagem-molhada-de-r-15-milhao-e-amplia-o-acesso-na-zona-rural-de-beneditinos/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Doações de sangue crescem mais de 30% no Piauí e impulsionam envio de plasma para a indústria nacional",
-      "url": "https://www.pi.gov.br/doacoes-de-sangue-crescem-mais-de-30-no-piaui-e-impulsionam-envio-de-plasma-para-a-industria-nacional/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Aplicativo de turismo reúne atrativos, hospedagens, restaurantes e eventos para quem quer conhecer o Piauí no fim de ano",
-      "url": "https://www.pi.gov.br/aplicativo-de-turismo-reune-atrativos-hospedagens-restaurantes-e-eventos-para-quem-quer-conhecer-o-piaui-no-fim-de-ano/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Escola Técnica Professor José Gomes Campos abre matrículas para cursos gratuitos de teatro, dança e canto em Teresina",
-      "url": "https://www.pi.gov.br/escola-tecnica-professor-jose-gomes-campos-abre-matriculas-para-cursos-gratuitos-de-teatro-danca-e-canto-em-teresina/",
-      "source": "Governo do Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Piauí registra baixa ocorrência de brucelose e tuberculose bovina e avança na classificação sanitária dos rebanhos",
-      "url": "https://www.pi.gov.br/piaui-registra-baixa-ocorrencia-de-brucelose-e-tuberculose-bovina-e-avanca-na-classificacao-sanitaria-dos-rebanhos/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Setre qualifica mais de 10 mil trabalhadores, amplia oportunidades de emprego e investe R$ 141 milhões em obras no Piauí",
-      "url": "https://www.pi.gov.br/setre-qualifica-mais-de-10-mil-trabalhadores-amplia-oportunidades-de-emprego-e-investe-r-141-milhoes-em-obras-no-piaui/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Participação popular, diálogo sindical e formação marcam atuação da Seres em 2026",
-      "url": "https://www.pi.gov.br/participacao-popular-dialogo-sindical-e-formacao-marcam-atuacao-da-seres-em-2026/",
-      "source": "Governo do Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Projeto 60+: Piauí amplia proteção à pessoa idosa, fortalece instituições de acolhimento e promove envelhecimento saudável",
-      "url": "https://www.pi.gov.br/projeto-60-piaui-amplia-protecao-a-pessoa-idosa-fortalece-instituicoes-de-acolhimento-e-promove-envelhecimento-saudavel/",
       "source": "Governo do Piauí",
       "category": "Atualidades",
       "feed": true

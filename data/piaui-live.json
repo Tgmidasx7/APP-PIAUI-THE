@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:11:39.357Z",
+  "generatedAt": "2026-12-31T23:20:24.968Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -20,7 +20,7 @@
         "data": "30/12/2026",
         "valor": "5.6768"
       },
-      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?formato=json)"
+      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json)"
     },
     "siconfi": {
       "status": "ok",
@@ -49,13 +49,21 @@
         }
       },
       "quotes": {
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1271.25,
-          "unit": "USc/bushel",
-          "changePct": 1.15,
-          "currency": "USX",
-          "marketTime": "2026-12-31T13:04:15.000Z"
+        "wti": {
+          "symbol": "CL=F",
+          "price": 80.64,
+          "unit": "USD/barril",
+          "changePct": 0.94,
+          "currency": "USD",
+          "marketTime": "2026-12-31T21:59:58.000Z"
+        },
+        "ouro": {
+          "symbol": "GC=F",
+          "price": 3588.9,
+          "unit": "USD/oz",
+          "changePct": -0.39,
+          "currency": "USD",
+          "marketTime": "2026-12-31T21:59:55.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
@@ -63,39 +71,31 @@
           "unit": "USD/MMBtu",
           "changePct": -9.71,
           "currency": "USD",
-          "marketTime": "2026-12-31T13:04:51.000Z"
+          "marketTime": "2026-12-31T21:59:39.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1268.75,
+          "unit": "USc/bushel",
+          "changePct": 0.95,
+          "currency": "USX",
+          "marketTime": "2026-12-31T19:19:57.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
-          "price": 442.75,
+          "price": 441.75,
           "unit": "USc/bushel",
-          "changePct": 1.2,
+          "changePct": 0.97,
           "currency": "USX",
-          "marketTime": "2026-12-31T13:04:20.000Z"
+          "marketTime": "2026-12-31T19:19:59.000Z"
         },
         "brent": {
           "symbol": "BZ=F",
-          "price": 89.03,
+          "price": 90.26,
           "unit": "USD/barril",
-          "changePct": -1.24,
+          "changePct": 0.12,
           "currency": "USD",
-          "marketTime": "2026-12-31T13:04:39.000Z"
-        },
-        "wti": {
-          "symbol": "CL=F",
-          "price": 80.71,
-          "unit": "USD/barril",
-          "changePct": 1.03,
-          "currency": "USD",
-          "marketTime": "2026-12-31T13:04:58.000Z"
-        },
-        "ouro": {
-          "symbol": "GC=F",
-          "price": 3564,
-          "unit": "USD/oz",
-          "changePct": -1.09,
-          "currency": "USD",
-          "marketTime": "2026-12-31T13:04:59.000Z"
+          "marketTime": "2026-12-31T21:59:50.000Z"
         }
       }
     },
@@ -105,31 +105,95 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 34.2,
-        "humidity": 41,
-        "uv": 4.3,
-        "windKmh": 11.5,
-        "time": "2026-12-31T11:00",
+        "tempC": 34.4,
+        "humidity": 37,
+        "uv": 0,
+        "windKmh": 4.2,
+        "time": "2026-12-31T20:15",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 32.3,
-        "uv": 8
+        "tempC": 28,
+        "uv": 0
       },
       "picos": {
-        "tempC": 35,
-        "uv": 8.25
+        "tempC": 33.5,
+        "uv": 0
       },
       "bomJesus": {
-        "tempC": 35.5,
-        "uv": 7
+        "tempC": 33.8,
+        "uv": 0
       }
     }
   },
   "news": [
     {
       "date": "2026-12-31",
-      "title": "'Governaremos o Piauí juntos': Rafael Fonteles diz confiar em Whashington Bandeira para assumir governo em pronunciamento",
+      "title": "Jovem morre atropelado durante caminhada no PI; motorista fugiu sem prestar socorro, diz PM",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/jovem-atropelado.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Prefeito em tratamento contra leucemia passa festas de fim de ano internado e faz reflexão: 'Agradeça por tudo'",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/prefeito-em-tratamento-contra-leucemia.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Incêndio de grandes proporções atinge área de vegetação no Norte do Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/incendio-area-vegetacao.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Corredor participa da São Silvestre para homenagear pai morto e pede namorada em casamento durante corrida",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/corredor-sao-silvestre-pede-namorada-em-casamento.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Estudantes de 8 anos transformam experiências vividas em escola pública em livros no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/estudantes-livros-francinopolis.ghtml",
+      "source": "g1 Piauí",
+      "category": "Educação",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Governo do PI exonera servidores de cargos comissionados e de confiança; veja exceções",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/governo-do-piaui-servidores-comissionados-de-confianca.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "'Sou muito grato', diz Washington Bandeira após anúncio de Fonteles no MEC e possibilidade de assumir o Governo do PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/washington-bandeira-anuncio.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Prefeitura no PI cancela festa de Réveillon após morte de filho de vereadora no Piauí",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/prefeitura-no-pi-festa.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "'Governaremos o Piauí juntos': Rafael Fonteles diz confiar em Washington Bandeira para assumir o governo em pronunciamento",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/fonteles-mec-lula.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -145,7 +209,7 @@
     },
     {
       "date": "2026-12-31",
-      "title": "Mega da Virada 2026: prêmio estimado em mais de R$ 1 bilhão movimenta lotéricas de Teresina; veja como apostar",
+      "title": "Mega da Virada: apostador há 20 anos, aposentado sonha em comprar casa própria com prêmio no PI",
       "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/mega-da-virada-2026-pi.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -209,7 +273,7 @@
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São João da Serra (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "title": "Previsão do tempo hoje para São João da Serra (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-joao-da-serra-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -233,7 +297,7 @@
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São Pedro do Piauí (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "title": "Previsão do tempo hoje para São Pedro do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-pedro-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -241,7 +305,7 @@
     },
     {
       "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Uruçuí (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "title": "Previsão do tempo hoje para Uruçuí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-urucui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
@@ -259,70 +323,6 @@
       "date": "2026-12-31",
       "title": "Previsão do tempo hoje para Simplício Mendes (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-simplicio-mendes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Sebastião Barros (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sebastiao-barros-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para União (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-uniao-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Teresina (PI): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-teresina-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, com pancadas de chuva, tempo firme à noite",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-wall-ferraz-pi-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-com-pancadas-de-chuva-tempo-firme-a-noite.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Socorro do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-socorro-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Vera Mendes (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-vera-mendes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Simões (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-simoes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true

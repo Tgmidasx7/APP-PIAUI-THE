@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:20:24.968Z",
+  "generatedAt": "2027-01-01T06:10:44.548Z",
   "mode": "osint-github-actions",
   "sources": {
     "ibge": {
@@ -17,10 +17,10 @@
         "valor": "0.36"
       },
       "usdBrl": {
-        "data": "30/12/2026",
+        "data": "31/12/2026",
         "valor": "5.6768"
       },
-      "status": "fallback (HTTP 304 for https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json)"
+      "status": "ok"
     },
     "siconfi": {
       "status": "ok",
@@ -49,14 +49,6 @@
         }
       },
       "quotes": {
-        "wti": {
-          "symbol": "CL=F",
-          "price": 80.64,
-          "unit": "USD/barril",
-          "changePct": 0.94,
-          "currency": "USD",
-          "marketTime": "2026-12-31T21:59:58.000Z"
-        },
         "ouro": {
           "symbol": "GC=F",
           "price": 3588.9,
@@ -64,6 +56,14 @@
           "changePct": -0.39,
           "currency": "USD",
           "marketTime": "2026-12-31T21:59:55.000Z"
+        },
+        "soja": {
+          "symbol": "ZS=F",
+          "price": 1268.75,
+          "unit": "USc/bushel",
+          "changePct": 0.95,
+          "currency": "USX",
+          "marketTime": "2026-12-31T19:19:57.000Z"
         },
         "gas_natural": {
           "symbol": "NG=F",
@@ -73,13 +73,13 @@
           "currency": "USD",
           "marketTime": "2026-12-31T21:59:39.000Z"
         },
-        "soja": {
-          "symbol": "ZS=F",
-          "price": 1268.75,
-          "unit": "USc/bushel",
-          "changePct": 0.95,
-          "currency": "USX",
-          "marketTime": "2026-12-31T19:19:57.000Z"
+        "wti": {
+          "symbol": "CL=F",
+          "price": 80.64,
+          "unit": "USD/barril",
+          "changePct": 0.94,
+          "currency": "USD",
+          "marketTime": "2026-12-31T21:59:58.000Z"
         },
         "milho": {
           "symbol": "ZC=F",
@@ -105,224 +105,224 @@
     },
     "weather": {
       "teresina": {
-        "tempC": 34.4,
-        "humidity": 37,
+        "tempC": 27,
+        "humidity": 73,
         "uv": 0,
-        "windKmh": 4.2,
-        "time": "2026-12-31T20:15",
+        "windKmh": 9.8,
+        "time": "2027-01-01T03:00",
         "status": "ok"
       },
       "parnaiba": {
-        "tempC": 28,
+        "tempC": 26.4,
         "uv": 0
       },
       "picos": {
-        "tempC": 33.5,
+        "tempC": 29.3,
         "uv": 0
       },
       "bomJesus": {
-        "tempC": 33.8,
+        "tempC": 26.7,
         "uv": 0
       }
     }
   },
   "news": [
     {
-      "date": "2026-12-31",
-      "title": "Jovem morre atropelado durante caminhada no PI; motorista fugiu sem prestar socorro, diz PM",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/jovem-atropelado.ghtml",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Vila Nova do Piauí (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-vila-nova-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
-      "title": "Prefeito em tratamento contra leucemia passa festas de fim de ano internado e faz reflexão: 'Agradeça por tudo'",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/prefeito-em-tratamento-contra-leucemia.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Incêndio de grandes proporções atinge área de vegetação no Norte do Piauí",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/incendio-area-vegetacao.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Corredor participa da São Silvestre para homenagear pai morto e pede namorada em casamento durante corrida",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/corredor-sao-silvestre-pede-namorada-em-casamento.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Estudantes de 8 anos transformam experiências vividas em escola pública em livros no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/estudantes-livros-francinopolis.ghtml",
-      "source": "g1 Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Governo do PI exonera servidores de cargos comissionados e de confiança; veja exceções",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/governo-do-piaui-servidores-comissionados-de-confianca.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "'Sou muito grato', diz Washington Bandeira após anúncio de Fonteles no MEC e possibilidade de assumir o Governo do PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/washington-bandeira-anuncio.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Prefeitura no PI cancela festa de Réveillon após morte de filho de vereadora no Piauí",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/prefeitura-no-pi-festa.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "'Governaremos o Piauí juntos': Rafael Fonteles diz confiar em Washington Bandeira para assumir o governo em pronunciamento",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/fonteles-mec-lula.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "O que esperar de 2027? Taróloga do PI revela previsões do tarô e da numerologia para o novo ano",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/o-que-esperar-de-2027-taro-e-numerologia.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Mega da Virada: apostador há 20 anos, aposentado sonha em comprar casa própria com prêmio no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/mega-da-virada-2026-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Rede estadual de ensino do PI está com matrículas abertas para novos alunos em 2027; veja documentos necessários",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/matriculas-2027-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Educação",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Missas de Ano Novo: veja locais e horários das celebrações católicas em Teresina e no interior do PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/missas-de-ano-novo-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Após anúncio de Lula para o MEC, Rafael Fonteles relembra discurso do presidente: 'emocionado com as palavras'",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/rafael-lula-mec.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Três pessoas morrem em confronto com a PM em Teresina; cinco são presas e granada é apreendida",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/acao-pm-pi.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Corpo de bebê que morreu minutos após o parto no Piauí é exumado; caso é investigado",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/corpo-bebe-exumado-piaui.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Retrospectiva 2026: novas regras de impostos, obras e calor extremo marcaram o Piauí",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/retrospectiva-2026-impostos-obras-e-calor.ghtml",
-      "source": "g1 Piauí",
-      "category": "Atualidades",
-      "feed": true
-    },
-    {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "Previsão do tempo hoje para Valença do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-valenca-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-valenca-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São João da Serra (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-joao-da-serra-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Várzea Branca (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-varzea-branca-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Tamboril do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tamboril-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Braz do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-braz-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
       "title": "Previsão do tempo hoje para Várzea Grande (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-varzea-grande-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-varzea-grande-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para São Pedro do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-pedro-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para União (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-uniao-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Uruçuí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-urucui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Francisco de Assis do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-francisco-de-assis-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Simões (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-simoes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Teresina (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-teresina-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Raimundo Nonato (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-raimundo-nonato-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Wall Ferraz (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-wall-ferraz-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Luís do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-luis-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Tamboril do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-tamboril-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Santa Rosa do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-santa-rosa-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Vera Mendes (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-vera-mendes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Tanque do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-tanque-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Sebastião Barros (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sebastiao-barros-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Julião (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-juliao-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Uruçuí (PI): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-urucui-pi-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Miguel do Tapuio (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-miguel-do-tapuio-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
       "title": "Previsão do tempo hoje para São Miguel da Baixa Grande (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-miguel-da-baixa-grande-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-miguel-da-baixa-grande-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
     },
     {
-      "date": "2026-12-31",
-      "title": "Previsão do tempo hoje para Simplício Mendes (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-simplicio-mendes-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para São Pedro do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-pedro-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Socorro do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-socorro-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "g1 Piauí",
+      "category": "Atualidades",
+      "feed": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Previsão do tempo hoje para Sigefredo Pacheco (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sigefredo-pacheco-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 Piauí",
       "category": "Atualidades",
       "feed": true
